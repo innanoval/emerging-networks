@@ -1,0 +1,13 @@
+links (35649424, 20101, 2644738)
+links 35649424
+concept_quarter 1050023
+concept_subfield_quarter 5816730
+subfield_quarter_docs 11577
+quarter_docs 60
+concept_pair_quarter 88335545
+CHECK self or reversed pairs 0
+CHECK duplicate pair keys 0
+CHECK pair count above low endpoint 0
+CHECK pair count above high endpoint 0
+CHECK subfield counts differ from global 0
+pairs per year [('2010', 4261276), ('2011', 4451180), ('2012', 4576396), ('2013', 4821991), ('2014', 4935874), ('2015', 5077412), ('2016', 5063272), ('2017', 5332887), ('2018', 5804907), ('2019', 6416109), ('2020', 6940015), ('2021', 7350932), ('2022', 7356301), ('2023', 8186771), ('2024', 7760222)]

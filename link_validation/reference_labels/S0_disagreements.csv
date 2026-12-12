@@ -1,0 +1,10 @@
+item,stratum,label_1,label_2
+W2786137913|http://en.wikipedia.org/wiki/Research,R0,wrong,correct
+W2044412719|http://en.wikipedia.org/wiki/Pragmatics,R0,correct,wrong
+W3111201408|http://en.wikipedia.org/wiki/Community_structure,R0,correct,wrong
+W3005272510|http://en.wikipedia.org/wiki/Microsoft,R0,correct,wrong
+W2346512926|http://en.wikipedia.org/wiki/P-adic_number,R0,correct,wrong
+W4390612023|http://en.wikipedia.org/wiki/Diffusion_model,H1,correct,cannot_tell
+W2912134025|http://en.wikipedia.org/wiki/Oasis,H2b,correct,wrong
+W2964108773|http://en.wikipedia.org/wiki/TensorFlow,H4,correct,wrong
+W4205790180|http://en.wikipedia.org/wiki/Pooling_layer,H4,correct,wrong

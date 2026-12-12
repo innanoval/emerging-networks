@@ -1,0 +1,20 @@
+concept,name,n_links,n,wrong,error_rate,p_bh
+http://en.wikipedia.org/wiki/AI_art,AI art,453,30,29,0.9666666666666668,2.8545333333333423e-26
+http://en.wikipedia.org/wiki/Knowledge_Graph_(Google),Knowledge Graph (Google),2113,30,29,0.9666666666666668,2.8545333333333423e-26
+http://en.wikipedia.org/wiki/Synthetic_media,Synthetic media,2209,30,26,0.8666666666666667,1.4441156629000044e-20
+http://en.wikipedia.org/wiki/AI_alignment,AI alignment,315,30,19,0.6333333333333333,5.242232993598352e-11
+http://en.wikipedia.org/wiki/Inpainting,Inpainting,575,30,18,0.6,6.381515327748337e-10
+http://en.wikipedia.org/wiki/GPT-3,GPT-3,2464,30,16,0.5333333333333333,6.420893347116934e-08
+http://en.wikipedia.org/wiki/Inception_(deep_learning_architecture),Inception (deep learning architecture),1288,30,16,0.5333333333333333,6.420893347116934e-08
+http://en.wikipedia.org/wiki/Self-supervised_learning,Self-supervised learning,11260,30,16,0.5333333333333333,6.420893347116934e-08
+http://en.wikipedia.org/wiki/Vanishing_gradient_problem,Vanishing gradient problem,503,30,16,0.5333333333333333,6.420893347116934e-08
+http://en.wikipedia.org/wiki/Visual_temporal_attention,Visual temporal attention,282,30,16,0.5333333333333333,6.420893347116934e-08
+http://en.wikipedia.org/wiki/Neural_style_transfer,Neural style transfer,548,30,14,0.4666666666666667,4.8200419371032605e-06
+http://en.wikipedia.org/wiki/Prompt_engineering,Prompt engineering,4723,30,14,0.4666666666666667,4.8200419371032605e-06
+http://en.wikipedia.org/wiki/StarCraft_(video_game),StarCraft (video game),729,30,11,0.3666666666666666,0.0011728586720032
+http://en.wikipedia.org/wiki/Algorithmic_bias,Algorithmic bias,854,30,10,0.3333333333333333,0.0049509040106931
+http://en.wikipedia.org/wiki/Object_detection,Object detection,14897,30,10,0.3333333333333333,0.0049509040106931
+http://en.wikipedia.org/wiki/Sparse_dictionary_learning,Sparse dictionary learning,904,30,9,0.3,0.019341392898837
+http://en.wikipedia.org/wiki/Context_window,Context window,313,30,8,0.2666666666666666,0.0683228799773094
+http://en.wikipedia.org/wiki/Google_Assistant,Google Assistant,623,30,8,0.2666666666666666,0.0683228799773094
+http://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback,Reinforcement learning from human feedback,699,30,8,0.2666666666666666,0.0683228799773094

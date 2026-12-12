@@ -1,0 +1,19 @@
+concept-subfield pairs 754167 with at least 10 papers: 174315
+overall done
+subfield done
+subfield names 246
+bytes 3737534 scopes 217 named 216
+agree {"ai": {"macd_kl57": 30, "macd_kl2": 76, "macd_spans": 87, "kl_s": 45, "n": 317, "with_kl57": 59, "with_kl2": 296, "spearman_macd_kl57": -0.01, "spearman_macd_kl2": 0.71}, "all": {"macd_kl57": 3, "macd_kl2": 25, "macd_spans": 75, "kl_s": 26, "n": 20125, "with_kl57": 1338, "with_kl2": 8038, "spearman_macd_kl57": -0.07, "spearman_macd_kl2": 0.26}}
+onset years {"kl2": {"2021": 61, "2024": 11, "2023": 40, "2022": 39, "2012": 4, "2020": 46, "2019": 37, "2017": 7, "2018": 15, "2011": 5, "2016": 9, "2015": 7, "2013": 7, "2014": 8}, "kl57": {"2024": 20, "2023": 31, "2019": 1, "2014": 1, "2022": 2, "2011": 1, "2012": 1, "2017": 1, "2018": 1}, "takeoff": {"2017": 34, "2011": 13, "2022": 5, "2014": 11, "2016": 23, "2019": 23, "2021": 6, "2018": 22, "2015": 15, "2013": 4, "2020": 7, "2023": 9, "2012": 11, "2024": 2}}
+macd_ai ['Machine learning', 'Deep learning', 'Artificial intelligence', 'Computer vision', 'Convolutional neural network', 'Reinforcement learning', 'Neural network (machine learning)', 'Transformer (deep learning)', 'Random forest', 'Long short-term memory', 'Attention (machine learning)', 'Sentiment analysis', 'BERT (language model)', 'Transfer learning', 'Autoencoder']
+kl57_ai ['Large language model', 'ChatGPT', 'Prompt engineering', 'GPT-4', 'Synthetic media', 'Retrieval-augmented generation', 'Diffusion model', 'Foundation model', 'Fine-tuning (deep learning)', 'GPT-3', 'Explainable artificial intelligence', 'Chatbot', 'Llama (language model)', 'Vision transformer', 'Self-supervised learning']
+kl2_ai ['Large language model', 'Deep learning', 'Artificial intelligence', 'Transformer (deep learning)', 'ChatGPT', 'Convolutional neural network', 'Federated learning', 'Self-supervised learning', 'Graph neural network', 'BERT (language model)', 'Explainable artificial intelligence', 'Attention (machine learning)', 'Prompt engineering', 'Chatbot', 'Fine-tuning (deep learning)']
+largest subfield 1702 ('Artificial Intelligence', '17') ['Large language model', 'ChatGPT', 'Prompt engineering', 'GPT-4', 'Retrieval-augmented generation', 'Diffusion model', 'Synthetic media', 'Foundation model']
+2746 ('Surgery', '27') ['Deep learning', 'Computer vision'] ['Machine learning', 'Artificial intelligence', 'Deep learning', 'Convolutional neural network', 'Random forest', 'Computer vision']
+2739 ('Public Health, Environmental and Occupational Health', '27') ['Large language model', 'Long short-term memory'] ['Machine learning', 'Artificial intelligence', 'Deep learning', 'Random forest', 'Computer vision', 'Logistic regression']
+3304 ('Education', '33') ['Artificial intelligence', 'ChatGPT', 'Large language model', 'Deep learning', 'Chatbot', 'Random forest'] ['Machine learning', 'Artificial intelligence', 'Deep learning', 'Computer vision', 'Neural network (machine learning)', 'Convolutional neural network']
+2204 ('Biomedical Engineering', '22') ['Large language model', 'Transformer (deep learning)', 'Generative adversarial network', 'Federated learning', 'Explainable artificial intelligence', 'Self-supervised learning'] ['Machine learning', 'Deep learning', 'Artificial intelligence', 'Convolutional neural network', 'Computer vision', 'Reinforcement learning']
+
+real	2m43.626s
+user	0m0.015s
+sys	0m0.015s

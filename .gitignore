@@ -1,0 +1,23 @@
+# Raw and processed data (OpenAlex-derived, ~19 GB); the knowledge graph is released separately on Zenodo.
+data/
+data_processed/
+
+__pycache__/
+*.pyc
+
+# LaTeX build files
+paper/**/*.aux
+paper/**/*.log
+paper/**/*.out
+paper/**/*.blg
+paper/**/*.synctex.gz
+paper/**/*.before-*.tex
+paper/**/*.before-*.bib
+
+# Knowledge graph release (data, ontology, docs): published on Zenodo only, not in git
+kg_release/
+code/release/*.aux
+code/release/*.log
+
+# Figures written by code/28_paper_figures.py (the article's and others). Not part of the repository.
+paper/

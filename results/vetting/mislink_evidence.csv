@@ -1,0 +1,85 @@
+source,target,n_docs,n_support,n_acronym,rate,base_rate,lift,source_name,phrase,initialism,accepted
+http://en.wikipedia.org/wiki/Attention,Attention (machine learning),30187,0,0,0.0,0.0,0.0,Attention,,,False
+http://en.wikipedia.org/wiki/CNN,Convolutional neural network,27552,12489,27542,0.4532883275261324,0.01315529349068686,34.456724804127916,CNN,convolutional neural network,CNN,True
+http://en.wikipedia.org/wiki/Diffusion,Diffusion model,15252,3310,138,0.2170207185942827,0.0010744277597751438,201.98725937581955,Diffusion,diffusion model,DM,True
+http://en.wikipedia.org/wiki/Reinforcement,Reinforcement learning,10120,9683,1681,0.9568181818181818,0.011616712938688854,82.36565600511217,Reinforcement,reinforcement learning,RL,True
+http://en.wikipedia.org/wiki/Short-term_memory,Long short-term memory,9529,7261,5794,0.7619897156049953,0.0031416267695825203,242.54622572695146,Short-term memory,long short-term memory,LSTM,True
+http://en.wikipedia.org/wiki/Distillation,Knowledge distillation,8672,4056,973,0.4677121771217712,0.001577259951349911,296.53461797560755,Distillation,knowledge distillation,KD,True
+http://en.wikipedia.org/wiki/Master_of_Laws,Large language model,5060,3497,5032,0.6911067193675889,0.008255902906112205,83.71061617693354,Master of Laws,large language model,LLM,True
+http://en.wikipedia.org/wiki/Transformers,Transformer (deep learning),4350,0,0,0.0,0.0,0.0,Transformers,,,False
+http://en.wikipedia.org/wiki/Deputy_lieutenant,Deep learning,3489,2970,3489,0.8512467755803955,0.02998512991980471,28.388964058420182,Deputy lieutenant,deep learning,DL,True
+http://en.wikipedia.org/wiki/GRU_(Russian_Federation),Gated recurrent unit,2999,1408,2999,0.46948982994331445,0.0007306108766470977,642.5990153580606,GRU (Russian Federation),gated recurrent unit,GRU,True
+http://en.wikipedia.org/wiki/American_Broadcasting_Company,Artificial bee colony algorithm,2824,685,0,0.24256373937677053,0.00042117568183185636,575.9205714863849,American Broadcasting Company,artificial bee colony algorithm,ABCA,True
+http://en.wikipedia.org/wiki/Hallucination,Hallucination (artificial intelligence),2704,0,0,0.0,0.0,0.0,Hallucination,,,False
+http://en.wikipedia.org/wiki/Adversarial_system,Adversarial machine learning,2703,37,4,0.01368849426563078,0.00023207639611143104,58.98270782806484,Adversarial system,adversarial machine learning,AML,False
+http://en.wikipedia.org/wiki/Ablation,Ablation (artificial intelligence),2577,0,0,0.0,0.0,0.0,Ablation,,,False
+http://en.wikipedia.org/wiki/Singapore_dollar,Stochastic gradient descent,2575,371,985,0.14407766990291263,0.001405351509785888,102.52073513256732,Singapore dollar,stochastic gradient descent,SGD,False
+http://en.wikipedia.org/wiki/Poison,Adversarial machine learning,2518,0,0,0.0,0.00023207639611143104,0.0,Poison,adversarial machine learning,AML,False
+http://en.wikipedia.org/wiki/N-Methyltryptamine,Neural machine translation,2247,1830,2247,0.8144192256341789,0.0015686645292717098,519.1799842712659,N-Methyltryptamine,neural machine translation,NMT,True
+http://en.wikipedia.org/wiki/Alignment_(Israel),AI alignment,2089,8,1,0.003829583532790809,1.71908441564023e-05,222.76878889420774,Alignment (Israel),ai alignment,AA,False
+http://en.wikipedia.org/wiki/Vintners_Quality_Alliance,Visual question answering,2080,1546,2080,0.7432692307692308,0.0006059772565131811,1226.5629159847244,Vintners Quality Alliance,visual question answering,VQA,True
+http://en.wikipedia.org/wiki/Shap,Shapley value,2029,98,1,0.04829965500246427,0.0002578626623460345,187.3076720880565,Shap,shapley value,SV,False
+http://en.wikipedia.org/wiki/Area_under_the_curve_(pharmacokinetics),Receiver operating characteristic,1995,343,406,0.17192982456140352,0.0013408858441993794,128.2210751237067,Area under the curve (pharmacokinetics),receiver operating characteristic,ROC,False
+http://en.wikipedia.org/wiki/One-shot_(comics),One-shot learning,1909,320,1,0.1676270298585647,0.00016331301948582186,1026.4155937250143,One-shot (comics),one-shot learning,OSL,False
+http://en.wikipedia.org/wiki/One-shot_(comics),One-shot learning (computer vision),1909,320,1,0.1676270298585647,0.00016331301948582186,1026.4155937250143,One-shot (comics),one-shot learning,OSL,False
+http://en.wikipedia.org/wiki/The_Republicans_(France),Logistic regression,1902,902,1899,0.47423764458464773,0.004228947662474966,112.14081668419207,The Republicans (France),logistic regression,LR,True
+http://en.wikipedia.org/wiki/PASCAL_(database),PASCAL VOC,1813,1583,0,0.873138444567016,0.00045555737014466095,1916.637731686249,PASCAL (database),pascal voc,PV,True
+http://en.wikipedia.org/wiki/Federation_(information_technology),Federated learning,1493,1253,120,0.8392498325519089,0.005062703604060477,165.7710777061488,Federation (information technology),federated learning,FL,True
+http://en.wikipedia.org/wiki/Formula_One,F-score,1481,0,3,0.0,0.0010142598052277356,0.0,Formula One,f-score,FS,False
+http://en.wikipedia.org/wiki/WMT_(AM),Workshop on Statistical Machine Translation,1396,37,0,0.02650429799426934,3.0083977273704025e-05,881.0104379860827,WMT (AM),workshop on statistical machine translation,WOSMT,False
+http://en.wikipedia.org/wiki/WMT_(AM),Machine translation,1396,1005,211,0.7199140401146131,0.005518260974205138,130.46031049995983,WMT (AM),machine translation,MT,True
+http://en.wikipedia.org/wiki/Topic_(DJ),Topic model,1377,535,2,0.38852578068264343,0.0022906799838406065,169.61154915722108,Topic (DJ),topic model,TM,True
+http://en.wikipedia.org/wiki/United_Democratic_Alliance_(Kenya),Domain adaptation,1358,1300,70,0.9572901325478645,0.0029783137500966985,321.42017694300466,United Democratic Alliance (Kenya),domain adaptation,DA,True
+http://en.wikipedia.org/wiki/Barisan_Nasional,Bayesian network,1312,808,1310,0.6158536585365854,0.002496970113717434,246.6403803366777,Barisan Nasional,bayesian network,BN,True
+http://id.wikipedia.org/wiki/Pembelajaran_mesin,Machine learning,1212,995,38,0.820957095709571,0.048985310423668355,16.75925065308777,Pembelajaran mesin,machine learning,ML,True
+http://en.wikipedia.org/wiki/Daytime_running_lamp,Deep reinforcement learning,1197,1091,1197,0.9114452798663325,0.002737641931907066,332.93078588674723,Daytime running lamp,deep reinforcement learning,DRL,True
+http://en.wikipedia.org/wiki/Deep_(mixed_martial_arts),Deep learning,1194,381,7,0.31909547738693467,0.02998512991980471,10.641790722279882,Deep (mixed martial arts),deep learning,DL,True
+http://en.wikipedia.org/wiki/North_Eastern_Railway_(United_Kingdom),Named-entity recognition,1172,35,1172,0.029863481228668942,0.00012463362013391668,239.61015652583265,North Eastern Railway (United Kingdom),named-entity recognition,NER,False
+http://en.wikipedia.org/wiki/Milwaukee_County_Transit_System,Monte Carlo tree search,1130,723,1130,0.6398230088495576,0.0004297711039100575,1488.7529734513275,Milwaukee County Transit System,monte carlo tree search,MCTS,True
+http://en.wikipedia.org/wiki/Perturbation_(astronomy),Adversarial machine learning,1130,3,0,0.002654867256637168,0.00023207639611143104,11.439626352015733,Perturbation (astronomy),adversarial machine learning,AML,False
+http://en.wikipedia.org/wiki/Firefly,Firefly algorithm,1038,884,320,0.8516377649325626,0.00041687797079275577,2042.8946228869952,Firefly,firefly algorithm,FA,True
+http://en.wikipedia.org/wiki/Na%c3%afve_Records,Naive Bayes classifier,1013,20,16,0.019743336623889437,0.0005329161688484713,37.04773429290196,Naïve Records,naive bayes classifier,NBC,False
+http://en.wikipedia.org/wiki/Bay_Area_Rapid_Transit,BART (language model),911,0,0,0.0,0.0,0.0,Bay Area Rapid Transit,,,False
+http://en.wikipedia.org/wiki/Forward_pass,Feedforward neural network,853,3,0,0.0035169988276670576,0.000687633766256092,5.114639507620164,Forward pass,feedforward neural network,FNN,False
+http://en.wikipedia.org/wiki/Liberal_Democratic_Party_(Japan),Local differential privacy,816,534,756,0.6544117647058824,0.000343816883128046,1903.3729779411765,Liberal Democratic Party (Japan),local differential privacy,LDP,True
+http://en.wikipedia.org/wiki/Shapley_Supercluster,Shapley value,745,663,29,0.8899328859060402,0.0002578626623460345,3451.189395973154,Shapley Supercluster,shapley value,SV,True
+http://en.wikipedia.org/wiki/Christian_Democrats_(Sweden),Knowledge distillation,741,636,741,0.8582995951417004,0.001577259951349911,544.1712980838178,Christian Democrats (Sweden),knowledge distillation,KD,True
+http://en.wikipedia.org/wiki/Normalnull,Neural network (machine learning),736,542,731,0.7364130434782609,0.065806551430708,11.190573392281133,Normalnull,neural network,NN,True
+http://en.wikipedia.org/wiki/Replay_(sports),Experience replay,711,208,24,0.29254571026722925,0.00028364892858063795,1031.365469036355,Replay (sports),experience replay,ER,True
+http://en.wikipedia.org/wiki/QML,Quantum machine learning,678,599,678,0.883480825958702,0.0006317635227477845,1398.4359560933517,QML,quantum machine learning,QML,True
+http://en.wikipedia.org/wiki/Musical_ensemble,Ensemble learning,654,91,1,0.13914373088685014,0.0016847027273274254,82.59245303626037,Musical ensemble,ensemble learning,EL,False
+http://en.wikipedia.org/wiki/Ne_damo_Crnu_Goru,Discounted cumulative gain,643,85,7,0.1321928460342146,6.016795454740805e-05,2197.0639857809374,Ne damo Crnu Goru,discounted cumulative gain,DCG,False
+http://en.wikipedia.org/wiki/Movement_for_Multi-Party_Democracy,Kernel embedding of distributions,591,0,0,0.0,0.0,0.0,Movement for Multi-Party Democracy,kernel embedding of distributions,KEOD,False
+http://en.wikipedia.org/wiki/Lasso,Lasso (statistics),587,0,0,0.0,0.0,0.0,Lasso,,,False
+http://en.wikipedia.org/wiki/Absa_Group,Sentiment analysis,559,536,18,0.9588550983899821,0.00769720047102913,124.57192741684969,Absa Group,sentiment analysis,SA,True
+http://en.wikipedia.org/wiki/Segmentation_(biology),Image segmentation,554,17,0,0.030685920577617327,0.0024797792695610316,12.374456450331293,Segmentation (biology),image segmentation,IS,False
+http://en.wikipedia.org/wiki/Swarm_(simulation),Swarm intelligence,548,269,0,0.4908759124087591,0.0009583895617194283,512.1882917089457,Swarm (simulation),swarm intelligence,SI,True
+http://en.wikipedia.org/wiki/Canadian_Institute_for_Advanced_Research,CIFAR-10,505,85,0,0.16831683168316833,0.001994137922142667,84.40581256401502,Canadian Institute for Advanced Research,cifar-10,C1,False
+http://en.wikipedia.org/wiki/Israel_Defense_Forces,Tf–idf,481,38,0,0.079002079002079,1.2893133117301726e-05,6127.453915453915,Israel Defense Forces,tf–idf,TI,False
+http://en.wikipedia.org/wiki/ML_(programming_language),Machine learning,481,45,481,0.09355509355509356,0.048985310423668355,1.9098601753453484,ML (programming language),machine learning,ML,False
+http://en.wikipedia.org/wiki/Transfer_of_learning,Transfer learning,474,202,2,0.42616033755274263,0.005135764691725187,82.97894532422366,Transfer of learning,transfer learning,TL,True
+http://en.wikipedia.org/wiki/Hyperparameter_(Bayesian_statistics),Hyperparameter (machine learning),466,0,0,0.0,0.0,0.0,Hyperparameter (Bayesian statistics),,,False
+http://en.wikipedia.org/wiki/Adaptive_Multi-Rate_audio_codec,Abstract Meaning Representation,465,249,457,0.535483870967742,0.0001203359090948161,4449.909216589862,Adaptive Multi-Rate audio codec,abstract meaning representation,AMR,True
+http://en.wikipedia.org/wiki/United_Self-Defense_Forces_of_Colombia,Receiver operating characteristic,450,16,77,0.035555555555555556,0.0013408858441993794,26.516467236467236,United Self-Defense Forces of Colombia,receiver operating characteristic,ROC,False
+http://en.wikipedia.org/wiki/LIME_(telecommunications_company),Local Interpretable Model-agnostic Explanations,449,136,0,0.3028953229398664,0.00015041988636852014,2013.6654152083995,LIME (telecommunications company),local interpretable model-agnostic explanations,LIMAE,True
+http://en.wikipedia.org/wiki/LIME_(telecommunications_company),Local interpretable model-agnostic explanations,449,136,0,0.3028953229398664,0.00015041988636852014,2013.6654152083995,LIME (telecommunications company),local interpretable model-agnostic explanations,LIMAE,True
+http://en.wikipedia.org/wiki/Q_value_(nuclear_science),Q-learning,427,120,4,0.2810304449648712,0.0009369010065239254,299.9574586941108,Q value (nuclear science),q-learning,QL,True
+http://en.wikipedia.org/wiki/Championship_Auto_Racing_Teams,Decision tree learning,427,0,0,0.0,6.87633766256092e-05,0.0,Championship Auto Racing Teams,decision tree learning,DTL,False
+http://en.wikipedia.org/wiki/SOM_(architectural_firm),Self-organizing map,407,61,407,0.14987714987714987,0.0006231681006695834,240.5083792256206,SOM (architectural firm),self-organizing map,SOM,False
+http://en.wikipedia.org/wiki/TCN,Temporal convolutional network,404,266,404,0.6584158415841584,0.00017620615260312356,3736.6223134508577,TCN,temporal convolutional network,TCN,True
+http://en.wikipedia.org/wiki/Sentiment,Sentiment analysis,404,229,0,0.5668316831683168,0.00769720047102913,73.64127844945298,Sentiment,sentiment analysis,SA,True
+http://en.wikipedia.org/wiki/Dropout_(streaming_service),Dropout (neural networks),403,0,0,0.0,0.0,0.0,Dropout (streaming service),,,False
+http://en.wikipedia.org/wiki/Q-function,Q-learning,396,121,4,0.3055555555555556,0.0009369010065239254,326.1343017329256,Q-function,q-learning,QL,True
+http://en.wikipedia.org/wiki/Naam_Tamilar_Katchi,Neural tangent kernel,391,347,391,0.887468030690537,0.00017620615260312356,5036.532593100867,Naam Tamilar Katchi,neural tangent kernel,NTK,True
+http://en.wikipedia.org/wiki/KGC,Knowledge graph,384,254,156,0.6614583333333334,0.004379367548843486,151.0396937356886,KGC,knowledge graph,KG,True
+http://en.wikipedia.org/wiki/Capsule_(fruit),Capsule neural network,373,15,55,0.040214477211796246,8.59542207820115e-06,4678.592493297587,Capsule (fruit),capsule neural network,CNN,False
+http://en.wikipedia.org/wiki/Anomaly_(natural_sciences),Anomaly detection,370,316,4,0.8540540540540541,0.006631368133332188,128.79002294582332,Anomaly (natural sciences),anomaly detection,AD,True
+http://en.wikipedia.org/wiki/Ensemble_(political_coalition),Ensemble learning,367,81,0,0.22070844686648503,0.0016847027273274254,131.00735416782518,Ensemble (political coalition),ensemble learning,EL,True
+http://en.wikipedia.org/wiki/KWS_(band),Keyword spotting,367,297,0,0.8092643051771117,0.00021488555195502875,3766.024741144414,KWS (band),keyword spotting,KS,True
+http://en.wikipedia.org/wiki/Stacking_(video_game),Ensemble learning,360,38,0,0.10555555555555556,0.0016847027273274254,62.65530045351474,Stacking (video game),ensemble learning,EL,False
+http://en.wikipedia.org/wiki/Cross-linking_immunoprecipitation,Contrastive Language-Image Pre-training,356,13,0,0.03651685393258427,5.1572532469206903e-05,708.067883895131,Cross-linking immunoprecipitation,contrastive language-image pre-training,CLIPT,False
+http://en.wikipedia.org/wiki/SpaceXAI,Explainable artificial intelligence,352,144,0,0.4090909090909091,0.0008638399188592155,473.572591587517,SpaceXAI,explainable artificial intelligence,EAI,True
+http://en.wikipedia.org/wiki/Political_action_committee,Probably approximately correct learning,352,0,0,0.0,1.71908441564023e-05,0.0,Political action committee,probably approximately correct learning,PACL,False
+http://en.wikipedia.org/wiki/Society_of_the_Divine_Word,Singular value decomposition,346,95,346,0.2745664739884393,0.0006790383441778908,404.34605253530407,Society of the Divine Word,singular value decomposition,SVD,True
+http://en.wikipedia.org/wiki/Dialog_Axiata,Dialogue system,341,3,0,0.008797653958944282,0.0012162522240654627,7.233412432774111,Dialog Axiata,dialogue system,DS,False
+http://en.wikipedia.org/wiki/Retriever,Retrieval-augmented generation,329,17,22,0.05167173252279635,0.00038679399351905177,133.58980074299222,Retriever,retrieval-augmented generation,RAG,False

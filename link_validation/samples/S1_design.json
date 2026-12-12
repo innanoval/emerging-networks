@@ -1,0 +1,42 @@
+{
+ "seed": 20261201,
+ "edges": "d:\\Users\\Inna\\Desktop\\Emerging Networks\\data_processed\\kg\\edges_paper_concept.parquet",
+ "n_edges": 39191609,
+ "s0_excluded": 200,
+ "R1": {
+  "frame": 39191409,
+  "n": 2000,
+  "p": 5.103159215327012e-05,
+  "s0_links_displaced": [],
+  "no_input": 0,
+  "no_abstract": 174
+ },
+ "A1": {
+  "cap": 30,
+  "concepts": 316,
+  "zero_link_concepts_not_sampled": [
+   "http://en.wikipedia.org/wiki/Local_interpretable_model-agnostic_explanations"
+  ],
+  "frame": 2382016,
+  "n": 9480,
+  "concepts_below_cap": 0,
+  "no_input": 0,
+  "no_abstract": 727
+ },
+ "M1": {
+  "frame": 12309,
+  "n": 2000,
+  "p": 0.16248273620927775,
+  "no_input": 0,
+  "no_abstract": 280
+ },
+ "unique_links": 13429,
+ "overlaps": {
+  "R1&A1": 1,
+  "R1&M1": 1,
+  "A1&M1": 49,
+  "S0 links in A1 or M1 (allowed)": 7
+ },
+ "papers_missing": 0,
+ "no_input_total": 0
+}

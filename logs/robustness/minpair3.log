@@ -1,0 +1,109 @@
+C:\Python39\lib\site-packages\scipy\__init__.py:177: UserWarning: A NumPy version >=1.18.5 and <1.26.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+focal 184 match rows 552 controls 453 study concepts 637 | LEGACY_SORT False LEGACY_ENTRY False LEGACY_PVAL False
+majority non-CS neighbours 7124
+hub neighbours excluded 18 field-characteristic neighbours 1339 corpus non-CS share 2012/2023 0.345 0.33
+pair rows 1140617
+metrics 0
+metrics 200
+metrics 400
+metrics 600
+
+Difference-in-differences, T+4..T+8 vs T-4..T-1, focal minus controls
+         metric   n    did  ci_low  ci_high
+   noncs_share 182  0.020  -0.005    0.043
+  excess_noncs 182  0.020  -0.006    0.043
+    eff_fields 182  0.263   0.152    0.361
+   rare_fields 109  0.252   0.135    0.364
+   rare_degree 109 17.896  15.901   19.908
+      rare_new 109  2.718   1.548    3.914
+ foreign_share 123 -0.000  -0.002    0.002
+majority_share 123  0.003  -0.017    0.019
+
+Focal mean by relative quarter
+      noncs_share  excess_noncs  eff_fields  rare_fields  rare_degree  rare_new  foreign_share  majority_share
+rel                                                                                                          
+-4         0.158        -0.186       1.601        2.021       10.802     6.249          0.000           0.020
+-3         0.162        -0.182       1.618        2.025       12.047     6.922          0.000           0.019
+-2         0.149        -0.194       1.595        2.000       13.284     7.725          0.000           0.031
+-1         0.150        -0.193       1.642        2.062       15.854     9.312          0.000           0.027
+ 0         0.153        -0.190       1.740        2.014       16.816    10.679          0.000           0.028
+ 1         0.155        -0.188       1.754        2.018       17.528    10.604          0.003           0.031
+ 2         0.155        -0.187       1.800        2.060       18.276    10.396          0.002           0.030
+ 3         0.155        -0.187       1.811        2.070       19.597     9.956          0.002           0.030
+ 4         0.156        -0.185       1.843        2.095       21.284     8.744          0.002           0.029
+ 5         0.162        -0.178       1.885        2.131       23.050     8.807          0.003           0.031
+ 6         0.166        -0.174       1.915        2.133       24.721     8.575          0.003           0.030
+ 7         0.170        -0.169       1.929        2.146       26.305     8.225          0.002           0.029
+ 8         0.171        -0.169       1.941        2.169       26.032     7.721          0.003           0.029
+
+Controls mean by relative quarter
+      noncs_share_ctrl  excess_noncs_ctrl  eff_fields_ctrl  rare_fields_ctrl  rare_degree_ctrl  rare_new_ctrl  foreign_share_ctrl  majority_share_ctrl
+rel                                                                                                                                                  
+-4              0.219             -0.125            2.124             2.622            11.476          2.345               0.003                0.098
+-3              0.222             -0.121            2.170             2.684            11.882          2.333               0.004                0.089
+-2              0.226             -0.117            2.218             2.669            12.561          2.383               0.004                0.071
+-1              0.228             -0.115            2.208             2.645            13.466          2.467               0.004                0.077
+ 0              0.230             -0.113            2.242             2.641            12.707          2.240               0.003                0.059
+ 1              0.222             -0.120            2.223             2.626            11.769          2.178               0.003                0.064
+ 2              0.224             -0.118            2.244             2.600            12.183          2.262               0.004                0.066
+ 3              0.223             -0.118            2.271             2.577            11.267          2.126               0.004                0.066
+ 4              0.223             -0.118            2.248             2.556            11.517          2.293               0.004                0.078
+ 5              0.221             -0.119            2.262             2.527            11.521          2.080               0.005                0.079
+ 6              0.214             -0.125            2.217             2.572            11.771          2.052               0.004                0.075
+ 7              0.214             -0.125            2.222             2.550            11.704          2.126               0.003                0.065
+ 8              0.217             -0.123            2.244             2.607            11.526          2.082               0.003                0.064
+
+Lead-lag n 184 raw network vs frequency {'earlier': 1, 'within 1 quarter': 46, 'later': 137} median 3.0
+observed vs size-expected network {'earlier': 0, 'within 1 quarter': 9, 'later': 175} median 9.0
+
+Precedence from 94 concepts; edges with q<0.05: 59 of 201
+Field entries 676 (last entry quarter 2023Q4); right-censored candidates (active only after it, window incomplete) 154
+
+Cluster scores { "2": { "silhouette": 0.39255915016772763, "stability_ari": 0.6275699755893617 }, "3": { "silhouette": 0.3604968542935616, "stability_ari": 0.7807253069289488 }, "4": { "silhouette": 0.23945799821784045, "stability_ari": 0.7249279429435009 }, "5": { "silhouette": 0.24673986355675886, "stability_ari": 0.6969602477258446 }, "6": { "silhouette": 0.2481680984315515, "stability_ari": 0.6618063256980389 }, "7": { "silhouette": 0.2240947002650578, "stability_ari": 0.6067380245642654 } } chosen 3 labels {0: 'close', 2: 'intermediate1', 1: 'spread'}
+             df  fields_by_t8  end_noncs_share  end_rare_fields  end_majority_share    n           type
+cluster                                                                                                
+0.0      1431.0           0.0             0.17             2.41                0.02  122          close
+1.0       444.0           1.0             0.48             3.19                0.27    4         spread
+2.0       809.0           1.0             0.29             3.01                0.05   41  intermediate1
+cluster 0 close ['Neural tangent kernel', 'Model compression', 'Proximal policy optimization', 'Neuro-symbolic AI', 'AlexNet', 'Inception (deep learning architecture)', 'Stochastic gradient descent', 'Knowledge graph', 'Autoencoder', 'Meta-learning (computer science)', 'Quantum machine learning', 'Mode collapse', 'CIFAR-10', 'RCNN']
+cluster 1 spread ['Ethics of artificial intelligence', 'Trustworthy AI', 'Artificial Intelligence Act', 'Thompson sampling']
+cluster 2 intermediate1 ['Confusion matrix', 'Sparse dictionary learning', 'Random forest', 'Sample complexity', 'Human-in-the-loop', 'Hyperparameter (machine learning)', 'Multimodal learning', 'Siri', 'Grey Wolf Optimization', 'Temporal convolutional network', 'Multi-task learning', 'Algorithmic bias', 'Inpainting', 'Google Assistant']
+Early breadth AUROC, frequency only: 0.909 +/- 0.049 (n=150, cohort 168 with take-off <= 2021Q4, cut=1.0)
+Early breadth AUROC, network and field features: 0.932 +/- 0.050 (n=150, cohort 168 with take-off <= 2021Q4, cut=1.0)
+
+Top by end non-CS share:
+                    name    df takeoff  end_noncs_share  fields_entered
+ Neuromorphic computing  4131  2014Q2             0.64               3
+                ChatGPT  8561  2023Q1             0.44              12
+               LightGBM  1085  2019Q3             0.43               5
+                 Kaggle  2296  2019Q2             0.42               8
+                 VGGNet  1653  2017Q3             0.42               2
+                  U-Net  3079  2018Q4             0.41               7
+      Gradient boosting  5138  2017Q3             0.41              14
+                XGBoost  5236  2019Q2             0.40              14
+                AlexNet  1977  2016Q2             0.39               3
+        Synthetic media  2209  2023Q2             0.36               5
+          Random forest 25461  2014Q2             0.36              19
+                 OpenAI  2630  2019Q3             0.35               6
+      Transfer learning 17217  2016Q1             0.33              16
+Residual neural network  5694  2017Q3             0.32               9
+   Gated recurrent unit  2821  2017Q2             0.32               7
+
+Lowest:
+                           name    df takeoff  end_noncs_share  fields_entered
+                    PASCAL VOC  1186  2014Q2             0.01               0
+    Neural machine translation  4510  2016Q2             0.05               0
+  Adversarial machine learning 11831  2017Q4             0.08               8
+                         GloVe  1070  2016Q2             0.08               2
+            Federated learning 12096  2020Q2             0.09              10
+     Visual question answering  1123  2016Q2             0.09               0
+     Catastrophic interference  2787  2018Q2             0.11               2
+              Interpretability  1665  2011Q2             0.11               0
+   Fine-tuning (deep learning)  8518  2019Q4             0.11               8
+      Quantum machine learning  1837  2018Q3             0.11               3
+            Zero-shot learning  6068  2018Q2             0.11               6
+        Knowledge distillation  4910  2019Q2             0.12               3
+                      CIFAR-10  6173  2016Q3             0.12               3
+Retrieval-augmented generation  1472  2024Q1             0.12               0
+                         GPT-2  1022  2019Q3             0.12               0

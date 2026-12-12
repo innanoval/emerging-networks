@@ -1,0 +1,7 @@
+documents 4638698 | other record types 213754 {'dataset': 100676, 'libguides': 27366, 'other': 16753, 'peer-review': 16486, 'paratext': 15887, 'report': 9799, 'reference-entry': 5870, 'letter': 4334, 'erratum': 4245, 'editorial': 4131}
+paratext 15887 retracted 4002
+title groups collapsed 273754 copies removed 325573 by type {'preprint': 153541, 'article': 142297, 'book-chapter': 25690, 'book': 1521, 'review': 1497}
+groups left alone as too large or too spread 8142
+main corpus removes 543324 keeps 4095374 (88.3%)
+variant no_abstract removes 1567312 | late_records removes 251381
+variant share02 removes links 15181516

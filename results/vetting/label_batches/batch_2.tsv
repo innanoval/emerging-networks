@@ -1,0 +1,939 @@
+id	name	lang	df_2010_2024	onset	ai_lift	cs_lift
+2	Batam	en	652	2019Q1	0.54	1.05
+6	Cyberattack	en	7174	2022Q2	0.44	1.16
+10	Greater-than sign	en	1250	2014Q2	0.76	0.71
+14	Apache Spark	en	2191	2016Q2	0.9	1.33
+18	Respiratory system	en	1090	2021Q1	0.86	0.82
+22	Fact-checking	en	2002	2020Q2	0.74	0.61
+26	Electrical engineering	en	3709	2012Q1	0.99	0.98
+30	Maharashtra	en	356	2015Q4	0.97	0.78
+34	United Self-Defense Forces of Colombia	en	429	2021Q3	1.35	1.16
+38	Legal research	en	346	2024Q1	0.68	0.49
+42	SIAM Journal on Computing	en	451	2017Q2	1.03	1.45
+46	ISO/IEC 27001	en	326	2016Q1	0.79	1.21
+50	HTML	en	5511	2011Q1	0.88	1.15
+54	Attack surface	en	1305	2020Q3	0.93	1.35
+58	Hemoglobin	en	1134	2019Q3	0.52	0.59
+62	Social support	en	468	2024Q1	0.59	0.48
+66	Cirebon	en	452	2024Q1	0.57	1.02
+70	DBpedia	en	1974	2013Q2	1.58	1.36
+74	Domain of discourse	en	466	2010Q1	1.31	1.23
+78	Mitigation	en	321	2024Q2	0.82	0.85
+82	Heavy metal element	en	703	2016Q1	0.87	0.64
+86	Data re-identification	en	741	2017Q4	1.52	1.34
+90	Stream	en	4323	2014Q2	1.12	1.25
+94	Social justice	en	758	2023Q3	0.73	0.61
+98	Monogamy	en	425	2014Q3	1.34	0.98
+102	Marathi language	en	867	2015Q4	1.57	1.43
+106	National Natural Science Foundation of China	en	345	2011Q3	0.67	0.77
+110	Game design	en	1280	2011Q1	0.79	0.64
+114	Code generation (compiler)	en	1643	2024Q2	0.71	1.43
+118	Reading comprehension	en	4321	2020Q1	0.91	0.82
+122	Vectorization (mathematics)	en	437	2023Q3	0.97	1.17
+126	Strain (mechanics)	en	335	2011Q3	0.56	0.42
+130	Greenschist	en	832	2015Q1	0.29	0.21
+134	Pedagogy	en	8429	2024Q3	0.89	0.81
+138	Open educational resources	en	1237	2016Q1	0.45	1.42
+142	Leadership	en	5999	2024Q1	0.73	0.6
+146	Mbox	en	329	2014Q1	0.89	1.05
+150	Soundness	en	1519	2012Q1	1.6	1.44
+154	Named entity	en	2169	2022Q3	1.67	1.31
+158	Crowdsourcing software development	en	5054	2014Q2	0.66	1.33
+162	Atomic physics	en	315	2011Q4	0.79	0.62
+166	Protein folding	en	553	2018Q1	0.75	0.71
+170	Aegean Sea	en	399	2017Q1	0.49	0.37
+174	Spectral method	en	473	2012Q1	1.11	1.0
+178	Liberal Democratic Party (Japan)	en	797	2020Q2	1.41	1.18
+182	Morphism	en	1338	2014Q1	0.87	1.27
+186	Aftershock	en	1760	2012Q4	0.55	0.39
+190	Magnon	en	461	2022Q1	0.44	0.33
+194	Function	en	623	2016Q3	1.02	1.09
+198	Coupling	en	380	2014Q3	1.09	1.02
+202	Path (graph theory)	en	693	2014Q3	0.7	1.17
+206	Voluntary Aid Detachment	en	565	2024Q1	0.38	1.46
+210	Ridgecrest, California	en	365	2019Q1	0.55	0.4
+214	Naples	en	693	2012Q1	1.02	0.75
+218	Optical filter	en	351	2024Q2	0.63	0.55
+222	Meat	en	485	2017Q1	0.97	0.99
+226	Greenhouse gas emissions	en	6329	2022Q4	0.58	0.51
+230	Regular graph	en	681	2014Q4	0.8	0.7
+234	Central Italy	en	683	2016Q4	0.87	0.64
+238	National Health Service	en	593	2022Q4	0.6	0.54
+242	Salt	en	1114	2014Q4	0.75	0.62
+246	Kewirausahaan	id	317	2018Q3	0.74	1.14
+250	Latent space	en	7524	2021Q1	1.15	1.29
+254	Wilcoxon signed-rank test	en	522	2023Q1	0.82	0.83
+258	Variational Bayesian methods	en	4464	2018Q1	1.55	1.3
+262	Instagram	en	3598	2023Q2	0.75	0.9
+266	Sulfuric acid	en	336	2012Q4	0.82	0.62
+270	Integrity	en	335	2024Q3	1.07	1.05
+274	Serialization	en	476	2011Q4	0.96	1.3
+278	Colorectal polyp	en	304	2021Q1	0.31	0.41
+282	Drug design	en	373	2023Q4	0.84	1.01
+286	Chlorophyll	en	476	2022Q3	0.65	0.49
+290	Monograph	en	569	2015Q4	0.98	0.88
+294	Metaprogramming	en	444	2010Q1	1.38	1.49
+298	Adat	en	356	2017Q3	1.1	1.2
+302	Building-integrated photovoltaics	en	455	2018Q1	0.49	0.36
+306	Variety (magazine)	en	937	2017Q3	0.91	0.96
+310	Motor vehicle	en	1049	2017Q1	0.72	0.69
+314	Florence	en	935	2013Q1	1.18	0.9
+318	Cohort study	en	675	2024Q1	0.64	0.54
+322	Varieties of Arabic	en	780	2016Q3	1.41	1.06
+326	Bay Area Rapid Transit	en	877	2021Q1	1.52	1.17
+330	Siswa Assembly constituency	en	387	2022Q4	0.29	1.08
+334	Variational autoencoder	en	4371	2019Q1	1.1	1.35
+338	Italians	en	801	2014Q2	1.51	1.11
+342	Quantum annealing	en	2022	2022Q1	1.77	1.3
+346	Gamification	en	1345	2024Q2	0.51	0.74
+350	Platinum group	en	981	2014Q4	0.67	0.49
+354	Solar thermal collector	en	1576	2013Q1	0.38	0.27
+358	Sustainable energy	en	1284	2022Q2	0.63	0.49
+362	Medical imaging	en	44039	2023Q1	0.7	0.77
+366	Solar water heating	en	913	2011Q2	0.35	0.26
+370	Supply chain management	en	1606	2022Q4	0.81	0.89
+374	Memory footprint	en	2322	2021Q1	0.91	1.3
+378	Timestamp	en	1364	2023Q2	0.74	1.26
+382	Anomaly	en	5113	2024Q1	1.11	1.28
+386	Alan Turing	en	2659	2012Q1	0.84	1.39
+390	Linguistic typology	en	2138	2012Q3	0.77	0.57
+394	Multipartite	en	565	2015Q2	1.47	1.1
+398	Local consistency	en	397	2010Q1	0.59	1.36
+402	Kazakh language	en	442	2023Q1	1.72	1.32
+406	Benchmark (computing)	en	13570	2023Q1	1.14	1.32
+410	Guyanese dollar	en	1427	2016Q1	0.36	0.42
+414	Generalized additive model	en	328	2020Q2	0.92	0.71
+418	Gasoline	en	548	2011Q4	0.66	0.55
+422	Rajasthan	en	520	2017Q2	0.92	0.66
+426	Alice and Bob	en	1194	2017Q2	1.41	1.18
+430	Chemical substance	en	758	2016Q2	0.98	0.83
+434	Social networking service	en	4455	2014Q3	0.78	0.92
+438	Volcanic arc	en	3199	2017Q1	0.23	0.17
+442	Prototype-based programming	en	583	2022Q2	1.42	1.32
+446	Design pattern	en	1112	2010Q1	0.8	1.28
+450	Melanoma	en	3800	2022Q4	0.22	0.18
+454	Quantum Heisenberg model	en	394	2024Q3	1.04	0.77
+458	Ethnicity	en	828	2015Q3	0.71	1.0
+462	Inclusion (mineral)	en	655	2014Q3	0.58	0.44
+466	CNKI	en	386	2011Q1	1.25	1.13
+470	Structured prediction	en	953	2014Q2	1.66	1.41
+474	Customer satisfaction	en	3883	2023Q4	0.74	0.74
+478	Mantle wedge	en	372	2012Q4	0.09	0.06
+482	Pyramid	en	395	2020Q1	0.93	1.05
+486	Sexual orientation	en	715	2021Q1	0.79	0.68
+490	Surabaya	en	4074	2016Q1	0.66	0.99
+494	Social constructionism	en	785	2011Q1	0.96	0.82
+498	Mato Grosso	en	312	2016Q4	0.87	0.63
+502	Rio Grande do Sul	en	744	2014Q1	0.77	0.57
+506	Safety-critical system	en	3360	2021Q2	0.83	1.19
+510	RSA cryptosystem	en	2465	2011Q2	1.06	1.45
+514	Materials science	en	6607	2024Q3	0.83	0.69
+518	Weak interaction	en	1485	2012Q3	0.55	0.42
+522	Rubidium	en	2734	2013Q1	0.41	0.3
+526	Strategic planning	en	843	2024Q1	0.76	0.82
+530	Pregnancy	en	3518	2020Q4	0.73	0.68
+534	Northeast Region, Brazil	en	904	2013Q3	0.78	0.57
+538	EfficientNet	en	888	2021Q1	0.5	0.98
+542	Speech corpus	en	1648	2012Q3	1.58	1.33
+546	Llama (language model)	en	1382	2023Q1	1.63	1.32
+550	Human-in-the-loop	en	1570	2022Q2	1.06	1.02
+554	Reversible computing	en	1303	2012Q1	1.86	1.44
+558	Ferroelectricity	en	357	2022Q1	0.79	0.68
+562	Convex optimization	en	5656	2019Q1	0.81	0.84
+566	Late modern period	en	733	2011Q3	0.86	0.71
+570	Mobile network operator	en	360	2016Q4	0.86	1.26
+574	Financial services	en	1244	2024Q2	0.58	0.77
+578	Pareto distribution	en	456	2016Q2	0.63	0.84
+582	Gradient boosting	en	5618	2021Q4	0.96	0.97
+586	Network interface controller	en	543	2014Q2	0.56	1.09
+590	North	en	507	2016Q1	0.68	0.6
+594	Financial risk	en	800	2022Q2	0.79	0.74
+598	Web standards	en	353	2010Q1	1.19	1.22
+602	Head	en	592	2015Q3	1.02	0.81
+606	Salatiga	en	416	2015Q4	0.61	0.94
+610	Cattle	en	443	2015Q3	1.1	0.96
+614	Causal inference	en	3173	2021Q4	1.22	0.94
+618	Medical image computing	en	1823	2022Q2	0.85	0.96
+622	NoSQL	en	1184	2015Q2	0.74	1.33
+626	Simple group	en	974	2012Q1	0.12	0.11
+630	Histopathology	en	9698	2023Q1	1.31	1.01
+634	Thrust	en	313	2015Q1	0.36	0.28
+638	Commutative property	en	3163	2016Q1	0.89	1.03
+642	Sleman Regency	en	607	2015Q1	0.71	0.9
+646	Unit interval	en	432	2011Q1	0.58	0.95
+650	Concentrated solar power	en	1520	2016Q1	0.47	0.33
+654	OCaml	en	499	2013Q1	1.38	1.5
+658	Brain tumor	en	3577	2022Q1	0.47	0.57
+662	Administrative division	en	607	2013Q1	0.81	0.82
+666	Bali	en	1741	2015Q3	0.89	1.08
+670	Arizona	en	870	2011Q1	0.95	0.73
+674	Carbon footprint	en	471	2021Q3	0.84	0.9
+678	Variance reduction	en	1149	2018Q1	1.42	1.11
+682	Semantic parsing	en	1556	2020Q4	1.97	1.48
+686	AMC (TV channel)	en	686	2021Q4	1.65	1.37
+690	Smart city	en	4702	2022Q3	0.87	1.03
+694	Canadian Institute for Advanced Research	en	482	2018Q1	0.99	1.41
+698	Probability amplitude	en	662	2011Q4	0.97	0.78
+702	Gland	en	715	2016Q1	1.02	0.83
+706	Sfermion	en	352	2014Q1	0.04	0.05
+710	Talent agent	en	323	2023Q1	1.13	0.97
+714	Music Canada	en	403	2018Q3	0.96	0.95
+718	Skin condition	en	2038	2022Q1	0.3	0.27
+722	Synthetic media	en	2391	2023Q1	0.96	0.9
+726	3D	en	671	2014Q3	1.57	1.39
+730	Sukoharjo Regency	en	483	2015Q1	0.47	0.92
+734	Network architecture	en	5429	2019Q2	1.08	1.24
+738	Coagulation	en	365	2018Q3	0.95	0.81
+742	Discrete optimization	en	933	2015Q1	1.26	1.18
+746	Referendum	en	328	2016Q2	0.77	0.57
+750	Afghanistan	en	544	2012Q1	1.49	1.09
+754	Particle detector	en	633	2011Q3	0.14	0.15
+758	SMS gateway	en	461	2013Q1	0.44	0.96
+762	Stem cell	en	608	2011Q4	0.85	0.74
+766	Research and development	en	31986	2024Q1	0.84	0.91
+770	Council of Europe	en	412	2012Q1	0.81	0.66
+774	Early modern period	en	1481	2016Q1	1.07	0.82
+778	Causal graph	en	824	2022Q3	1.66	1.29
+782	Vanishing gradient problem	en	588	2019Q2	1.3	1.32
+786	Charge qubit	en	355	2010Q1	1.1	0.79
+790	Feature engineering	en	29798	2022Q3	0.96	1.16
+794	Music genre	en	336	2013Q1	0.9	1.26
+798	Centrality	en	833	2017Q1	0.49	0.49
+802	Graph coloring	en	979	2011Q4	0.76	0.96
+806	Ambidexterity	en	329	2023Q3	0.54	0.46
+810	Confirmation bias	en	472	2014Q1	1.26	0.94
+814	Rate–distortion theory	en	349	2012Q3	0.63	0.76
+818	Business model	en	1729	2011Q1	0.63	1.05
+822	Misogyny	en	552	2020Q1	1.37	1.05
+826	Public opinion	en	2010	2024Q2	1.02	0.94
+830	RC Lens	en	425	2024Q1	0.89	0.9
+834	Calorie	en	424	2015Q3	1.19	1.09
+838	Philosophy of science	en	631	2013Q1	0.9	0.82
+842	Framework	en	870	2024Q3	0.92	1.11
+846	Detritus	en	347	2012Q4	0.34	0.24
+850	Friedman test	en	313	2021Q1	1.23	1.2
+854	Mask	en	551	2022Q1	0.95	1.16
+858	Blog	en	574	2010Q1	1.14	1.2
+862	Trait theory	en	1116	2024Q3	0.82	0.75
+866	WhatsApp	en	1528	2020Q1	0.72	1.0
+870	Nowcasting (meteorology)	en	345	2022Q1	1.07	0.91
+874	BBC News	en	4963	2020Q4	1.06	1.01
+878	Flight	en	713	2011Q2	0.7	0.61
+882	Transition system	en	1308	2011Q1	0.73	1.42
+886	GPT-3	en	2975	2023Q1	1.64	1.34
+890	Card game	en	670	2020Q4	1.21	1.12
+894	Fire	en	1207	2017Q1	0.81	0.8
+898	Theta	en	664	2020Q1	0.79	0.92
+902	Nilpotent group	en	515	2011Q1	0.13	0.18
+906	Reading, Berkshire	en	4317	2012Q3	1.12	0.95
+910	Boolean algebra (structure)	en	344	2013Q1	0.87	1.42
+914	Genetic variation	en	325	2016Q2	0.6	0.54
+918	OAuth	en	321	2013Q4	0.55	1.13
+922	Javanese people	en	628	2017Q3	1.01	1.09
+926	Latin America	en	1447	2014Q4	0.78	0.67
+930	Nitrogen-vacancy center	en	309	2014Q1	0.98	0.71
+934	Single-shot	en	312	2018Q3	0.84	1.06
+938	MapReduce	en	4234	2013Q2	0.86	1.32
+942	Meta Platforms	en	2536	2023Q2	1.05	1.19
+946	Adaptive learning	en	2068	2024Q2	1.04	1.15
+950	Quantifier (linguistics)	en	423	2010Q1	1.1	0.98
+954	Medical test	en	501	2017Q4	0.89	0.72
+958	Granitoid	en	3017	2014Q1	0.34	0.24
+962	Stack Overflow	en	1112	2018Q1	0.51	1.43
+966	Apennine Mountains	en	466	2021Q1	0.46	0.33
+970	Xilinx ISE	en	509	2013Q3	1.03	1.23
+974	Genesis creation narrative	en	318	2013Q4	1.22	1.18
+978	Productivity	en	10206	2024Q2	0.77	0.93
+982	Biodegradation	en	451	2015Q2	0.65	0.54
+986	Homology (mathematics)	en	379	2024Q1	0.53	0.83
+990	Embodied agent	en	695	2023Q1	1.03	0.97
+994	Compositional data	en	830	2016Q2	2.01	1.47
+998	LGBTQ people	en	719	2023Q1	0.63	0.49
+1002	Reddit	en	3479	2023Q1	0.92	0.77
+1006	Energy harvesting	en	494	2023Q4	0.62	0.58
+1010	Oklahoma	en	549	2014Q4	0.81	0.61
+1014	Liver cancer	en	652	2022Q3	0.88	1.02
+1018	Nanosecond	en	374	2023Q1	0.62	0.62
+1022	COVID-19	en	22905	2020Q2	0.49	0.51
+1026	Diponegoro University	en	360	2013Q1	0.5	1.0
+1030	Sampling (signal processing)	en	5772	2011Q1	0.77	0.84
+1034	Clustered file system	en	667	2013Q1	0.6	1.39
+1038	Logit	en	1950	2023Q1	0.82	0.69
+1042	Field research	en	1018	2014Q4	0.94	0.76
+1046	Functional encryption	en	404	2014Q1	2.09	1.51
+1050	Microdata (statistics)	en	390	2010Q1	1.8	1.36
+1054	Mixtepec Mixtec	en	543	2019Q1	1.93	1.49
+1058	Dropout (streaming service)	en	377	2022Q2	1.17	1.39
+1062	Lembaga	id	2397	2016Q1	0.58	1.17
+1066	Metatheory	en	473	2012Q1	1.45	1.2
+1070	Kurdistan Region	en	428	2023Q3	1.11	0.8
+1074	Screenplay	en	303	2018Q1	0.9	1.01
+1078	Topic (DJ)	en	1353	2015Q4	1.26	1.14
+1082	Suffrage	en	983	2012Q2	1.18	0.89
+1086	Symbolic execution	en	734	2018Q3	0.61	1.48
+1090	Data extraction	en	1081	2024Q2	0.76	1.19
+1094	Task (computing)	en	665	2015Q1	1.32	1.2
+1098	Square matrix	en	452	2014Q3	0.79	1.11
+1102	Emergency department	en	1723	2024Q3	0.8	0.66
+1106	Tamperproofing	en	333	2015Q1	1.2	1.5
+1110	Laser ablation	en	539	2011Q4	0.47	0.36
+1114	Adult	en	1284	2016Q1	0.78	0.77
+1118	Work engagement	en	409	2023Q3	0.62	0.45
+1122	Poetry	en	5114	2016Q4	1.02	0.79
+1126	Organizational commitment	en	1430	2024Q3	0.67	0.48
+1130	Production (economics)	en	6377	2017Q1	0.76	0.86
+1134	False discovery rate	en	627	2018Q4	0.78	0.66
+1138	Paul Dirac	en	906	2014Q1	0.67	0.52
+1142	Non-small-cell lung cancer	en	537	2022Q1	0.6	0.44
+1146	Extraction (military)	en	320	2024Q2	1.3	1.39
+1150	Atari 2600	en	400	2017Q1	1.93	1.39
+1154	Learning analytics	en	1567	2016Q2	0.54	1.37
+1158	Zoom (software)	en	394	2020Q2	0.9	1.11
+1162	OpenCV	en	760	2023Q1	1.29	1.27
+1166	Shale gas	en	402	2014Q4	0.25	0.18
+1170	Parametric equation	en	486	2012Q1	0.92	0.98
+1174	Gresik Regency	en	463	2017Q3	0.53	0.87
+1178	Round-robin tournament	en	308	2017Q1	0.99	1.04
+1182	Tertiary education	en	9999	2024Q1	0.85	0.86
+1186	Partially ordered set	en	5698	2011Q1	0.84	1.15
+1190	Tegal	en	355	2018Q4	0.5	0.99
+1194	Clinical decision support system	en	2161	2024Q2	0.86	0.69
+1198	Level of measurement	en	708	2015Q3	1.14	1.09
+1202	Intuitionistic type theory	en	340	2014Q3	1.56	1.24
+1206	Metabolic pathway	en	402	2016Q3	0.98	0.83
+1210	Adversary (cryptography)	en	1562	2011Q1	1.73	1.44
+1214	COVID-19 vaccine	en	1661	2021Q1	0.4	0.38
+1218	FMRIB Software Library	en	344	2021Q1	1.64	1.37
+1222	Upwelling	en	651	2023Q1	0.34	0.25
+1226	Ambulatory care	en	335	2016Q4	1.28	0.97
+1230	Harvard University	en	535	2015Q4	1.05	0.85
+1234	Lemmatization	en	1144	2019Q1	1.74	1.29
+1238	Fuzzy cognitive map	en	816	2016Q3	2.05	1.49
+1242	Surface-to-surface missile	en	445	2024Q1	0.75	0.82
+1246	PASCAL (database)	en	1797	2019Q3	0.57	1.48
+1250	Syntactic category	en	511	2012Q3	1.22	0.9
+1254	Minority group	en	1240	2021Q1	0.94	0.74
+1258	Service quality	en	878	2017Q2	0.54	0.57
+1262	Syria	en	735	2016Q4	0.95	0.7
+1266	LaTeX	en	4370	2021Q3	1.0	1.19
+1270	Kidney failure	en	446	2022Q3	0.62	0.54
+1274	Campus	en	1541	2017Q4	0.82	0.97
+1278	Atari	en	900	2018Q1	1.79	1.33
+1282	Android Studio	en	473	2017Q3	1.04	1.23
+1286	Demography	en	6315	2024Q1	0.78	0.79
+1290	Water heating	en	1119	2011Q2	0.31	0.23
+1294	Preference learning	en	403	2024Q1	1.17	1.16
+1298	Differentiable function	en	7907	2020Q1	0.98	0.95
+1302	Duty cycle	en	865	2016Q3	0.33	0.33
+1306	Open science	en	894	2019Q2	0.86	0.97
+1310	Online game	en	1430	2024Q3	0.81	0.99
+1314	Byzantine Empire	en	2133	2020Q2	0.64	1.36
+1318	Online community	en	1922	2011Q1	0.75	0.92
+1322	Conflict of interest	en	1084	2022Q4	0.68	0.7
+1326	Field extension	en	982	2013Q1	0.78	1.02
+1330	Perawat	id	1150	2018Q3	0.6	0.51
+1334	Distributional semantics	en	803	2013Q1	1.85	1.38
+1338	JQuery	en	486	2011Q2	1.15	1.26
+1342	Conditional probability	en	5471	2013Q3	1.27	1.12
+1346	Long tail	en	667	2021Q3	0.89	1.28
+1350	Mississippi River	en	488	2014Q1	0.73	0.55
+1354	Serbian Progressive Party	en	378	2011Q1	0.64	0.85
+1358	Topical medication	en	612	2013Q1	1.14	1.14
+1362	The Cancer Genome Atlas	en	713	2020Q2	1.11	0.85
+1366	Right to be forgotten	en	454	2023Q3	0.36	0.3
+1370	Fat	en	649	2017Q3	0.87	0.8
+1374	Bengkulu	en	652	2017Q3	0.6	0.92
+1378	Lecture	en	466	2015Q4	0.8	1.07
+1382	Peninsular Malaysia	en	333	2015Q1	0.72	0.55
+1386	Subjunctive mood	en	500	2012Q3	1.0	0.73
+1390	Feeling	en	2959	2018Q1	1.66	1.26
+1394	Salp	en	536	2020Q3	1.41	1.17
+1398	Liquid-crystal display	en	1252	2017Q4	0.8	0.72
+1402	Bedrock	en	2170	2015Q1	0.7	0.52
+1406	Invasive carcinoma of no special type	en	387	2022Q1	0.66	0.49
+1410	Internationalization and localization	en	824	2024Q3	0.79	0.97
+1414	Mountain range	en	815	2016Q1	0.44	0.35
+1418	Adaptive Multi-Rate audio codec	en	462	2021Q3	1.32	1.24
+1422	Terrestrial television	en	303	2022Q1	1.13	0.99
+1426	Dialog Axiata	en	334	2015Q3	1.87	1.38
+1430	Automated machine learning	en	1788	2020Q2	1.5	1.29
+1434	Proof of work	en	776	2019Q1	0.53	1.47
+1438	Langevin dynamics	en	599	2020Q1	0.82	0.66
+1442	Spin qubit quantum computer	en	560	2022Q2	0.66	0.47
+1446	Goods	en	5353	2017Q4	0.52	0.91
+1450	Pharmacology	en	970	2024Q3	0.64	0.58
+1454	Magnetotellurics	en	870	2012Q2	0.32	0.23
+1458	SARS-CoV-2	en	1580	2020Q2	0.39	0.41
+1462	Sudan	en	809	2015Q2	0.91	0.83
+1466	Property	en	3534	2012Q1	0.78	0.73
+1470	Singular value	en	504	2018Q3	0.81	0.8
+1474	Investor	en	427	2017Q1	0.67	0.7
+1478	Sebelas Maret University	en	744	2013Q1	0.65	1.03
+1482	British Library	en	1051	2024Q1	1.01	1.01
+1486	Rényi entropy	en	847	2016Q3	0.8	0.8
+1490	Solution concept	en	432	2015Q1	0.67	0.68
+1494	Vowel length	en	1404	2012Q2	0.43	0.34
+1498	Deformation (engineering)	en	4661	2011Q2	0.55	0.49
+1502	Automated decision-making	en	543	2020Q4	0.78	0.68
+1506	Normalizing constant	en	367	2015Q1	1.03	0.78
+1510	Pronoun	en	4716	2013Q1	0.94	0.72
+1514	Banda Aceh	en	782	2014Q1	0.47	0.62
+1518	Reproducing kernel Hilbert space	en	1576	2016Q1	1.08	1.01
+1522	Multiple sclerosis	en	560	2024Q3	0.9	0.9
+1526	De Bruijn graph	en	350	2013Q2	0.74	0.62
+1530	Mann–Whitney U test	en	560	2023Q1	0.83	0.68
+1534	Cervix	en	1024	2020Q4	1.01	0.82
+1538	Mathematical finance	en	335	2020Q3	0.81	0.72
+1542	Complex dynamics	en	634	2024Q2	0.94	0.95
+1546	Lampu	id	465	2016Q1	0.74	0.75
+1550	Linear cryptanalysis	en	394	2011Q4	1.67	1.49
+1554	Subalgebra	en	343	2011Q1	0.46	0.7
+1558	Quality (business)	en	11197	2017Q3	0.76	1.01
+1562	Text file	en	2001	2018Q1	1.27	1.29
+1566	Models (band)	en	601	2017Q1	1.08	1.14
+1570	Spelling	en	482	2018Q4	0.84	1.11
+1574	Glioma	en	741	2022Q2	0.58	0.5
+1578	Artificial intelligence in video games	en	737	2018Q2	1.88	1.42
+1582	Subspace topology	en	1108	2017Q1	1.0	1.2
+1586	Q-learning	en	5317	2019Q2	1.42	1.24
+1590	Outline of machine learning	en	578	2019Q3	1.21	1.14
+1594	Silicate mineral	en	757	2013Q1	0.89	0.64
+1598	Intersection (set theory)	en	2516	2012Q1	0.8	1.07
+1602	Image editing	en	986	2023Q2	0.95	1.18
+1606	Infodemic	en	454	2020Q3	0.17	0.13
+1610	Television	en	980	2013Q3	0.83	1.01
+1614	Emergence	en	7002	2024Q3	0.96	0.92
+1618	Abu Dhabi	en	353	2017Q4	0.83	0.61
+1622	Market segmentation	en	751	2024Q2	1.0	1.09
+1626	Resin	en	399	2018Q1	0.72	0.65
+1630	Seq2seq	en	4416	2018Q1	1.78	1.46
+1634	Driving	en	334	2016Q2	0.69	0.73
+1638	Comma	en	965	2012Q2	1.04	0.94
+1642	Black-box testing	en	818	2022Q4	0.61	1.28
+1646	Computational resource	en	3005	2021Q1	1.05	1.24
+1650	Australian wine	en	525	2010Q1	1.01	1.01
+1654	Comprehensive school	en	1065	2024Q1	0.99	1.02
+1658	Supply chain	en	3945	2023Q4	0.78	0.86
+1662	Single instruction, multiple data	en	1155	2011Q2	0.83	1.3
+1666	Havasu 95 Speedway	en	1190	2011Q1	0.14	0.15
+1670	White blood cell	en	1704	2022Q3	0.49	1.21
+1674	Behavioural sciences	en	845	2019Q1	0.88	1.08
+1678	Spreadsheet	en	1562	2015Q1	0.89	1.0
+1682	Cross-sectional study	en	427	2022Q2	0.43	0.36
+1686	Motor imagery	en	325	2023Q4	0.2	0.22
+1690	Parametric model	en	1142	2013Q1	1.05	0.9
+1694	Soil fertility	en	557	2021Q1	0.82	0.69
+1698	Magazine	en	1890	2015Q1	0.96	1.06
+1702	Locality-sensitive hashing	en	1131	2015Q2	0.77	1.35
+1706	Systemic functional linguistics	en	327	2016Q2	0.85	0.7
+1710	Backstepping	en	630	2012Q3	0.39	0.32
+1714	Mudstone	en	1010	2012Q4	0.46	0.34
+1718	Personalized medicine	en	3725	2024Q1	0.85	0.69
+1722	Garut Regency	en	406	2014Q3	0.86	1.21
+1726	Design thinking	en	526	2022Q2	0.83	0.95
+1730	Sicily	en	1092	2011Q4	1.08	0.79
+1734	Base station	en	1099	2023Q3	0.72	0.9
+1738	Amino acid	en	1033	2012Q3	0.81	0.72
+1742	Preference (economics)	en	382	2017Q4	0.73	0.74
+1746	Creatinine	en	317	2022Q2	0.74	0.59
+1750	Neck	en	419	2014Q4	0.97	0.86
+1754	Data-driven learning	en	648	2022Q4	1.27	1.01
+1758	Rechargeable battery	en	452	2018Q4	0.35	0.29
+1762	Japan Meteorological Agency	en	395	2012Q1	1.11	0.84
+1766	Iran	en	7036	2015Q1	0.79	0.59
+1770	Greenland	en	901	2014Q1	0.35	0.26
+1774	Building automation	en	854	2017Q2	1.02	1.07
+1778	Shapley value	en	1040	2021Q1	1.13	0.97
+1782	Electromagnetic environment	en	578	2022Q2	0.9	0.85
+1786	Informed consent	en	1364	2024Q3	0.53	0.44
+1790	Landfill	en	1189	2017Q1	0.6	0.48
+1794	Dante Alighieri	en	652	2015Q1	0.9	0.65
+1798	Distribution	en	1104	2015Q4	0.85	0.92
+1802	Birth control	en	313	2023Q4	0.82	0.81
+1806	Link prediction	en	5344	2019Q3	0.74	0.61
+1810	Decision boundary	en	1673	2021Q4	1.5	1.34
+1814	RGB color model	en	572	2015Q2	1.71	1.38
+1818	Midwifery	en	352	2018Q1	0.58	0.66
+1822	Lithium	en	1878	2023Q1	0.68	0.5
+1826	Gameplay	en	1762	2012Q2	0.92	0.75
+1830	Inequality (mathematics)	en	4019	2013Q1	0.75	0.86
+1834	Modality (semantics)	en	864	2023Q4	1.3	1.1
+1838	Memristor	en	2171	2023Q4	0.15	0.13
+1842	Ultimate tensile strength	en	345	2014Q3	0.96	0.83
+1846	Anxiety	en	3039	2022Q2	0.69	0.62
+1850	Home automation	en	3366	2020Q3	0.79	1.24
+1854	Nucleotide	en	859	2014Q1	0.78	0.6
+1858	Euro	en	3301	2014Q1	0.87	0.89
+1862	Analysis (disambiguation)	en	344	2016Q1	1.16	0.97
+1866	Approximate Bayesian computation	en	1296	2014Q1	0.62	0.46
+1870	Media	en	4830	2016Q1	0.69	1.24
+1874	Justice	en	3730	2024Q2	0.76	0.64
+1878	Reconstruction (architecture)	en	747	2024Q2	0.93	1.0
+1882	METEOR	en	418	2024Q1	1.75	1.47
+1886	Quantum optimization algorithms	en	1173	2021Q1	1.93	1.45
+1890	Acoustic model	en	1893	2014Q2	1.63	1.47
+1894	Software versioning	en	385	2019Q1	1.0	1.28
+1898	Alluvium	en	1365	2013Q2	0.71	0.52
+1902	Central limit theorem	en	1567	2016Q3	0.75	0.68
+1906	Hungarian language	en	1532	2013Q4	1.11	0.88
+1910	Cortana (virtual assistant)	en	336	2016Q3	1.6	1.42
+1914	Virtual machine	en	5421	2011Q4	0.92	1.43
+1918	Genus	en	1363	2016Q1	0.82	0.78
+1922	Palestinians	en	365	2017Q1	0.99	0.73
+1926	Bone marrow	en	671	2021Q4	0.49	1.11
+1930	Lévy flight	en	530	2022Q1	1.3	1.05
+1934	Antiferromagnetism	en	548	2024Q3	0.66	0.49
+1938	Data curation	en	301	2024Q1	0.43	0.91
+1942	Hippocampus	en	1014	2024Q2	0.71	0.63
+1946	Pooling layer	en	2017	2020Q2	1.0	1.33
+1950	Augmented reality	en	8546	2023Q4	1.03	1.22
+1954	Polymerase chain reaction	en	1609	2020Q3	0.8	0.71
+1958	ห	th	330	2012Q1	0.99	0.81
+1962	Malay language	en	1279	2016Q1	1.33	1.2
+1966	Anomalous magnetic dipole moment	en	678	2021Q2	0.47	0.34
+1970	Coreset	en	408	2019Q1	1.26	1.12
+1974	Live streaming	en	423	2022Q3	0.88	1.19
+1978	Google Maps	en	1248	2016Q1	0.93	0.97
+1982	Heterogeneous network	en	1436	2021Q4	0.73	1.02
+1986	Acute lymphoblastic leukemia	en	365	2022Q4	0.19	1.31
+1990	Fake news in India	en	3047	2020Q2	0.31	0.31
+1994	Etymology	en	6852	2013Q4	0.92	0.73
+1998	PDF	en	7177	2024Q1	0.91	0.89
+2002	Multinomial distribution	en	1100	2013Q4	1.26	1.07
+2006	Clastic rock	en	1987	2012Q1	0.5	0.36
+2010	Xenophobia	en	326	2020Q1	1.16	0.87
+2014	Empirical risk minimization	en	1274	2017Q1	1.32	1.08
+2018	Vaccine	en	2250	2020Q4	0.47	0.45
+2022	Developed country	en	782	2014Q4	0.98	0.83
+2026	Export	en	334	2018Q3	0.86	0.85
+2030	Second	en	3258	2016Q1	0.57	0.53
+2034	Gastrointestinal tract	en	1104	2020Q2	0.71	0.67
+2038	Rejection sampling	en	383	2018Q1	1.15	0.94
+2042	Makassar	en	1588	2016Q4	0.59	1.05
+2046	Azimuth	en	3242	2013Q3	0.71	0.54
+2050	Earth system science	en	473	2021Q1	0.85	0.9
+2054	Photometry (astronomy)	en	332	2024Q3	0.62	0.53
+2058	Northern Territory	en	344	2012Q4	1.42	1.02
+2062	News media	en	2557	2019Q2	0.75	0.7
+2066	Simplified Chinese characters	en	745	2013Q3	1.26	1.08
+2070	FIA Formula 2 Championship	en	357	2021Q4	0.97	1.29
+2074	Table (database)	en	489	2010Q1	1.06	1.34
+2078	Long-range dependence	en	390	2022Q3	0.75	0.97
+2082	String metric	en	386	2011Q2	1.21	1.1
+2086	Neutron	en	2792	2011Q4	0.58	0.46
+2090	Project Jupyter	en	1075	2020Q1	1.15	1.1
+2094	Service robot	en	1341	2022Q1	0.87	0.88
+2098	Data science	en	9145	2020Q4	1.01	1.0
+2102	Sexual harassment	en	881	2018Q1	0.77	0.64
+2106	Marginal distribution	en	2810	2012Q2	1.25	1.04
+2110	Oceanic trench	en	376	2019Q4	0.3	0.25
+2114	Newton's law of universal gravitation	en	337	2015Q1	0.83	0.76
+2118	Kumamoto	en	384	2016Q2	1.11	0.8
+2122	Wasserstein metric	en	1181	2019Q1	1.12	1.13
+2126	Journalist	en	564	2016Q4	0.88	1.01
+2130	Predictive analytics	en	3338	2023Q4	0.97	1.04
+2134	Zero of a function	en	701	2011Q1	0.91	0.8
+2138	Gauss–Newton algorithm	en	390	2011Q4	0.75	0.62
+2142	Film	en	1810	2013Q2	0.94	1.0
+2146	Open government	en	562	2014Q2	0.65	0.51
+2150	Glomerulus (kidney)	en	324	2020Q4	1.24	1.05
+2154	R (programming language)	en	16933	2020Q1	1.18	1.01
+2158	Microseism	en	1488	2013Q1	0.61	0.44
+2162	Empathy	en	2673	2023Q3	0.66	0.61
+2166	Multi-armed bandit	en	2641	2019Q2	0.31	0.28
+2170	Influence diagram	en	419	2010Q1	1.6	1.24
+2174	Noisy intermediate-scale quantum computing	en	1971	2021Q1	1.89	1.41
+2178	Finite field	en	12294	2013Q1	1.19	1.24
+2182	Visual communication	en	663	2015Q1	1.14	1.17
+2186	Solar thermal energy	en	1221	2014Q1	0.44	0.32
+2190	Malaysian ringgit	en	303	2017Q1	1.0	1.04
+2194	Transgender	en	847	2018Q1	0.47	0.36
+2198	Pollination	en	422	2015Q3	1.26	1.07
+2202	Social media marketing	en	671	2023Q2	0.59	0.49
+2206	Modernity	en	856	2011Q3	0.99	0.82
+2210	Chongqing	en	520	2010Q1	1.08	0.93
+2214	NumPy	en	737	2023Q1	1.42	1.33
+2218	Kudus Regency	en	539	2013Q1	0.77	1.14
+2222	Saddle point	en	1303	2019Q1	0.99	0.93
+2226	International Organization for Standardization	en	4350	2011Q4	1.03	1.07
+2230	Higher education institution	en	12403	2016Q3	0.59	1.04
+2234	Championship Auto Racing Teams	en	419	2015Q4	0.93	1.24
+2238	Gradient descent	en	18095	2019Q1	1.34	1.19
+2242	Sine and cosine	en	1818	2022Q3	0.92	1.07
+2246	Arabic alphabet	en	353	2016Q4	1.03	1.32
+2250	Radiography	en	7548	2020Q3	0.66	0.64
+2254	Carbon cycle	en	569	2023Q1	0.58	0.41
+2258	Hebbian theory	en	901	2016Q3	1.19	0.93
+2262	Clifford gate	en	333	2023Q3	1.81	1.32
+2266	Randomized benchmarking	en	344	2020Q3	1.67	1.22
+2270	บ	th	320	2012Q3	0.97	0.82
+2274	Arduino Uno	en	578	2017Q3	0.76	0.98
+2278	Shapefile	en	474	2013Q1	0.96	0.94
+2282	Research design	en	2134	2023Q2	0.6	0.73
+2286	Four-wave mixing	en	1159	2014Q3	0.56	0.41
+2290	Peter Gustav Lejeune Dirichlet	en	683	2011Q4	1.4	1.08
+2294	Lymphoma	en	584	2023Q3	0.95	0.84
+2298	Traffic analysis	en	1871	2014Q3	1.1	1.44
+2302	White-box testing	en	1248	2021Q1	1.6	1.43
+2306	Defence mechanism	en	483	2023Q2	0.97	1.31
+2310	Homotopy	en	683	2015Q1	0.83	0.99
+2314	Code-mixing	en	441	2020Q1	1.21	1.22
+2318	Fine-tuning (deep learning)	en	10711	2022Q1	1.64	1.39
+2322	Thorium	en	3042	2013Q1	0.42	0.31
+2326	Quantum chromodynamics	en	1696	2024Q3	0.4	0.32
+2330	Facebook	en	14020	2018Q1	0.74	0.75
+2334	Nuclear physics	en	494	2013Q1	0.73	0.65
+2338	Focus group	en	1418	2024Q1	0.58	0.64
+2342	Content moderation	en	1286	2021Q1	1.61	1.21
+2346	Money laundering	en	369	2023Q4	0.79	0.88
+2350	Burrows–Wheeler transform	en	454	2014Q1	1.61	1.23
+2354	Data breach	en	3520	2023Q2	0.68	1.36
+2358	Docker (software)	en	751	2018Q2	0.96	1.23
+2362	Southwestern China	en	314	2022Q1	0.71	0.53
+2366	PageRank	en	1973	2013Q4	0.79	1.16
+2370	Latvia	en	314	2020Q2	1.16	0.95
+2374	Quantum electrodynamics	en	4393	2017Q1	1.36	0.99
+2378	Imaginary unit	en	1340	2013Q3	0.92	0.83
+2382	Equator	en	2680	2023Q1	0.6	0.48
+2386	SMS	en	4369	2011Q1	0.87	1.13
+2390	MIT License	en	347	2020Q4	1.24	1.01
+2394	Voice user interface	en	564	2019Q2	1.21	1.23
+2398	Human capital	en	836	2024Q3	0.86	0.7
+2402	Mainland China	en	521	2011Q1	0.77	0.72
+2406	Ggplot2	en	332	2018Q2	1.35	1.1
+2410	Data governance	en	860	2023Q2	0.74	0.64
+2414	Fuzzing	en	1023	2022Q2	0.76	1.42
+2418	Rock asphalt	en	413	2016Q4	0.16	0.14
+2422	Asthma	en	930	2019Q3	0.9	0.84
+2426	Apache Hadoop	en	3863	2013Q4	0.82	1.31
+2430	Quotation mark	en	395	2013Q4	1.18	1.01
+2434	Erasure (duo)	en	455	2014Q1	0.72	1.28
+2438	Innovation	en	22470	2023Q3	0.85	0.83
+2442	Reed–Muller code	en	603	2014Q4	1.67	1.47
+2446	Fusion TV	en	422	2022Q2	0.83	1.38
+2450	Geophone	en	924	2012Q2	0.45	0.34
+2454	Apache License	en	929	2017Q2	0.9	1.32
+2458	Isomorphism	en	5561	2015Q1	0.8	0.99
+2462	Trapped-ion quantum computer	en	342	2021Q2	1.55	1.13
+2466	Historiography	en	920	2016Q1	0.92	0.68
+2470	Mandarin Chinese	en	4186	2011Q2	1.03	0.88
+2474	Primary production	en	488	2023Q1	0.58	0.43
+2478	Blood sugar level	en	1048	2021Q3	0.54	0.55
+2482	Area	en	1574	2017Q1	0.82	0.82
+2486	Model of computation	en	989	2013Q1	0.94	1.34
+2490	Emotion recognition	en	5406	2022Q3	0.72	0.83
+2494	Obstacle avoidance	en	585	2022Q3	0.6	1.12
+2498	IOS	en	1346	2014Q2	0.91	1.22
+2502	Cognate	en	778	2018Q2	0.95	0.71
+2506	Adversarial machine learning	en	15276	2020Q1	1.78	1.43
+2510	Democratic Alliance (South Africa)	en	562	2020Q2	1.26	1.08
+2514	Mixture of experts	en	1016	2024Q1	1.47	1.29
+2518	Respiratory tract	en	375	2020Q2	0.78	0.7
+2522	Frequency-division multiplexing	en	847	2021Q4	0.64	0.64
+2526	Organizational citizenship behavior	en	571	2024Q1	0.64	0.46
+2530	Diorite	en	2145	2011Q4	0.35	0.25
+2534	COVID-19 pandemic	en	22199	2020Q2	0.58	0.59
+2538	ข	th	353	2012Q1	1.05	0.85
+2542	VNIR	en	498	2014Q1	0.98	0.71
+2546	Series acceleration	en	327	2022Q2	0.93	1.03
+2550	Blood test	en	750	2021Q2	0.67	0.77
+2554	Permalink	en	1890	2024Q1	0.92	0.86
+2558	Canonical correlation	en	1160	2016Q4	0.93	1.12
+2562	Fitness landscape	en	768	2012Q2	1.5	1.2
+2566	Risk	en	36470	2024Q2	0.76	0.78
+2570	Infection	en	9366	2020Q2	0.74	0.73
+2574	Randomized response	en	345	2014Q2	0.67	0.55
+2578	Master of Laws	en	4191	2023Q1	1.41	1.26
+2582	Actor	en	570	2018Q1	1.01	1.01
+2586	Reachability	en	2469	2014Q1	0.69	1.41
+2590	Magnetometer	en	2259	2013Q3	0.42	0.33
+2594	East Java	en	2209	2016Q3	0.52	0.89
+2598	FK RFS	en	415	2012Q1	1.66	1.35
+2602	High fidelity	en	1451	2024Q1	0.94	0.84
+2606	Chi-squared distribution	en	686	2012Q1	0.82	0.73
+2610	Measuring instrument	en	448	2017Q4	0.94	0.84
+2614	Animal husbandry	en	1345	2016Q3	0.89	1.07
+2618	Small business	en	324	2020Q1	0.74	0.79
+2622	Railway track	en	532	2014Q3	0.91	0.78
+2626	Agglutinative language	en	506	2013Q3	1.58	1.29
+2630	Kubernetes	en	391	2020Q4	0.82	1.28
+2634	Physical cosmology	en	393	2024Q2	0.32	0.23
+2638	East Africa	en	435	2016Q1	0.66	0.53
+2642	Body (biology)	en	3748	2017Q1	1.0	1.0
+2646	Gray code	en	328	2010Q1	0.95	1.08
+2650	Trace metal	en	414	2011Q2	0.54	0.39
+2654	Major depressive disorder	en	619	2024Q3	0.8	1.03
+2658	Bahia	en	619	2016Q4	0.8	0.59
+2662	Egg	en	462	2016Q2	0.87	0.91
+2666	Insurance fraud	en	338	2023Q4	1.44	1.21
+2670	Colombia	en	1671	2016Q1	0.59	0.54
+2674	Flipped classroom	en	544	2017Q1	0.61	0.62
+2678	Video game development	en	407	2014Q3	1.03	0.95
+2682	Load balancing (computing)	en	2572	2017Q2	0.66	1.3
+2686	Kidney	en	3357	2024Q1	0.84	0.81
+2690	Model predictive control	en	1304	2020Q2	0.56	0.52
+2694	XAMPP	en	509	2018Q3	0.65	0.94
+2698	Reverse transcription polymerase chain reaction	en	661	2020Q2	0.18	0.14
+2702	Point cloud	en	1976	2022Q1	0.79	0.97
+2706	Blood smear	en	491	2024Q2	0.12	1.4
+2710	Mataram (city)	en	447	2017Q3	0.48	0.95
+2714	Pandemic	en	2071	2020Q2	0.49	0.76
+2718	Hajj	en	774	2016Q1	0.87	0.86
+2722	Computer-aided manufacturing	en	368	2021Q4	1.0	1.16
+2726	General Data Protection Regulation	en	3209	2018Q1	0.71	0.65
+2730	Singleton (mathematics)	en	862	2011Q2	1.24	1.19
+2734	Modal operator	en	417	2013Q4	1.43	1.26
+2738	Computer-assisted language learning	en	515	2010Q1	1.57	1.27
+2742	Tautology (logic)	en	397	2018Q4	1.07	1.34
+2746	Hyperspectral imaging	en	4892	2016Q2	0.85	0.66
+2750	Therapy	en	15639	2024Q2	0.76	0.66
+2754	Headache	en	430	2022Q4	0.83	0.79
+2758	Discord	en	415	2013Q1	1.63	1.27
+2762	Markov chain	en	30983	2012Q3	1.14	1.07
+2766	Ore genesis	en	604	2012Q1	0.76	0.55
+2770	Blood type	en	315	2022Q4	0.78	0.88
+2774	Mother	en	1402	2018Q3	0.58	0.58
+2778	Revolution	en	583	2019Q3	0.84	0.7
+2782	Voice acting	en	414	2024Q3	1.38	1.12
+2786	Réseau Ferré de France	en	338	2021Q3	1.5	1.25
+2790	Circle	en	1494	2013Q1	0.76	0.8
+2794	Degrees of freedom	en	397	2013Q1	0.79	0.69
+2798	Fold and thrust belt	en	373	2022Q4	0.43	0.32
+2802	Aphasia	en	1065	2012Q3	0.72	0.54
+2806	School	en	14862	2017Q3	0.67	0.88
+2810	Beam (nautical)	en	818	2012Q1	0.79	0.64
+2814	Fetus	en	1549	2020Q1	0.59	0.58
+2818	Quadratic unconstrained binary optimization	en	752	2021Q2	1.85	1.42
+2822	Salience (neuroscience)	en	1066	2020Q2	1.07	1.03
+2826	American and British English spelling differences	en	703	2012Q3	0.54	0.47
+2830	Semigroup	en	1996	2011Q1	0.5	0.89
+2834	Attribute-based encryption	en	1944	2017Q2	1.86	1.49
+2838	Google Play	en	1181	2023Q2	0.62	1.23
+2842	Bit numbering	en	526	2015Q1	0.91	1.42
+2846	Geological formation	en	4796	2012Q4	0.57	0.46
+2850	Prevalence	en	2257	2024Q2	0.53	0.46
+2854	Replication (computing)	en	808	2016Q1	1.01	1.25
+2858	Method	en	2744	2016Q4	0.95	1.11
+2862	Human sexual activity	en	310	2013Q3	0.74	0.68
+2866	Protection	en	447	2016Q2	0.96	1.04
+2870	Iris (anatomy)	en	490	2017Q3	1.1	1.38
+2874	Inpainting	en	685	2020Q2	0.69	1.13
+2878	Ideological and political education	en	341	2020Q4	0.41	0.39
+2882	Micrometre	en	3823	2013Q1	0.72	0.57
+2886	Tweet (singer)	en	306	2016Q1	1.43	1.28
+2890	Pancreas	en	816	2023Q1	0.65	0.68
+2894	Partial derivative	en	651	2014Q2	0.99	1.02
+2898	Image sharing	en	329	2014Q3	0.34	1.29
+2902	Stabilizer code	en	796	2024Q3	1.91	1.43
+2906	Jember Regency	en	706	2016Q3	0.58	1.03
+2910	Variation (linguistics)	en	1196	2017Q2	0.74	0.57
+2914	Nth root	en	701	2013Q1	0.99	1.01
+2918	International Computers Limited	en	541	2023Q1	1.75	1.36
+2922	Afrikaans	en	372	2010Q1	0.56	0.41
+2926	Quantum network	en	4151	2022Q1	1.55	1.13
+2930	Neural architecture search	en	1986	2020Q1	0.96	1.39
+2934	Content (media)	en	833	2015Q2	0.97	1.38
+2938	Sepsis	en	1719	2023Q2	0.58	0.49
+2942	Einstein–Podolsky–Rosen paradox	en	462	2012Q1	1.13	0.83
+2946	Mathematical physics	en	497	2016Q4	0.97	0.85
+2950	Serbia	en	767	2015Q2	0.64	0.52
+2954	Touchdown	en	346	2018Q2	1.04	0.99
+2958	Palembang	en	1801	2018Q1	0.6	0.98
+2962	Visual temporal attention	en	325	2021Q2	0.48	1.25
+2966	Sampling distribution	en	653	2020Q1	1.03	0.86
+2970	Leadership style	en	385	2023Q2	0.85	0.61
+2974	Multimodal learning	en	6597	2023Q1	1.14	1.24
+2978	Realizability	en	492	2012Q1	1.3	1.36
+2982	Cinematography	en	556	2015Q1	0.85	0.72
+2986	Crop yield	en	914	2024Q1	0.87	0.7
+2990	Banditry	en	520	2020Q1	0.16	0.11
+2994	Imperative mood	en	940	2013Q1	0.99	0.8
+2998	HTTP cookie	en	334	2015Q1	0.64	1.06
+3002	Conformal map	en	476	2024Q1	1.05	0.86
+3006	Spectrometer	en	1701	2011Q3	0.95	0.69
+3010	Judgement	en	376	2011Q1	0.71	0.66
+3014	Probabilistic programming	en	755	2016Q1	1.71	1.38
+3018	Private property	en	654	2017Q1	0.62	0.54
+3022	Matplotlib	en	492	2021Q3	1.64	1.31
+3026	Rwanda	en	399	2023Q4	0.75	0.54
+3030	Lattice gauge theory	en	318	2022Q1	0.63	0.49
+3034	Digital marketing	en	1075	2023Q1	0.62	0.67
+3038	KK Olimpija	en	328	2018Q3	1.19	0.91
+3042	Data security	en	7245	2023Q4	0.87	1.35
+3046	Linked data	en	8360	2011Q4	1.58	1.32
+3050	Gadjah Mada University	en	450	2013Q2	0.77	1.11
+3054	Graphical model	en	6098	2011Q4	1.45	1.28
+3058	Ural Mountains	en	1206	2019Q1	0.47	0.34
+3062	Mortality rate	en	10972	2022Q1	0.87	0.72
+3066	Upsampling	en	567	2021Q1	0.66	1.32
+3070	Indigenous peoples	en	2104	2017Q4	0.64	0.56
+3074	Accretion (geology)	en	1055	2020Q1	0.1	0.07
+3078	Signs and symptoms	en	1683	2021Q3	0.8	0.7
+3082	Probability vector	en	328	2011Q2	1.4	1.18
+3086	Homomorphism	en	2188	2015Q4	1.02	1.19
+3090	Mobile phone	en	6807	2015Q3	0.8	1.11
+3094	Orientation (geometry)	en	427	2011Q2	0.22	0.28
+3098	Singapore dollar	en	2541	2020Q1	0.96	1.01
+3102	Utilitarianism	en	913	2024Q2	0.77	0.65
+3106	ส	th	479	2014Q2	1.07	0.87
+3110	Non-communicable disease	en	356	2020Q4	0.76	0.66
+3114	Philology	en	1299	2017Q3	1.09	0.8
+3118	Quantum computing	en	46172	2024Q2	1.64	1.28
+3122	Imperialism	en	323	2012Q1	0.93	0.9
+3126	Phi coefficient	en	305	2021Q1	1.03	0.98
+3130	Asymptomatic	en	500	2020Q1	0.7	0.61
+3134	Weka (software)	en	494	2014Q1	0.95	1.35
+3138	Weibull distribution	en	971	2014Q2	0.44	0.4
+3142	Phasor measurement unit	en	718	2014Q3	0.25	0.23
+3146	Weather station	en	1122	2015Q1	1.08	0.84
+3150	Skripsi	id	752	2015Q4	0.97	1.28
+3154	Stochastic block model	en	601	2016Q2	0.67	0.55
+3158	Neo4j	en	551	2022Q3	0.73	1.16
+3162	Radar Records	en	610	2010Q1	0.81	0.66
+3166	UK Biobank	en	304	2021Q2	0.64	0.54
+3170	Global	en	833	2016Q1	0.91	1.03
+3174	Stochastic computing	en	493	2017Q4	0.35	1.38
+3178	Inter-rater reliability	en	803	2016Q1	1.18	0.95
+3182	Batik	en	931	2017Q2	1.02	1.2
+3186	Foundations of mathematics	en	1025	2011Q1	1.22	1.29
+3190	Haematoxylin	en	880	2022Q2	1.4	1.11
+3194	Distance education	en	5404	2020Q4	0.88	1.06
+3198	U-Net	en	3459	2021Q1	0.68	0.89
+3202	Word formation	en	658	2012Q2	0.83	0.63
+3206	Disjoint sets	en	2022	2013Q4	0.84	1.09
+3210	Cayley graph	en	556	2016Q1	0.65	0.58
+3214	Cosmic microwave background	en	624	2024Q2	0.43	0.39
+3218	Foreign exchange market	en	394	2011Q3	0.8	0.65
+3222	Multi-hop routing	en	629	2020Q2	1.09	1.31
+3226	Glioblastoma	en	417	2023Q4	0.6	0.53
+3230	Gravitational wave	en	1729	2024Q2	0.55	0.42
+3234	Front end and back end	en	326	2022Q2	0.94	1.3
+3238	Weak topology	en	317	2013Q2	1.07	0.91
+3242	Alternative medicine	en	339	2020Q3	0.9	0.81
+3246	Empirical Bayes method	en	574	2014Q1	1.16	0.85
+3250	Rural area	en	1024	2012Q2	0.88	0.75
+3254	Biostratigraphy	en	833	2012Q2	0.6	0.43
+3258	TED (conference)	en	571	2015Q2	1.78	1.39
+3262	Wuhan	en	1257	2020Q2	0.98	0.9
+3266	List of metaphor-based metaheuristics	en	1297	2012Q1	1.27	1.14
+3270	Avalanche effect	en	523	2019Q1	0.97	1.41
+3274	Computer multitasking	en	1684	2022Q2	1.04	1.05
+3278	Perovskite (structure)	en	384	2022Q4	0.48	0.37
+3282	Density functional theory	en	657	2024Q2	0.74	0.69
+3286	Test cricket	en	3680	2011Q1	0.96	0.99
+3290	Privacy-enhancing technologies	en	307	2023Q2	1.35	1.01
+3294	Physical and logical qubits	en	495	2022Q1	1.91	1.39
+3298	Root mean square deviation	en	6969	2022Q3	0.95	0.83
+3302	Irony	en	747	2018Q1	1.04	0.78
+3306	User intent	en	575	2023Q2	1.11	1.34
+3310	Wolfram Mathematica	en	339	2015Q3	1.16	1.13
+3314	Aceh	en	1528	2015Q3	0.6	0.69
+3318	Coalgebra	en	435	2011Q1	1.52	1.32
+3322	SWOT analysis	en	443	2024Q1	0.6	0.73
+3326	Jombang Regency	en	367	2015Q4	0.49	0.91
+3330	Bellman equation	en	514	2020Q1	1.01	1.14
+3334	English literature	en	326	2020Q4	0.93	0.9
+3338	T-distributed stochastic neighbor embedding	en	720	2020Q2	1.11	1.26
+3342	MNIST database	en	7530	2018Q1	1.27	1.33
+3346	Toddler	en	1378	2019Q3	0.79	0.87
+3350	Telegram (software)	en	454	2021Q1	0.99	1.21
+3354	Pada, Estonia	en	802	2023Q3	0.92	1.02
+3358	Purwokerto	en	510	2017Q1	0.51	0.98
+3362	Energy industry	en	457	2023Q3	0.91	0.77
+3366	Extreme (band)	en	486	2015Q4	1.58	1.25
+3370	Literary criticism	en	1463	2015Q1	0.85	0.64
+3374	IBM Quantum Platform	en	302	2019Q4	1.83	1.33
+3378	Cardiac arrest	en	480	2019Q3	0.58	0.51
+3382	Language proficiency	en	739	2024Q2	0.83	0.67
+3386	Software feature	en	323	2014Q2	1.27	1.26
+3390	Particle accelerator	en	619	2021Q3	0.53	0.61
+3394	Contentment	en	1402	2024Q3	0.79	0.71
+3398	Hamiltonian simulation	en	365	2022Q1	1.9	1.39
+3402	Agent-based model	en	1915	2010Q1	1.16	1.04
+3406	Batch processing	en	1228	2015Q1	1.13	1.14
+3410	Prognosis	en	7951	2023Q1	0.83	0.66
+3414	Condensation	en	793	2024Q2	0.47	0.41
+3418	Seamount	en	314	2013Q4	0.51	0.37
+3422	Adiabatic quantum computation	en	480	2013Q4	1.82	1.31
+3426	Bit (disambiguation)	en	1007	2015Q2	1.79	1.43
+3430	OpenFlow	en	572	2014Q2	0.15	1.5
+3434	Human voice	en	3091	2011Q2	0.85	0.84
+3438	HTTPS	en	765	2016Q1	1.09	1.34
+3442	Retrieval-augmented generation	en	1629	2024Q1	1.55	1.33
+3446	Phonetics	en	6434	2011Q2	0.82	0.69
+3450	Office	en	584	2015Q3	0.68	1.03
+3454	Genre	en	2084	2014Q2	1.03	0.86
+3458	Secret sharing	en	4257	2015Q1	1.54	1.45
+3462	Aliasing	en	835	2013Q1	1.04	1.09
+3466	Aeolian processes	en	365	2011Q3	0.62	0.46
+3470	Inpatient care	en	394	2016Q3	0.77	0.65
+3474	Jitter	en	1446	2011Q2	0.77	0.9
+3478	Equivariant map	en	1174	2020Q1	1.09	1.19
+3482	น	th	420	2012Q3	1.04	0.84
+3486	Kolmogorov complexity	en	561	2010Q1	0.29	1.48
+3490	Erwin Schrödinger	en	531	2012Q3	0.73	0.55
+3494	Misinformation	en	5741	2020Q4	0.39	0.41
+3498	Virtual reality	en	9653	2024Q2	0.91	0.93
+3502	Environmental health	en	343	2023Q2	0.78	0.69
+3506	Cumulate rock	en	457	2012Q4	0.38	0.31
+3510	Finite difference method	en	322	2021Q4	0.75	0.68
+3514	Sydney	en	360	2012Q1	0.91	0.78
+3518	Muslims	en	1793	2017Q4	0.83	0.9
+3522	Resource consumption	en	1563	2023Q2	0.75	1.27
+3526	Grey Wolf Optimization	en	551	2022Q1	1.16	1.01
+3530	Circuit quantum electrodynamics	en	1127	2013Q1	1.55	1.12
+3534	Discoverability	en	302	2016Q4	0.97	1.2
+3538	Toponymy	en	419	2012Q3	1.16	0.93
+3542	Prompt engineering	en	5493	2023Q1	1.57	1.39
+3546	Cancer staging	en	961	2024Q2	0.61	0.51
+3550	Universal approximation theorem	en	838	2018Q2	1.47	1.19
+3554	Internet bot	en	1909	2018Q3	0.64	1.32
+3558	Countable set	en	1493	2017Q1	0.85	1.11
+3562	Privacy by design	en	393	2018Q1	0.58	0.6
+3566	Fossil	en	3156	2014Q1	0.57	0.42
+3570	Personal protective equipment	en	303	2020Q2	0.94	0.83
+3574	Entertainment	en	2031	2015Q3	0.93	1.05
+3578	Word	en	38685	2014Q3	1.19	1.0
+3582	Combinatorial explosion	en	498	2011Q2	1.02	1.17
+3586	Communicative competence	en	451	2012Q4	0.87	0.74
+3590	Plosive	en	1329	2011Q3	0.35	0.32
+3594	Citation	en	4712	2011Q1	0.94	0.81
+3598	Nicolaus Copernicus	en	302	2022Q1	1.18	0.93
+3602	Progettazione	it	301	2010Q1	0.91	0.96
+3606	Capacity factor	en	413	2019Q2	0.58	0.43
+3610	Single (music)	en	327	2011Q4	0.94	0.92
+3614	Tree traversal	en	916	2012Q2	1.22	1.32
+3618	Ion trap	en	1394	2011Q2	1.13	0.82
+3622	Exploratory factor analysis	en	503	2021Q2	0.62	0.55
+3626	ElGamal encryption	en	888	2011Q4	1.52	1.49
+3630	Talc	en	325	2018Q3	0.95	0.69
+3634	Air traffic control	en	2557	2015Q2	0.92	0.88
+3638	Climate variability and change	en	561	2024Q2	0.89	0.8
+3642	Santa Catarina (state)	en	386	2012Q4	0.68	0.54
+3646	Zinc	en	11164	2014Q4	0.73	0.53
+3650	Smoothness	en	1926	2020Q1	0.85	0.79
+3654	Multi-access edge computing	en	793	2020Q2	0.48	1.24
+3658	Payment card	en	384	2022Q4	1.49	1.34
+3662	Staining	en	1548	2023Q1	1.16	0.98
+3666	IBM	en	5781	2022Q2	1.08	1.23
+3670	Phone (phonetics)	en	657	2011Q1	0.82	0.77
+3674	Probability theory	en	3243	2013Q1	1.12	1.03
+3678	Baryon	en	1033	2024Q1	0.43	0.32
+3682	Toyota	en	303	2017Q2	0.92	0.82
+3686	Rights	en	649	2018Q4	0.87	0.72
+3690	Burned	en	467	2016Q1	0.65	0.55
+3694	Road	en	6655	2016Q1	0.53	0.56
+3698	Rapid application development	en	595	2019Q3	0.87	1.21
+3702	Approximation algorithm	en	4787	2017Q1	0.79	1.18
+3706	Electrical load	en	1216	2016Q4	0.42	0.42
+3710	Military intelligence	en	1299	2024Q2	1.05	1.05
+3714	Hydrochloric acid	en	401	2011Q1	0.76	0.55
+3718	Company	en	6290	2017Q3	0.6	0.89
+3722	Firefly algorithm	en	319	2016Q3	1.5	1.22
+3726	International Association for Cryptologic Research	en	1423	2014Q1	1.83	1.47
+3730	Primary care	en	950	2020Q2	0.55	0.45
+3734	Generator matrix	en	516	2013Q1	1.15	1.27
+3738	Interval (music)	en	336	2012Q4	0.8	0.86
+3742	Adder (electronics)	en	1914	2016Q1	0.97	1.12
+3746	Coordinate descent	en	1204	2013Q4	1.0	0.97
+3750	Diffusion process	en	719	2023Q1	0.64	0.58

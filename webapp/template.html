@@ -1,0 +1,576 @@
+<title>Networks of Emerging Science: AI concept explorer</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an instrument panel. One concept fills the top; corpus-wide findings and the full table follow. */
+:root {
+  --bg:#f6f8f7; --surface:#fcfdfc; --ink:#0f1a1a; --ink2:#4b5856; --muted:#7f8a87; --grid:#dfe5e2; --axis:#c0c9c5; --line:rgba(15,26,26,.12); --wash:#e9efec;
+  --accent:#0b6e69; --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --on-fill:#ffffff;
+  --display:"Familjen Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif; --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  color-scheme:dark; --bg:#0e1413; --surface:#171d1c; --ink:#eef2f0; --ink2:#bcc7c3; --muted:#8a9591; --grid:#29312f; --axis:#3a4441; --line:rgba(255,255,255,.12); --wash:#222a28;
+  --accent:#5cc4bc; --s1:#3987e5; --s2:#d95926; --s3:#199e70; } }
+:root[data-theme="dark"] { color-scheme:dark; --bg:#0e1413; --surface:#171d1c; --ink:#eef2f0; --ink2:#bcc7c3; --muted:#8a9591; --grid:#29312f; --axis:#3a4441; --line:rgba(255,255,255,.12); --wash:#222a28;
+  --accent:#5cc4bc; --s1:#3987e5; --s2:#d95926; --s3:#199e70; }
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { background:var(--bg); color:var(--ink); font:16px/1.5 var(--body); }
+.wrap { max-width:1180px; margin:0 auto; padding-block:28px 56px; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); display:grid; gap:36px; }
+h1,h2,h3 { font-family:var(--display); margin:0; text-wrap:balance; }
+h1 { font-size:clamp(28px,4vw,40px); line-height:1.1; }
+h2 { font-size:24px; }
+h3 { font-size:16px; }
+p { margin:0; max-width:68ch; }
+.lede { color:var(--ink2); margin-top:8px; }
+.note { font-size:14px; color:var(--ink2); border-top:1px solid var(--line); padding-top:10px; margin-top:12px; max-width:90ch; }
+.section { display:grid; gap:16px; min-width:0; }
+.panel { background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:16px; min-width:0; }
+.controls { display:flex; flex-wrap:wrap; gap:10px; align-items:end; }
+label { font-size:13px; color:var(--ink2); display:grid; gap:4px; }
+input,select,button { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--axis); border-radius:4px; padding:7px 10px; }
+input#pick { width:min(340px,80vw); }
+:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.quick { display:flex; flex-wrap:wrap; gap:6px; }
+.chip { font-size:14px; padding:4px 10px; cursor:pointer; background:transparent; }
+.chip:hover { background:var(--wash); }
+.chip[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:var(--surface); }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:14px; }
+.stat b { display:block; font:700 26px/1.15 var(--display); }
+.stat span { font-size:13px; color:var(--ink2); }
+.pill { display:inline-block; font-size:13px; padding:2px 9px; border-radius:99px; background:var(--wash); color:var(--ink2); }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr)); gap:16px; }
+.grid4 { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:16px; }
+.chart { position:relative; margin-top:6px; }
+.chart svg { display:block; width:100%; height:auto; overflow:visible; }
+.grid-line { stroke:var(--grid); stroke-width:1; }
+.base-line { stroke:var(--axis); stroke-width:1; }
+.tick { fill:var(--muted); font:11px var(--mono); }
+.mark-label { fill:var(--ink2); font:12px var(--body); }
+.cross { stroke:var(--muted); stroke-width:1; }
+.tip { position:absolute; pointer-events:none; background:var(--ink); color:var(--bg); font-size:13px; padding:5px 8px; border-radius:4px; white-space:nowrap; z-index:5; transform:translate(-50%,-110%); }
+.legend { display:flex; flex-wrap:wrap; gap:14px; font-size:13px; color:var(--ink2); }
+.legend i { display:inline-block; width:12px; height:3px; border-radius:2px; margin-right:6px; vertical-align:middle; }
+.legend i.dot { width:9px; height:9px; border-radius:50%; }
+.sub { font-size:14px; color:var(--ink2); margin-top:2px; }
+.nb { list-style:none; margin:8px 0 0; padding:0; font-size:14px; display:grid; gap:2px; }
+.nb li { display:flex; justify-content:space-between; gap:10px; }
+.nb span:last-child, td.num, th.num { font-family:var(--mono); font-size:13px; text-align:right; font-variant-numeric:tabular-nums; }
+.tbl { overflow-x:auto; }
+.scroll { max-height:440px; overflow:auto; }
+table { width:100%; border-collapse:collapse; font-size:14px; }
+th,td { padding:6px 8px; border-bottom:1px solid var(--line); text-align:left; }
+th { position:sticky; top:0; background:var(--surface); font-weight:600; }
+th button { all:unset; cursor:pointer; }
+th button:focus-visible { outline:2px solid var(--accent); }
+td button { all:unset; cursor:pointer; color:var(--accent); }
+td button:hover { text-decoration:underline; }
+td button:focus-visible { outline:2px solid var(--accent); }
+.strip { display:grid; grid-template-columns:minmax(120px,190px) 1fr auto; gap:4px 10px; align-items:center; font-size:14px; margin-top:8px; }
+.bar { height:8px; background:var(--wash); border-radius:4px; position:relative; }
+.bar i { position:absolute; inset:0 auto 0 0; background:var(--s1); border-radius:4px; }
+.seg { display:flex; gap:2px; height:30px; margin-top:4px; }
+.seg div { display:flex; align-items:center; justify-content:center; color:var(--on-fill); font:500 13px var(--mono); min-width:0; }
+.row-field { all:unset; cursor:pointer; color:var(--ink); }
+.row-field:hover,.row-field[aria-pressed="true"] { color:var(--accent); font-weight:600; }
+.row-field:focus-visible { outline:2px solid var(--accent); }
+.lag-val { font:12px var(--mono); color:var(--ink2); }
+.edge { stroke:var(--axis); stroke-width:1; opacity:.55; }
+.spoke { stroke:var(--axis); opacity:.9; }
+.f-edge { fill:none; stroke:var(--ink2); stroke-width:1; opacity:.4; }
+.nd-label { fill:var(--ink); font:12px var(--body); paint-order:stroke; stroke:var(--surface); stroke-width:3px; stroke-linejoin:round; }
+.nd-center { fill:var(--ink); font:700 13px var(--display); paint-order:stroke; stroke:var(--surface); stroke-width:3px; }
+.nd.link { cursor:pointer; }
+svg.dim .edge, svg.dim .spoke { opacity:.12; }
+svg.dim .nd { opacity:.35; }
+svg.dim .nd.on { opacity:1; }
+svg .co-e { stroke:var(--ink2); opacity:.7; }
+svg:not(.dim) .nd.cold { opacity:.4; }
+svg.dim .edge.on, svg.dim .spoke.on { opacity:1; stroke:var(--accent); stroke-width:2; }
+.tabs { display:flex; gap:6px; flex-wrap:wrap; border-bottom:1px solid var(--line); padding-bottom:10px; }
+.tab { font:600 15px var(--body); padding:8px 16px; cursor:pointer; background:transparent; }
+.tab[aria-selected="true"] { background:var(--accent); border-color:var(--accent); color:var(--surface); }
+.tabpanel { display:grid; gap:36px; min-width:0; }
+select { max-width:100%; }
+tr.sel td { background:var(--wash); }
+.spark { display:block; width:120px; height:24px; }
+.band { fill:var(--s2); opacity:.16; }
+.panel-head { display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; align-items:start; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Networks of Emerging Science: AI concept explorer</h1>
+    <p class="lede">When AI concepts burst, how bursting concepts connect in the concept co-occurrence network, and how concepts gain breadth across fields and are taken up by them, 2010–2024. Built from __NDOCS__ million AI-related OpenAlex papers annotated with Wikipedia concepts. Companion to the article “Networks of Emerging Science: How AI Concepts Burst and Diffuse across Disciplines”; all data are embedded in this file.</p>
+    <p class="note">A concept is hidden for periods with too few papers to interpret, because those are mostly annotation and date errors. AI concepts were chosen by model-assisted vetting, and the paper–concept links come from automatic annotation: against language-model reference labels, link precision is 0.59 for all links and 0.72 for links to AI concepts, so every view describes annotated concept use. "Other fields" means AI-related papers whose primary field is not computer science, so the views show breadth among AI-related papers, not across each discipline as a whole. Views marked "not reported in the article" show analyses that the article does not use.</p>
+  </header>
+  <div class="tabs" role="tablist" aria-label="Views">
+    <button class="tab" role="tab" id="tab-rq1" aria-controls="rq1" aria-selected="true">Bursts</button>
+    <button class="tab" role="tab" id="tab-rq2" aria-controls="rq2" aria-selected="false">Concepts, network and breadth</button>
+    <button class="tab" role="tab" id="tab-rq2b" aria-controls="rq2b" aria-selected="false">Bursts across fields</button>
+  </div>
+
+  <div class="tabpanel" id="rq1" role="tabpanel" aria-labelledby="tab-rq1">
+    <section class="section" aria-labelledby="h-index">
+      <div><h2 id="h-index">Burst index for concepts</h2><p class="lede">The Kleinberg and MACD burst detectors of the n-gram study, applied to Wikipedia concepts. Choose all of science or one subfield; a paper counts in <span id="b-basis">the subfields of any of the paper's topics</span>.</p></div>
+      <div class="controls">
+        <label for="b-scope">Scope<select id="b-scope"></select></label>
+        <label for="b-method">Method<select id="b-method">
+          <option value="kl57">Kleinberg (s = 5.7, strict setting of the n-gram study)</option>
+          <option value="kl2">Kleinberg (s = 2, sensitive setting)</option>
+          <option value="macd">MACD (24/48/12 quarters, spans of the n-gram study)</option>
+          <option value="macd_repo">MACD (6/16/7 quarters, spans of the n-gram code)</option>
+        </select></label>
+        <label for="b-group">Concepts<select id="b-group"><option value="ai">AI concepts</option><option value="all">All vetted concepts</option></select></label>
+      </div>
+      <div class="grid2">
+        <div class="panel"><h3 id="b-title"></h3><p class="sub" id="b-note"></p><div class="tbl scroll" style="margin-top:8px"><table id="b-table"></table></div></div>
+        <div class="panel"><h3 id="b-name"></h3><p class="sub" id="b-detail"></p><div class="chart" id="b-chart"></div><p class="note" id="b-how"></p></div>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="h-compare">
+      <h2 id="h-compare">How the methods compare</h2>
+      <div class="grid2">
+        <div class="panel"><h3>When AI concepts take off and first burst</h3><p class="sub">AI concepts per year by first whole-corpus Kleinberg burst and by take-off, the first quarter in which the four-quarter mean prevalence reaches 10% of its peak and stays there.</p><div class="legend" id="on-legend" style="margin-top:8px"></div><div class="chart" id="on-chart"></div></div>
+        <div class="panel"><h3>Agreement between methods, AI concepts overall</h3><p class="sub">The methods measure different things, so they rank concepts differently.</p><div class="tbl"><table id="agree"></table></div><p class="note">MACD tracks size: its top ranks are the largest concepts. Kleinberg at s = 5.7 finds sharp recent surges and misses gradual growth, and s = 2 flags almost every concept. Bursts starting in 2010 are left out of Kleinberg scores, since those concepts were already high when the data begins.</p></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="tabpanel" id="rq2" role="tabpanel" aria-labelledby="tab-rq2" hidden>
+
+  <section class="section" aria-labelledby="h-concept">
+    <h2 id="h-concept">Explore a concept</h2>
+    <div class="controls">
+      <label for="pick">Find a concept<input id="pick" list="names" autocomplete="off" placeholder="Type a name"></label>
+      <datalist id="names"></datalist>
+      <div class="quick" id="quick"></div>
+    </div>
+    <div class="panel">
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:baseline"><h3 id="c-name" style="font-size:24px"></h3><span class="pill" id="c-type"></span></div>
+      <div class="stats" id="c-stats" style="margin-top:12px"></div>
+    </div>
+    <div class="grid2">
+      <div class="panel"><h3>Papers per quarter</h3><p class="sub">The vertical line marks take-off.</p><div class="chart" id="ch-n"></div></div>
+      <div class="panel"><h3>Non-CS share</h3><p class="sub">Share of the concept's papers whose primary field is not computer science, trailing four quarters, shown once the concept has at least 20 papers in that window.</p><div class="chart" id="ch-noncs"></div></div>
+      <div class="panel"><h3>Size-adjusted breadth</h3><p class="sub">Expected number of distinct fields among 10 papers drawn from the concept's papers in the trailing four quarters, so a larger concept does not score higher for size alone.</p><div class="chart" id="ch-rare"></div></div>
+      <div class="panel"><h3>Uptake by field, in order</h3><p class="sub">Quarter of uptake in each non-CS field: at least 5 papers and 0.1% of the field's papers in the trailing four quarters, and the same in at least 2 of the next 4 quarters.</p><div class="scroll" style="max-height:260px" id="c-entries"></div></div>
+    </div>
+    <div class="panel"><div class="panel-head"><div><h3>Concept neighbourhood</h3><p class="sub">The concept's most frequent neighbours, joined by an edge where they also appear together. Co-occurrence shows association, not influence.</p></div><div class="quick" id="ego-periods"></div></div><div class="legend" id="ego-legend" style="margin-top:8px"></div><div class="chart" id="ch-ego"></div></div>
+    <div class="panel"><h3>Most frequent neighbours, year by year</h3><p class="sub">Shared papers per year, with very common concepts removed. Only years in which the concept has at least 100 papers are shown, latest first.</p><div class="grid4" id="c-nb" style="margin-top:6px"></div></div>
+  </section>
+
+  <section class="section" aria-labelledby="h-net">
+    <h2 id="h-net">The AI concept network</h2>
+    <div class="panel"><div class="panel-head"><div><h3>The yearly network</h3><p class="sub">Each circle is a focal concept with at least 100 papers in the year, sized by those papers. Each concept keeps its four strongest edges by cosine weight among pairs with at least 5 shared papers in the year, and an edge is drawn if either concept keeps it. Positions stay fixed, so you can compare years. Few concepts reach 100 papers a year before 2015. Select a circle to open it.</p></div><div class="quick" id="net-periods"></div></div><div class="legend" id="net-legend" style="margin-top:8px"></div><div class="chart" id="ch-net"></div></div>
+  </section>
+
+  <section class="section" aria-labelledby="h-map">
+    <h2 id="h-map">All concepts</h2>
+    <div class="panel"><h3>Size-adjusted breadth and non-CS share</h3><p class="sub">Each dot is a focal concept in 2024. Select a dot to open it above.</p><div class="legend" id="map-legend" style="margin-top:8px"></div><div class="chart" id="ch-map"></div></div>
+    <div class="panel"><div class="controls" style="margin-bottom:10px"><label for="filter">Filter the table<input id="filter" autocomplete="off" placeholder="Concept name"></label></div>
+      <div class="tbl scroll"><table id="tbl"></table></div></div>
+  </section>
+
+  <section class="section" aria-labelledby="h-find">
+    <h2 id="h-find">Breadth and uptake around take-off</h2>
+    <div class="grid4" id="ev"></div>
+    <div class="legend"><span><i style="background:var(--s1)"></i>AI concepts</span><span><i style="background:var(--s2)"></i>Matched controls (mean of three per concept)</span></div>
+    <div class="grid2">
+      <div class="panel"><h3>Matched before–after difference</h3><p class="sub">Mean over quarters T+4 to T+8 minus mean over T−4 to T−1 (T = take-off), focal concept minus the mean of its three matched controls, with 95% bootstrap intervals. A description, not a causal effect.</p><div class="tbl"><table id="did"></table></div></div>
+      <div class="panel"><h3>Does the network change before the paper counts? (not reported in the article)</h3><p class="sub">Most of the apparent lead disappears once paper counts are accounted for.</p><div id="ll"></div></div>
+    </div>
+    <div class="panel"><h3>Which fields take up AI concepts first</h3><p class="sub">Median quarters from take-off to uptake, for fields with at least 10 uptakes. Arrows show significant orderings (permutation test, Benjamini–Hochberg q &lt; 0.05). Larger fields can reach the uptake threshold sooner, so read this as order of uptake, not transfer between fields.</p><div class="chart" id="ch-field"></div><p class="note" id="lag-note">Select a field to show only its orderings. Without a selection, the 26 strongest orderings are drawn.</p><div id="lag"></div></div>
+  </section>
+  </div>
+
+  <div class="tabpanel" id="rq2b" role="tabpanel" aria-labelledby="tab-rq2b" hidden>
+    <section class="section" aria-labelledby="h-bx">
+      <div><h2 id="h-bx">Following bursts from field to field</h2><p class="lede">The previous tab times uptake from take-off. Here the timing comes from bursts instead: when an AI concept surges within one subfield, relative to everything else published there. A paper counts in <span class="bx-basis">the subfields of any of the paper's topics</span>; the uptake it is compared with uses each paper's primary field. Each concept stays one node; its bursts are events attached to it.</p></div>
+      <div class="panel"><div class="stats" id="bx-stats"></div></div>
+    </section>
+
+    <section class="section" aria-labelledby="h-bxc">
+      <h2 id="h-bxc">One concept's bursts across subfields</h2>
+      <div class="controls"><label for="bx-pick">Find an AI concept<input id="bx-pick" list="bx-list" autocomplete="off" placeholder="Type a name"></label><datalist id="bx-list"></datalist><div class="quick" id="bx-quick"></div></div>
+      <div class="panel"><div class="panel-head"><div><h3 id="bx-name"></h3><p class="sub" id="bx-sub"></p></div></div>
+        <div class="legend" style="margin-top:8px"><span><i style="background:var(--ink2)"></i>All of science</span><span><i style="background:var(--s1)"></i>Computer science subfield</span><span><i style="background:var(--s2)"></i>Other field</span><span>Vertical line: overall take-off</span></div>
+        <div class="chart" id="bx-time"></div><p class="note" id="bx-note"></p></div>
+    </section>
+
+    <section class="section" aria-labelledby="h-bxf">
+      <h2 id="h-bxf">Which fields burst first</h2>
+      <div class="panel"><h3>Order of first bursts by field</h3><p class="sub">Median quarters from a concept's take-off to its first burst in the field, for fields where at least 10 AI concepts burst. Negative values mean the field bursts before overall take-off. Arrows show significant orderings on the same concepts (shuffle test, q &lt; 0.05). Bursts: <span class="bx-basis">the subfields of any of the paper's topics</span>; uptake: each paper's primary field.</p><div class="chart" id="bx-field"></div><p class="note" id="bx-field-note"></p><div class="tbl" style="margin-top:8px"><table id="bx-order"></table></div></div>
+    </section>
+
+    <section class="section" aria-labelledby="h-bxn">
+      <h2 id="h-bxn">The yearly network with bursts and co-burst edges</h2>
+      <div class="panel"><div class="panel-head"><div><h3>Which concepts burst in each year</h3><p class="sub">The same concepts, edges and positions as the yearly network of the previous tab. A dark ring marks a concept with a whole-corpus Kleinberg burst overlapping the year, at the strict setting (s = 5.7) or the sensitive one (s = 2), and dark edges are co-burst edges, joining two bursting concepts. Select a circle to open its bursts above.</p></div><div style="display:grid;gap:6px;justify-items:end"><div class="quick" id="bx-periods"></div><div class="quick" id="bx-setting"></div></div></div>
+        <div class="legend" id="bx-net-legend" style="margin-top:8px"></div><div class="chart" id="bx-net"></div>
+        <p class="note">At the sensitive setting most concepts are in a burst from about 2020, so the ring then says little; the strict setting picks out the generative-AI surge of 2023–2024. The legend compares the co-burst edges with the number expected if the burst labels were assigned to random concepts of the year; the article also compares them with degree-preserving rewiring of the network.</p></div>
+    </section>
+
+    <section class="section" aria-labelledby="h-bxs">
+      <h2 id="h-bxs">Strongest orderings between subfields</h2>
+      <div class="panel"><p class="sub">Subfields where at least 30 AI concepts burst. "Comes before" means the first subfield bursts earlier on the same concepts more often than the reverse; net is the difference in concept counts.</p><div class="tbl scroll" style="margin-top:8px"><table id="bx-subs"></table></div>
+        <p class="note">Bursts use Kleinberg's two-state model at s = 2 and s = 5.7 (as in RQ1), with each subfield's own total as the baseline, so a field's overall growth does not count as a burst. Overlapping bursts from the two settings form one episode. Bursts starting in 2010 are left out.</p></div>
+    </section>
+    <section class="section" aria-labelledby="h-bxr">
+      <h2 id="h-bxr">How robust the burst results are</h2>
+      <div class="panel"><p class="sub">Each row reruns the burst analysis with one change. "Order vs baseline" is the rank correlation of the field order with the default setting; "Order vs uptake" compares burst order with the order of uptake.</p>
+        <div class="tbl" style="margin-top:8px"><table id="bx-rob"></table></div>
+        <p class="note">Across the variants other than the strict setting alone, computer science bursts first or tied first for about 55% of concepts (52–61%), the field order changes little and correlates positively with the uptake order (rank correlation 0.39–0.74), and the first burst in a field follows uptake in about half or more of the concept–field pairs (50–63%). The earliest subfields (Molecular Biology, Artificial Intelligence, Computer Vision) and the latest (Health Information Management, Radiology) recur in nearly every run. Using only the strict setting leaves too few cascades to test. Measuring subfield bursts against all of science reorders subfields, which is why each subfield's own total is the baseline.</p></div>
+    </section>
+
+  </div>
+</div>
+<script type="application/json" id="data">__DATA__</script>
+<script type="application/json" id="net">__NET__</script>
+<script type="application/json" id="rq1data">__RQ1__</script>
+<script type="application/json" id="burstdata">__BURST__</script>
+<script>
+const D = JSON.parse(document.getElementById("data").textContent);
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const Q = D.quarters, F = D.fieldNames, byId = new Map(D.concepts.map(c => [c.id, c]));
+const mean = a => a.reduce((x, y) => x + y, 0) / a.length;
+const ends = {};
+D.concepts.forEach(c => { if (c.cluster != null && c.endNonCs != null) (ends[c.cluster] = ends[c.cluster] || []).push(c.endNonCs); });
+const spreadCluster = Object.keys(ends).sort((a, b) => mean(ends[b]) - mean(ends[a]))[0];
+const TYPES = { spread: "Spreads early and broadly", close: "Stays close to computer science", none: "No trajectory type (take-off after 2022Q4 or too few values)" };
+const typeOf = c => c.cluster == null ? TYPES.none : String(c.cluster) === spreadCluster ? TYPES.spread : TYPES.close;
+const pct = x => x == null ? "n/a" : Math.round(x * 100) + "%";
+const nice = m => { if (m <= 0) return 1; const p = 10 ** Math.floor(Math.log10(m)), r = m / p; return (r <= 1 ? 1 : r <= 2 ? 2 : r <= 5 ? 5 : 10) * p; };
+
+function lineChart(el, o) {
+  const W = Math.max(el.clientWidth, 260), H = o.h || 190, L = 42, R = 12, T = 12, B = 24;
+  const n = o.x.length, vals = o.series.flatMap(s => s.y).filter(v => v != null);
+  const lo = o.min != null ? o.min : Math.min(0, ...vals), hi = o.max != null ? o.max : nice(Math.max(...vals, 0));
+  const X = i => L + i * (W - L - R) / (n - 1), Y = v => T + (hi - v) * (H - T - B) / ((hi - lo) || 1);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(o.label)}">`;
+  for (let i = 0; i <= 4; i++) { const v = lo + (hi - lo) * i / 4; s += `<line class="${i ? "grid-line" : "base-line"}" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/><text class="tick" x="${L - 6}" y="${Y(v) + 4}" text-anchor="end">${o.fmt ? o.fmt(v) : Math.round(v * 100) / 100}</text>`; }
+  (o.bands || []).forEach(([a, b]) => { s += `<rect class="band" x="${X(a)}" y="${T}" width="${Math.max(X(b) - X(a), 2)}" height="${H - T - B}"/>`; });
+  (o.ticks || []).forEach(i => { s += `<text class="tick" x="${X(i)}" y="${H - 6}" text-anchor="middle">${esc(o.tickFmt ? o.tickFmt(o.x[i]) : o.x[i])}</text>`; });
+  if (o.mark != null && o.mark >= 0) s += `<line class="base-line" x1="${X(o.mark)}" x2="${X(o.mark)}" y1="${T}" y2="${H - B}" style="stroke:var(--ink2)"/><text class="mark-label" x="${Math.min(X(o.mark) + 5, W - 60)}" y="${T + 10}">${esc(o.markLabel || "")}</text>`;
+  o.series.forEach(ser => { let d = "", on = false; ser.y.forEach((v, i) => { if (v == null) { on = false; return; } d += `${on ? "L" : "M"}${X(i).toFixed(1)} ${Y(v).toFixed(1)}`; on = true; }); s += `<path d="${d}" fill="none" stroke="var(${ser.color})" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`; });
+  s += `<line class="cross" hidden y1="${T}" y2="${H - B}"/></svg><div class="tip" hidden></div>`;
+  el.innerHTML = s;
+  const svg = el.querySelector("svg"), cross = el.querySelector(".cross"), tip = el.querySelector(".tip");
+  svg.addEventListener("pointermove", e => {
+    const r = svg.getBoundingClientRect(), px = (e.clientX - r.left) * W / r.width, i = Math.max(0, Math.min(n - 1, Math.round((px - L) * (n - 1) / (W - L - R))));
+    cross.hidden = false; cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i));
+    tip.hidden = false; tip.style.left = Math.max(80, Math.min(r.width - 80, X(i) * r.width / W)) + "px"; tip.style.top = "20px";
+    tip.textContent = (o.tickFmt ? o.tickFmt(o.x[i]) : o.x[i]) + ": " + o.series.map(q => (o.series.length > 1 ? q.name + " " : "") + (q.y[i] == null ? "n/a" : (o.fmt ? o.fmt(q.y[i]) : q.y[i]))).join(", ");
+  });
+  svg.addEventListener("pointerleave", () => { cross.hidden = true; tip.hidden = true; });
+}
+const yearTicks = [0, 12, 24, 36, 48, 59];
+// A concept is not shown for periods too rare to interpret: these are mostly linking and date errors.
+const MIN_PERIOD_PAPERS = 100, MIN_WINDOW_PAPERS = 20;
+const trailing = c => c.n.map((_, i) => c.n.slice(Math.max(0, i - 3), i + 1).reduce((x, y) => x + y, 0));
+const yearPapers = (c, y) => (N.ysizes[c.id] || [])[N.years.indexOf(y)] || 0;
+let current = null;
+
+function showConcept(c) {
+  current = c;
+  $("pick").value = "";
+  $("c-name").textContent = c.name;
+  $("c-type").textContent = typeOf(c);
+  document.querySelectorAll("#quick .chip").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.id === c.id)));
+  const stats = [[c.df.toLocaleString("en"), "papers, 2010–2024"], [c.takeoff, "take-off"], [c.burst57 || c.burst2 || "none", c.burst57 ? "first burst (s = 5.7)" : "first burst (s = 2)"], [pct(c.endNonCs), "outside computer science, 2024"], [c.fieldsEntered, "non-CS fields with uptake"]];
+  $("c-stats").innerHTML = stats.map(([v, l]) => `<div class="stat"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("");
+  const win = trailing(c), masked = a => a.map((v, i) => win[i] < MIN_WINDOW_PAPERS ? null : v);
+  const t = Q.indexOf(c.takeoff), base = { x: Q, ticks: yearTicks, tickFmt: q => q.slice(0, 4), mark: t, markLabel: "take-off" };
+  lineChart($("ch-n"), { ...base, label: "Papers per quarter for " + c.name, series: [{ name: "Papers", y: c.n, color: "--s1" }] });
+  lineChart($("ch-noncs"), { ...base, label: "Non-CS share for " + c.name, min: 0, max: 1, fmt: pct, series: [{ name: "Share", y: masked(c.noncs), color: "--s1" }] });
+  lineChart($("ch-rare"), { ...base, label: "Size-adjusted breadth for " + c.name, min: 1, max: 5, series: [{ name: "Fields", y: masked(c.rare), color: "--s1" }] });
+  $("c-entries").innerHTML = c.entries.length ? `<table><thead><tr><th>Field</th><th class="num">Uptake</th></tr></thead><tbody>${c.entries.map(([f, q]) => `<tr><td>${esc(F[f] || f)}</td><td class="num">${esc(q)}</td></tr>`).join("")}</tbody></table>` : `<p class="sub" style="margin-top:8px">No uptake outside computer science by 2023Q4, the last quarter in which uptake can be confirmed.</p>`;
+  egoChart();
+  const nbYears = Object.keys(c.neighbours).sort().reverse();
+  $("c-nb").innerHTML = nbYears.length ? nbYears.map(y => { const l = c.neighbours[y]; return `<div><h3>${esc(y)}</h3><p class="sub">${yearPapers(c, y).toLocaleString("en")} papers</p>${l.length ? `<ul class="nb">${l.map(([n, v]) => `<li><span>${esc(n)}</span><span>${v.toLocaleString("en")}</span></li>`).join("")}</ul>` : `<p class="sub">No co-occurrence in this year.</p>`}</div>`; }).join("") : `<p class="sub">${esc(c.name)} never reaches 100 papers in a year, so its neighbours are not shown.</p>`;
+}
+
+function mapChart() {
+  const el = $("ch-map"), W = Math.max(el.clientWidth, 280), H = 380, L = 46, R = 14, T = 12, B = 40;
+  const pts = D.concepts.filter(c => c.endRare != null && c.endNonCs != null);
+  const xMax = 5, yMax = .8, X = v => L + v * (W - L - R) / xMax, Y = v => T + (yMax - v) * (H - T - B) / yMax;
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Concepts by size-adjusted breadth and non-CS share">`;
+  [0, .2, .4, .6, .8].forEach((v, i) => { s += `<line class="${i ? "grid-line" : "base-line"}" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}"/><text class="tick" x="${L - 6}" y="${Y(v) + 4}" text-anchor="end">${Math.round(v * 100)}%</text>`; });
+  [1, 2, 3, 4, 5].forEach(v => { s += `<text class="tick" x="${X(v)}" y="${H - 22}" text-anchor="middle">${v}</text>`; });
+  s += `<text class="mark-label" x="${(L + W - R) / 2}" y="${H - 4}" text-anchor="middle">Size-adjusted breadth (expected fields among 10 papers)</text>`;
+  const colour = c => c.cluster == null ? "--s3" : String(c.cluster) === spreadCluster ? "--s2" : "--s1";
+  pts.forEach(c => { const y = Math.min(c.endNonCs, yMax); s += `<circle cx="${X(c.endRare).toFixed(1)}" cy="${Y(y).toFixed(1)}" r="4.5" fill="var(${colour(c)})" stroke="var(--surface)" stroke-width="2"/>`; });
+  ["ChatGPT", "Federated learning", "Random forest", "U-Net"].forEach(n => { const c = D.concepts.find(x => x.name === n); if (c && c.endRare != null) s += `<text class="mark-label" x="${X(c.endRare) + 8}" y="${Y(c.endNonCs) + 4}">${esc(n)}</text>`; });
+  s += `</svg><div class="tip" hidden></div>`;
+  el.innerHTML = s;
+  const svg = el.querySelector("svg"), tip = el.querySelector(".tip");
+  const near = e => { const r = svg.getBoundingClientRect(), px = (e.clientX - r.left) * W / r.width, py = (e.clientY - r.top) * W / r.width; let b = null, d = 22 * 22; pts.forEach(c => { const q = (X(c.endRare) - px) ** 2 + (Y(c.endNonCs) - py) ** 2; if (q < d) { d = q; b = c; } }); return b; };
+  svg.addEventListener("pointermove", e => { const c = near(e), r = svg.getBoundingClientRect(); svg.style.cursor = c ? "pointer" : "default"; tip.hidden = !c; if (c) { tip.textContent = `${c.name}: non-CS share ${pct(c.endNonCs)}, size-adjusted breadth ${c.endRare}`; tip.style.left = Math.max(120, Math.min(r.width - 120, X(c.endRare) * r.width / W)) + "px"; tip.style.top = Y(c.endNonCs) * r.width / W + "px"; } });
+  svg.addEventListener("pointerleave", () => { tip.hidden = true; });
+  svg.addEventListener("click", e => { const c = near(e); if (c) { showConcept(c); $("h-concept").scrollIntoView({ behavior: "smooth" }); } });
+  $("map-legend").innerHTML = [["--s2", TYPES.spread], ["--s1", TYPES.close], ["--s3", TYPES.none]].map(([v, l]) => `<span><i class="dot" style="background:var(${v})"></i>${l}</span>`).join("");
+}
+
+const COLS = [["name", "Concept"], ["df", "Papers"], ["takeoff", "Take-off"], ["endNonCs", "Non-CS share, 2024"], ["endRare", "Size-adjusted breadth, 2024"], ["fieldsEntered", "Fields with uptake"]];
+let sortKey = "df", sortDir = -1;
+function table() {
+  const q = $("filter").value.trim().toLowerCase();
+  const rows = D.concepts.filter(c => c.name.toLowerCase().includes(q)).sort((a, b) => { const x = a[sortKey], y = b[sortKey]; if (x == null) return 1; if (y == null) return -1; return (x > y ? 1 : x < y ? -1 : 0) * sortDir; });
+  $("tbl").innerHTML = `<thead><tr>${COLS.map(([k, l], i) => `<th class="${i > 0 ? "num" : ""}" aria-sort="${k === sortKey ? (sortDir > 0 ? "ascending" : "descending") : "none"}"><button data-k="${k}">${l}${k === sortKey ? (sortDir > 0 ? " ↑" : " ↓") : ""}</button></th>`).join("")}</tr></thead><tbody>${rows.map(c => `<tr><td><button data-id="${esc(c.id)}">${esc(c.name)}</button></td><td class="num">${c.df.toLocaleString("en")}</td><td class="num">${esc(c.takeoff)}</td><td class="num">${pct(c.endNonCs)}</td><td class="num">${c.endRare == null ? "n/a" : c.endRare}</td><td class="num">${c.fieldsEntered}</td></tr>`).join("") || `<tr><td colspan="6">No concept matches that filter. Try a shorter name.</td></tr>`}</tbody>`;
+}
+
+const N = JSON.parse(document.getElementById("net").textContent);
+let egoYear = "2023";
+const GROUP = [["--s1", "AI concept"], ["--s3", "Other concept"], ["--s2", "Mostly outside computer science"]];
+const words = (s, n = 24) => s.length > n ? s.slice(0, n - 1) + "…" : s;
+
+function egoChart() {
+  const c = current, el = $("ch-ego");
+  // Open on the chosen year if the concept has a neighbourhood then, otherwise on its latest one.
+  const avail = Object.keys(N.ego[c.id] || {}).sort(), egoPeriod = avail.includes(egoYear) || !avail.length ? egoYear : avail[avail.length - 1];
+  yearChips($("ego-periods"), egoPeriod, y => { egoYear = y; egoChart(); });
+  $("ego-legend").innerHTML = GROUP.map(([v, l]) => `<span><i class="dot" style="background:var(${v})"></i>${l}</span>`).join("") + `<span>Larger circle and thicker line: more shared papers</span>`;
+  const net = (N.ego[c.id] || {})[egoPeriod], papers = yearPapers(c, egoPeriod);
+  if (!net || papers < MIN_PERIOD_PAPERS) { el.innerHTML = `<p class="sub" style="margin-top:12px">${esc(c.name)} has ${papers.toLocaleString("en")} papers in ${egoPeriod}, too few to interpret, so its neighbourhood is not shown.${avail.length ? ` It has enough papers in ${avail[0] === avail[avail.length - 1] ? avail[0] : avail[0] + "–" + avail[avail.length - 1]}.` : ""}</p>`; return; }
+  const W = Math.max(el.clientWidth, 300), small = W < 560, H = small ? 400 : 470, cx = W / 2, cy = H / 2, Rx = Math.min(W / 2 - (small ? 74 : 150), 300), Ry = H / 2 - 44;
+  const max = Math.max(...net.nodes.map(n => n[1])), rad = v => 5 + 11 * Math.sqrt(v / max), wid = v => .75 + 4 * v / max;
+  const pos = net.nodes.map((n, i) => { const a = -Math.PI / 2 + i * 2 * Math.PI / net.nodes.length; return [cx + Rx * Math.cos(a), cy + Ry * Math.sin(a), a]; });
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Neighbourhood of ${esc(c.name)} in ${egoPeriod}">`;
+  net.edges.forEach(([i, j]) => { s += `<line class="edge ego-e" data-a="${i}" data-b="${j}" x1="${pos[i][0]}" y1="${pos[i][1]}" x2="${pos[j][0]}" y2="${pos[j][1]}"/>`; });
+  net.nodes.forEach((n, i) => { s += `<line class="spoke" data-a="${i}" x1="${cx}" y1="${cy}" x2="${pos[i][0]}" y2="${pos[i][1]}" stroke-width="${wid(n[1]).toFixed(2)}"/>`; });
+  net.nodes.forEach((n, i) => { const [x, y, a] = pos[i], cos = Math.cos(a), anchor = cos > .2 ? "start" : cos < -.2 ? "end" : "middle", off = rad(n[1]) + 5, ly = Math.abs(cos) <= .2 ? y + (Math.sin(a) > 0 ? off + 10 : -off) : y + 4; s += `<g class="nd ${n[3] ? "link" : ""}" data-i="${i}"><circle cx="${x}" cy="${y}" r="16" fill="transparent"/><circle cx="${x}" cy="${y}" r="${rad(n[1]).toFixed(1)}" fill="var(${GROUP[n[2]][0]})" stroke="var(--surface)" stroke-width="2"/><text class="nd-label" x="${x + (anchor === "start" ? off : anchor === "end" ? -off : 0)}" y="${ly}" text-anchor="${anchor}">${esc(words(n[0], small ? 13 : 28))}</text></g>`; });
+  s += `<circle cx="${cx}" cy="${cy}" r="24" fill="var(--ink)"/><text class="nd-center" x="${cx}" y="${cy + 44}" text-anchor="middle">${esc(words(c.name, 30))}</text></svg><div class="tip" hidden></div>`;
+  el.innerHTML = s;
+  const tip = el.querySelector(".tip"), svg = el.querySelector("svg");
+  el.querySelectorAll(".nd").forEach(g => {
+    const i = +g.dataset.i, n = net.nodes[i];
+    g.addEventListener("pointerenter", () => { svg.classList.add("dim"); g.classList.add("on"); svg.querySelectorAll(".ego-e,.spoke").forEach(l => l.classList.toggle("on", +l.dataset.a === i || +l.dataset.b === i)); const r = svg.getBoundingClientRect(); tip.hidden = false; tip.textContent = `${n[0]}: ${n[1].toLocaleString("en")} shared papers${n[3] ? ". Select to open" : ""}`; tip.style.left = Math.max(120, Math.min(r.width - 120, pos[i][0] * r.width / W)) + "px"; tip.style.top = pos[i][1] * r.width / W + "px"; });
+    g.addEventListener("pointerleave", () => { svg.classList.remove("dim"); g.classList.remove("on"); svg.querySelectorAll(".on").forEach(l => l.classList.remove("on")); tip.hidden = true; });
+    if (n[3] && byId.get(n[3])) g.addEventListener("click", () => showConcept(byId.get(n[3])));
+  });
+}
+
+// One network drawing for the network tab and the bursts-across-fields tab. The burst version marks concepts with an overall burst in the period
+// and highlights co-burst edges (both concepts bursting); concepts, edges and positions are the same.
+const NETMAIN = { el: "ch-net", chips: "net-periods", legend: "net-legend", year: "2023", burst: false };
+const NETBURST = { el: "bx-net", chips: "bx-periods", legend: "bx-net-legend", year: "2023", burst: true, setting: "kl57" };
+function burstIn(id, year, setting) { const c = BX.concepts[id], a = (year - 2010) * 4, b = a + 3; return c ? (setting === "kl57" ? c.kl57 : c.overall).filter(([s, e]) => s <= b && e >= a) : []; }
+const yearChips = (el, value, fn) => { el.innerHTML = N.years.map(y => `<button class="chip" data-y="${y}" aria-pressed="${y === value}">${y}</button>`).join(""); el.onclick = e => { const b = e.target.closest("[data-y]"); if (b) fn(b.dataset.y); }; };
+function netMap(cfg = NETMAIN) {
+  const el = $(cfg.el), W = Math.max(el.clientWidth, 300), H = W < 560 ? 420 : 560, P = 22, period = cfg.year;
+  yearChips($(cfg.chips), period, y => { cfg.year = y; netMap(cfg); });
+  const X = v => P + v * (W - 2 * P), Y = v => P + v * (H - 2 * P), yi = N.years.indexOf(period), L = N.links[period] || [];
+  const papers = c => (N.ysizes[c.id] || [])[yi] || 0;
+  const active = D.concepts.filter(c => papers(c) >= MIN_PERIOD_PAPERS && N.layout[c.id]);
+  const shownIds = new Set(active.map(c => c.id));
+  const hot = new Set(cfg.burst ? active.filter(c => burstIn(c.id, period, cfg.setting).length).map(c => c.id) : []);
+  if (cfg.burst) { const sc = $("bx-setting"); sc.innerHTML = [["kl57", "Strict (s = 5.7)"], ["kl2", "Sensitive (s = 2)"]].map(([k, l]) => `<button class="chip" data-s="${k}" aria-pressed="${k === cfg.setting}">${l}</button>`).join(""); sc.onclick = e => { const b = e.target.closest("[data-s]"); if (b) { cfg.setting = b.dataset.s; netMap(cfg); } }; }
+  const max = Math.max(...active.map(papers), 1), rad = c => 3 + 13 * Math.sqrt(papers(c) / max);
+  const colour = c => c.cluster == null ? "--s3" : String(c.cluster) === spreadCluster ? "--s2" : "--s1";
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Yearly network of ${period}${cfg.burst ? ", bursting concepts marked" : ""}">`;
+  const shownLinks = L.filter(([a, b]) => shownIds.has(a) && shownIds.has(b));
+  const both = l => hot.has(l[0]) && hot.has(l[1]);
+  shownLinks.forEach(l => { const [a, b] = l, p = N.layout[a], q = N.layout[b]; if (p && q) s += `<line class="edge map-e${cfg.burst && both(l) ? " co-e" : ""}" data-a="${esc(a)}" data-b="${esc(b)}" x1="${X(p[0]).toFixed(1)}" y1="${Y(p[1]).toFixed(1)}" x2="${X(q[0]).toFixed(1)}" y2="${Y(q[1]).toFixed(1)}"/>`; });
+  active.forEach(c => { const p = N.layout[c.id], cold = cfg.burst && !hot.has(c.id); s += `<g class="nd link${cold ? " cold" : ""}" data-id="${esc(c.id)}"><circle cx="${X(p[0]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="${Math.max(rad(c), 10).toFixed(1)}" fill="transparent"/><circle cx="${X(p[0]).toFixed(1)}" cy="${Y(p[1]).toFixed(1)}" r="${rad(c).toFixed(1)}" fill="var(${colour(c)})" stroke="${cfg.burst && !cold ? "var(--ink)" : "var(--surface)"}" stroke-width="${cfg.burst && !cold ? 2.2 : 1.5}"/></g>`; });
+  const placed = [], order = (a, b) => papers(b) - papers(a);
+  const labelled = cfg.burst ? [...active].sort((a, b) => hot.has(b.id) - hot.has(a.id) || order(a, b)) : [...active].sort(order);
+  labelled.filter(c => { const p = N.layout[c.id], x = X(p[0]), y = Y(p[1]), w = Math.min(c.name.length, 26) * 6.2 + 12; if (placed.length >= (W < 560 ? 6 : 14) || placed.some(q => Math.abs(q[0] - x) < (q[2] + w) / 2 && Math.abs(q[1] - y) < 18)) return false; placed.push([x, y, w]); return true; }).forEach(c => { const p = N.layout[c.id], right = p[0] < .75; s += `<text class="nd-label net-l" x="${X(p[0]) + (right ? rad(c) + 3 : -rad(c) - 3)}" y="${Y(p[1]) + 4}" text-anchor="${right ? "start" : "end"}" pointer-events="none">${esc(words(c.name, 26))}</text>`; });
+  s += `</svg><div class="tip" hidden></div>`;
+  el.innerHTML = s;
+  let legend = [["--s2", TYPES.spread], ["--s1", TYPES.close], ["--s3", TYPES.none]].map(([v, l]) => `<span><i class="dot" style="background:var(${v})"></i>${l}</span>`).join("");
+  if (cfg.burst) {
+    // Expected co-burst edges if the burst labels fell on random concepts of the year: edges x h(h-1) / (n(n-1)).
+    const n = active.length, h = hot.size, exp = n > 1 ? shownLinks.length * h * (h - 1) / (n * (n - 1)) : 0;
+    legend += `<span><i class="dot" style="background:transparent;box-shadow:0 0 0 2px var(--ink)"></i>Bursting in this year</span><span>${h} of ${n} concepts bursting; ${shownLinks.filter(both).length} of ${shownLinks.length} edges are co-burst edges (${exp.toFixed(1)} expected under random burst labels)</span>`;
+  } else legend += `<span>${active.length} concepts with at least ${MIN_PERIOD_PAPERS} papers in ${period}, ${shownLinks.length} edges</span>`;
+  $(cfg.legend).innerHTML = legend;
+  const svg = el.querySelector("svg"), tip = el.querySelector(".tip");
+  el.querySelectorAll(".nd").forEach(g => { const c = byId.get(g.dataset.id), p = N.layout[c.id];
+    g.addEventListener("pointerenter", () => { svg.classList.add("dim"); const near = new Set([c.id]); svg.querySelectorAll(".map-e").forEach(l => { const hit = l.dataset.a === c.id || l.dataset.b === c.id; l.classList.toggle("on", hit); if (hit) { near.add(l.dataset.a); near.add(l.dataset.b); } }); svg.querySelectorAll(".nd").forEach(x => x.classList.toggle("on", near.has(x.dataset.id))); const r = svg.getBoundingClientRect(), bi = cfg.burst ? burstIn(c.id, period, cfg.setting) : []; tip.hidden = false; tip.textContent = `${c.name}: ${papers(c).toLocaleString("en")} papers in ${period}` + (cfg.burst ? (bi.length ? `, burst ${bi.map(([a, b]) => Q[a] + "–" + Q[b]).join(", ")}` : ", no burst in this year") : ""); tip.style.left = Math.max(120, Math.min(r.width - 120, X(p[0]) * r.width / W)) + "px"; tip.style.top = Y(p[1]) * r.width / W + "px"; });
+    g.addEventListener("pointerleave", () => { svg.classList.remove("dim"); svg.querySelectorAll(".on").forEach(x => x.classList.remove("on")); tip.hidden = true; });
+    g.addEventListener("click", () => { if (cfg.burst && BX.concepts[c.id]) { bxShow(c.id); $("h-bxc").scrollIntoView({ behavior: "smooth" }); } else { if (cfg.burst) setTab("rq2"); showConcept(c); $("h-concept").scrollIntoView({ behavior: "smooth" }); } });
+  });
+}
+
+// One field-order chart, used for uptake and for first bursts.
+const UPTAKE = { el: "ch-field", note: "lag-note", lag: () => D.fieldLag, edges: () => D.edges, sel: null, axis: "Median quarters from take-off to uptake" };
+function fieldNet(cfg = UPTAKE) {
+  const el = $(cfg.el), W = Math.max(el.clientWidth, 320), small = W < 620, H = (small ? 460 : 400) + (cfg.lanes ? 90 : 0), L = small ? 20 : 34, R = small ? 20 : 34, T = 30, B = 34;
+  const selField = cfg.sel, allEdges = cfg.edges();
+  const lag = cfg.lag(), ids = new Set(lag.map(r => r[0])), maxLag = Math.max(...lag.map(r => r[2])), minLag = Math.min(...lag.map(r => r[2]));
+  const lanes = cfg.lanes || (small ? 5 : 4), pos = {};
+  lag.forEach(([f, n, m], i) => { pos[f] = [L + (m - minLag) / (maxLag - minLag || 1) * (W - L - R), T + 8 + (i % lanes) * (H - T - B - 16) / (lanes - 1)]; });
+  const short = { "13": "Biochemistry", "11": "Agri & Biology", "14": "Business", "19": "Earth Sciences", "20": "Economics", "31": "Physics", "33": "Social Sciences", "18": "Decision Sciences", "23": "Environment", "25": "Materials", "36": "Health Professions", "12": "Arts & Humanities" };
+  const edges = allEdges.filter(e => ids.has(e[0]) && ids.has(e[1]));
+  const shown = selField ? edges.filter(e => e[0] === selField || e[1] === selField) : edges.slice().sort((a, b) => b[3] - a[3]).slice(0, 26);
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Fields ordered by median time to uptake, with significant orderings as arrows"><defs><marker id="arr" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="var(--ink2)"/></marker></defs>`;
+  [-10, -5, 0, 5, 10, 15, 20, 25].filter(v => v >= minLag && v <= maxLag).forEach(v => { const x = L + (v - minLag) / (maxLag - minLag || 1) * (W - L - R); s += `<line class="grid-line" x1="${x}" x2="${x}" y1="${T - 8}" y2="${H - B + 6}"/><text class="tick" x="${x}" y="${H - 18}" text-anchor="middle">${v} q</text>`; });
+  shown.forEach(([a, b]) => { const [x1, y1] = pos[a], [x2, y2] = pos[b], d = Math.hypot(x2 - x1, y2 - y1) || 1, u = (x2 - x1) / d, v = (y2 - y1) / d, sx = x1 + u * 9, sy = y1 + v * 9, ex = x2 - u * 11, ey = y2 - v * 11; s += `<path class="f-edge" d="M${sx.toFixed(1)} ${sy.toFixed(1)}Q${((sx + ex) / 2 - v * 18).toFixed(1)} ${((sy + ey) / 2 + u * 18).toFixed(1)} ${ex.toFixed(1)} ${ey.toFixed(1)}" marker-end="url(#arr)"/>`; });
+  lag.forEach(([f]) => { const [x, y] = pos[f], on = f === selField, label = short[f] || F[f]; s += `<g class="nd link f-n" data-f="${f}" tabindex="0" role="button" aria-pressed="${on}" aria-label="${esc(F[f])}"><circle cx="${x}" cy="${y}" r="14" fill="transparent"/><circle cx="${x}" cy="${y}" r="${on ? 9 : 7}" fill="var(${on ? "--s2" : "--s1"})" stroke="var(--surface)" stroke-width="2"/><text class="nd-label" x="${x}" y="${y - 12}" text-anchor="${x < 60 ? "start" : x > W - 60 ? "end" : "middle"}">${esc(label)}</text></g>`; });
+  s += `<text class="mark-label" x="${W / 2}" y="${H - 2}" text-anchor="middle">${esc(cfg.axis)}</text></svg>`;
+  el.innerHTML = s;
+  const pick = f => { cfg.sel = cfg.sel === f ? null : f; fieldNet(cfg); const sf = cfg.sel, out = allEdges.filter(r => r[0] === sf).sort((a, c) => c[3] - a[3]).map(r => F[r[1]] || r[1]), inc = allEdges.filter(r => r[1] === sf).map(r => F[r[0]] || r[0]); $(cfg.note).textContent = sf ? `${F[sf]} tends to come before: ${out.join(", ") || "no field"}. It tends to come after: ${inc.join(", ") || "no field"}.` : "Select a field to show only its orderings. Without a selection, the 26 strongest orderings are drawn."; };
+  el.querySelectorAll(".f-n").forEach(g => { g.addEventListener("click", () => pick(g.dataset.f)); g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(g.dataset.f); } }); });
+}
+
+function findings() {
+  const E = D.event, rel = E.rel, rt = [0, 4, 8, 12];
+  const defs = [["rare_fields", "Size-adjusted breadth", null], ["noncs_share", "Non-CS share", pct], ["majority_share", "Co-occurrence weight to mostly non-CS neighbours", pct], ["rare_new", "New neighbours, size-adjusted", null]];
+  $("ev").innerHTML = defs.map(([k, l]) => `<div class="panel"><h3>${l}</h3><div class="chart" id="ev-${k}"></div></div>`).join("");
+  defs.forEach(([k, l, f]) => lineChart($("ev-" + k), { x: rel, h: 170, ticks: rt, tickFmt: v => (v > 0 ? "+" : "") + v, mark: rel.indexOf(0), markLabel: "take-off", max: f ? (k === "noncs_share" ? 0.4 : 0.2) : undefined, fmt: f || undefined, label: l + " around take-off", series: [{ name: "AI", y: E[k], color: "--s1" }, { name: "Controls", y: E[k + "_ctrl"], color: "--s2" }] }));
+  const names = { noncs_share: "Non-CS share", excess_noncs: "Excess non-CS share (above all papers)", eff_fields: "Effective number of fields", rare_fields: "Size-adjusted breadth", rare_degree: "Neighbours, size-adjusted", rare_new: "New neighbours, size-adjusted", foreign_share: "Co-occurrence weight to strongly non-CS neighbours", majority_share: "Co-occurrence weight to mostly non-CS neighbours" };
+  $("did").innerHTML = `<thead><tr><th>Measure</th><th class="num">Δ</th><th class="num">95% interval</th><th class="num">n</th></tr></thead><tbody>${D.did.map(r => `<tr><td>${names[r.metric] || r.metric}</td><td class="num">${r.did > 0 ? "+" : ""}${r.did}</td><td class="num">${r.ci_low} to ${r.ci_high}</td><td class="num">${r.n}</td></tr>`).join("")}</tbody>`;
+  const segs = [["--s1", "Network earlier"], ["--s3", "Within 1 quarter"], ["--s2", "Network later"]];
+  const bar = (label, a) => { const t = a.reduce((x, y) => x + y, 0); return `<p class="sub" style="margin-top:12px">${label}</p><div class="seg">${a.map((v, i) => `<div style="flex:${v} 0 0;background:var(${segs[i][0]})" title="${segs[i][1]}: ${v} of ${t}">${v / t > .05 ? v : ""}</div>`).join("")}</div>`; };
+  $("ll").innerHTML = bar("Raw network take-off against paper take-off", D.leadLag.raw) + bar("Observed network against what paper counts alone predict", D.leadLag.adjusted) + `<div class="legend" style="margin-top:10px">${segs.map(([v, l]) => `<span><i class="dot" style="background:var(${v})"></i>${l}</span>`).join("")}</div><p class="sub" style="margin-top:8px">Counts of ${D.leadLag.raw.reduce((x, y) => x + y, 0)} concepts: raw ${D.leadLag.raw.join(" / ")}, adjusted ${D.leadLag.adjusted.join(" / ")}.</p>`;
+  const max = Math.max(...D.fieldLag.map(r => r[2]));
+  $("lag").innerHTML = `<div class="strip">${D.fieldLag.map(([f, n, m]) => `<span>${esc(F[f] || f)}</span><div class="bar"><i style="width:${m / max * 100}%"></i></div><span class="lag-val">${m} q, n=${n}</span>`).join("")}</div>`;
+}
+
+$("names").innerHTML = D.concepts.map(c => `<option value="${esc(c.name)}">`).join("");
+$("quick").innerHTML = ["ChatGPT", "Large language model", "Federated learning", "U-Net", "Random forest"].map(n => D.concepts.find(c => c.name === n)).filter(Boolean).map(c => `<button class="chip" data-id="${esc(c.id)}" aria-pressed="false">${esc(c.name)}</button>`).join("");
+$("quick").addEventListener("click", e => { const b = e.target.closest("[data-id]"); if (b) showConcept(byId.get(b.dataset.id)); });
+$("pick").addEventListener("change", e => { const c = D.concepts.find(x => x.name.toLowerCase() === e.target.value.trim().toLowerCase()); if (c) showConcept(c); });
+$("filter").addEventListener("input", table);
+$("tbl").addEventListener("click", e => { const k = e.target.closest("[data-k]"), i = e.target.closest("[data-id]"); if (k) { if (sortKey === k.dataset.k) sortDir *= -1; else { sortKey = k.dataset.k; sortDir = sortKey === "name" ? 1 : -1; } table(); } if (i) { showConcept(byId.get(i.dataset.id)); $("h-concept").scrollIntoView({ behavior: "smooth" }); } });
+function drawAll() { showConcept(current || D.concepts.find(c => c.name === "ChatGPT") || D.concepts[0]); mapChart(); netMap(); findings(); fieldNet(); }
+
+const B = JSON.parse(document.getElementById("rq1data").textContent);
+// Subfield definition of the burst index: "primary" (default, the article's definition) = primary subfield only; "all" = subfields of any of the paper's topics.
+const SUBFIELD_BASIS = mode => mode === "primary" ? "each paper's primary subfield" : "the subfields of any of the paper's topics";
+$("b-basis").textContent = SUBFIELD_BASIS(B.subfieldMode);
+let bPick = null;
+const METHOD_TEXT = {
+  kl57: "Score is the summed weight of a concept's bursts. A burst means the concept's rate is far above its own long-run average.",
+  kl2: "Score is the summed weight of a concept's bursts, with a much lower bar for what counts as a burst.",
+  macd: "Score sums the positive MACD histogram, scaled by the square root of the 99.5th percentile of quarterly counts.",
+  macd_repo: "Same score as MACD with the shorter spans used as the default in the code of the n-gram study."
+};
+function setupScopes() {
+  const groups = {};
+  Object.entries(B.scopes).forEach(([k, v]) => { (groups[v.field] = groups[v.field] || []).push([k, v.name]); });
+  const fieldIds = Object.keys(groups).sort((a, b) => (F[a] || a).localeCompare(F[b] || b));
+  $("b-scope").innerHTML = `<option value="all">All subfields (overall)</option>` + fieldIds.map(f => `<optgroup label="${esc(F[f] || f)}">${groups[f].sort((a, b) => a[1].localeCompare(b[1])).map(([k, n]) => `<option value="${k}">${esc(n)}</option>`).join("")}</optgroup>`).join("");
+}
+const spark = y => { const m = Math.max(...y, 1), pts = y.map((v, i) => `${(i * 120 / (y.length - 1)).toFixed(1)},${(22 - v * 20 / m).toFixed(1)}`).join(" "); return `<svg class="spark" viewBox="0 0 120 24" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="var(--s1)" stroke-width="1.5"/></svg>`; };
+function drawIndex() {
+  const scope = $("b-scope").value, method = $("b-method").value, group = $("b-group").value;
+  const list = (B.entries[scope] || {})[method + "_" + group] || [];
+  const label = scope === "all" ? "All subfields" : B.scopes[scope].name;
+  $("b-title").textContent = `Top ${list.length} in ${label}`;
+  $("b-note").textContent = METHOD_TEXT[method];
+  $("b-how").textContent = "Shaded: " + (method.startsWith("macd") ? "the concept's strongest MACD burst." : "Kleinberg bursts.") + " Counts come from papers with the selected subfield among " + (B.subfieldMode === "primary" ? "their primary subfield" : "the subfields of any of the paper's topics") + ". Only concept and subfield pairs with at least " + B.minDf + " papers are scored.";
+  if (!list.length) { $("b-table").innerHTML = `<tbody><tr><td>No ${group === "ai" ? "AI concept" : "concept"} bursts here with this method. Try Kleinberg s = 2, MACD or all vetted concepts.</td></tr></tbody>`; $("b-name").textContent = ""; $("b-detail").textContent = ""; $("b-chart").innerHTML = ""; return; }
+  if (!bPick || !list.some(e => e[0] === bPick)) bPick = list[0][0];
+  $("b-table").innerHTML = `<thead><tr><th class="num">#</th><th>Concept</th><th class="num">Score</th><th>Burst</th><th>2010–2024</th></tr></thead><tbody>${list.map((e, i) => `<tr class="${e[0] === bPick ? "sel" : ""}"><td class="num">${i + 1}</td><td><button data-b="${esc(e[0])}">${esc(e[0])}</button></td><td class="num">${e[1].toLocaleString("en")}</td><td class="num" style="text-align:left">${e[2].length ? esc(e[2][0][0]) + "–" + esc(e[2][e[2].length - 1][1]) : "none"}</td><td>${spark(e[3])}</td></tr>`).join("")}</tbody>`;
+  const e = list.find(x => x[0] === bPick), total = e[3].reduce((x, y) => x + y, 0);
+  $("b-name").textContent = e[0];
+  $("b-detail").textContent = `${total.toLocaleString("en")} papers in ${label}${e[5] ? ". Overall take-off " + e[5] : ""}.`;
+  lineChart($("b-chart"), { x: Q, ticks: yearTicks, tickFmt: q => q.slice(0, 4), label: "Papers per quarter for " + e[0] + " in " + label, bands: e[2].map(([a, b]) => [Q.indexOf(a), Q.indexOf(b)]), series: [{ name: "Papers", y: e[3], color: "--s1" }] });
+}
+function drawCompare() {
+  const years = []; for (let y = 2011; y <= 2024; y++) years.push(String(y));
+  const O = B.onsetYears, ser = (k, name, color) => ({ name, color, y: years.map(y => (O[k] || {})[y] || 0) });
+  lineChart($("on-chart"), { x: years, ticks: [0, 3, 6, 9, 13], label: "AI concepts per year by first burst and take-off", series: [ser("takeoff", "Take-off", "--s1"), ser("kl2", "Kleinberg s=2", "--s3"), ser("kl57", "Kleinberg s=5.7", "--s2")] });
+  $("on-legend").innerHTML = [["--s1", "Take-off"], ["--s3", "Kleinberg s = 2"], ["--s2", "Kleinberg s = 5.7"]].map(([v, l]) => `<span><i style="background:var(${v})"></i>${l}</span>`).join("");
+  const A = B.agree.ai;
+  const rows = [["MACD and Kleinberg s = 5.7", A.macd_kl57, A.spearman_macd_kl57], ["MACD and Kleinberg s = 2", A.macd_kl2, A.spearman_macd_kl2], ["MACD 24/48/12 and 6/16/7", A.macd_spans, "n/a"], ["Kleinberg s = 5.7 and s = 2", A.kl_s, "n/a"]];
+  $("agree").innerHTML = `<thead><tr><th>Pair</th><th class="num">Shared in top 100</th><th class="num">Rank correlation</th></tr></thead><tbody>${rows.map(r => `<tr><td>${r[0]}</td><td class="num">${r[1]}</td><td class="num">${r[2]}</td></tr>`).join("")}<tr><td>AI concepts with a burst after 2010</td><td class="num" colspan="2">s = 5.7: ${A.with_kl57} of ${A.n}; s = 2: ${A.with_kl2} of ${A.n}</td></tr></tbody>`;
+}
+function drawRq1() { drawIndex(); drawCompare(); }
+
+// Bursts across fields: bursts as events on concepts, followed across fields and subfields.
+const BX = JSON.parse(document.getElementById("burstdata").textContent), BS = BX.summary, SUB = BX.subfields;
+document.querySelectorAll(".bx-basis").forEach(e => { e.textContent = SUBFIELD_BASIS(BS.subfield_mode); });
+const BURSTCFG = { el: "bx-field", note: "bx-field-note", lag: () => BX.fieldOrder.map(r => [r[0], r[1], r[2]]), edges: () => BX.fieldEdges, sel: null, axis: "Median quarters from take-off to first burst in the field", lanes: 7 };
+const bxIds = Object.keys(BX.concepts).sort((a, b) => BX.concepts[b].papers - BX.concepts[a].papers);
+let bxCurrent = "Deep_learning";
+const qLabel = i => BX.quarters[i];
+
+function bxStats() {
+  const st = [[`${BS.aiBurstySub} of ${BS.ai}`, "AI concepts with a burst in at least one subfield"], [BS.medianSubs, "median subfields per bursting concept"],
+    [`${BS.cs_first_or_tied} of ${BS.cs_any}`, "computer science bursts first or tied first"], [BS.rho_burst_uptake.toFixed(2), `rank correlation of burst and uptake order (${BS.rho_fields} fields)`],
+    [`${Math.round(BS.burst_before_uptake * 100)}% / ${Math.round(BS.burst_after_uptake * 100)}%`, "first burst in the field before / after uptake"]];
+  $("bx-stats").innerHTML = st.map(([v, l]) => `<div class="stat"><b>${esc(v)}</b><span>${esc(l)}</span></div>`).join("");
+}
+
+function bxShow(id) {
+  if (!BX.concepts[id]) return;
+  bxCurrent = id;
+  const c = BX.concepts[id];
+  $("bx-pick").value = "";
+  document.querySelectorAll("#bx-quick .chip").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.id === id)));
+  $("bx-name").textContent = c.name;
+  $("bx-sub").textContent = `${c.papers.toLocaleString("en")} papers, take-off ${c.takeoff || "before 2011"}, bursts in ${new Set(c.subs.map(s => s[0])).size} subfields`;
+  const rows = [["All of science", null, c.overall.map(([a, b, m, w]) => [a, b, m, null])]];
+  const bySub = {};
+  c.subs.forEach(([sc, a, b, m, p]) => (bySub[sc] = bySub[sc] || []).push([a, b, m, p]));
+  const subRows = Object.entries(bySub).sort((x, y) => x[1][0][0] - y[1][0][0]);
+  const MAXR = 24;
+  subRows.slice(0, MAXR).forEach(([sc, eps]) => rows.push([(SUB[sc] || [sc])[0], (SUB[sc] || [, ""])[1], eps]));
+  const el = $("bx-time"), W = Math.max(el.clientWidth, 300), small = W < 620, LW = small ? 130 : 260, RH = 22, T = 6, B0 = 26, H = T + rows.length * RH + B0, R = 10;
+  const X = i => LW + i * (W - LW - R) / 60;
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Burst episodes of ${esc(c.name)} by subfield">`;
+  [0, 12, 24, 36, 48, 60].forEach(i => { s += `<line class="grid-line" x1="${X(i)}" x2="${X(i)}" y1="${T}" y2="${H - B0}"/><text class="tick" x="${X(i)}" y="${H - 8}" text-anchor="middle">${2010 + i / 4}</text>`; });
+  const t = BX.quarters.indexOf(c.takeoff);
+  if (t >= 0) s += `<line class="base-line" x1="${X(t)}" x2="${X(t)}" y1="${T}" y2="${H - B0}" style="stroke:var(--ink2)"/>`;
+  rows.forEach(([label, field, eps], r) => {
+    const y = T + r * RH;
+    s += `<text class="nd-label" x="${LW - 8}" y="${y + 15}" text-anchor="end">${esc(words(label, small ? 18 : 38))}</text>`;
+    eps.forEach(([a, b, m, p]) => { const col = field == null ? "--ink2" : field === "17" ? "--s1" : "--s2", thin = p != null && p < BS.min_episode_papers;
+      s += `<rect class="bx-ep" x="${X(a).toFixed(1)}" y="${y + 5}" width="${Math.max(X(b + 1) - X(a) - 1, 3).toFixed(1)}" height="12" rx="3" fill="var(${col})" opacity="${thin ? .4 : 1}" data-t="${esc(`${label}: ${qLabel(a)}–${qLabel(b)}, ${m.replace("kl57", "s = 5.7").replace("kl2", "s = 2").replace("+", " and ")}${p != null ? `, ${p} papers` : ""}`)}"/>`; });
+  });
+  s += `</svg><div class="tip" hidden></div>`;
+  el.innerHTML = s;
+  const svg = el.querySelector("svg"), tip = el.querySelector(".tip");
+  svg.querySelectorAll(".bx-ep").forEach(rc => { rc.addEventListener("pointerenter", () => { const r = svg.getBoundingClientRect(), x = +rc.getAttribute("x"), y = +rc.getAttribute("y"); tip.hidden = false; tip.textContent = rc.dataset.t; tip.style.left = Math.max(140, Math.min(r.width - 140, x * r.width / W)) + "px"; tip.style.top = y * r.width / W + "px"; }); rc.addEventListener("pointerleave", () => { tip.hidden = true; }); });
+  const firstByField = {};
+  c.subs.forEach(([sc, a, b, m, p]) => { const f = (SUB[sc] || [, ""])[1]; if (p >= BS.min_episode_papers && (firstByField[f] == null || a < firstByField[f])) firstByField[f] = a; });
+  const seq = Object.entries(firstByField).sort((x, y) => x[1] - y[1]).map(([f, a]) => `${F[f] || f} (${qLabel(a)})`);
+  $("bx-note").textContent = (seq.length ? `First bursts by field: ${seq.join(", ")}.` : "No subfield burst with enough papers to time.") + (subRows.length > MAXR ? ` Showing the first ${MAXR} of ${subRows.length} subfields.` : "") + ` Faded bars have fewer than ${BS.min_episode_papers} papers and are not used for ordering.`;
+}
+
+function bxOrder() {
+  fieldNet(BURSTCFG);
+  if (!BURSTCFG.sel) $("bx-field-note").textContent = "Select a field to show only its orderings. Without a selection, the 26 strongest orderings are drawn.";
+  const f1 = v => v == null ? "n/a" : (v > 0 ? "+" : "") + v;
+  $("bx-order").innerHTML = `<thead><tr><th>Field</th><th class="num">Concepts bursting</th><th class="num">Burst after take-off</th><th class="num">After its CS burst</th><th class="num">Uptake after take-off</th></tr></thead><tbody>${BX.fieldOrder.map(([f, n, a, b, u]) => `<tr><td>${esc(F[f] || f)}</td><td class="num">${n}</td><td class="num">${f1(a)} q</td><td class="num">${f1(b)} q</td><td class="num">${u == null ? "n/a" : u + " q"}</td></tr>`).join("")}</tbody>`;
+}
+
+function bxSubs() {
+  $("bx-subs").innerHTML = `<thead><tr><th>Bursts first</th><th>Bursts later</th><th class="num">Net concepts</th><th class="num">q</th></tr></thead><tbody>${BX.subEdges.map(([a, b, n, q]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td><td class="num">${n}</td><td class="num">${q < 0.001 ? "&lt; 0.001" : q.toFixed(3)}</td></tr>`).join("")}</tbody>`;
+}
+
+const ROB_NAMES = { baseline: "Default setting", ep5: "Episodes with 5+ papers", ep20: "Episodes with 20+ papers", s57only: "Strict setting only (s = 5.7)", s2only: "Sensitive setting only (s = 2)", minsub20: "Subfields with 20+ concepts", minsub50: "Subfields with 50+ concepts", ai_union: "AI label union", globald: "Baseline: all of science", observed: "Real dates only", no_abstract: "Papers with abstract", late_records: "No late records", share02: "Link share 0.02 or more", lin09: "Summed PageRank 0.9" };
+function bxRob() {
+  $("bx-rob").innerHTML = `<thead><tr><th>Variant</th><th class="num">Cascades</th><th class="num">CS first or tied</th><th class="num">Field orderings (q &lt; 0.05)</th><th class="num">Order vs baseline</th><th class="num">Order vs uptake</th><th class="num">Burst before / same / after uptake</th><th>Earliest subfields</th></tr></thead><tbody>${BX.robustness.map(r => `<tr><td>${esc(ROB_NAMES[r.variant] || r.variant)}</td><td class="num">${r.cascade}</td><td class="num">${esc(r.cs_first)}</td><td class="num">${esc(r.field_sig)}</td><td class="num">${(+r.order_vs_base).toFixed(2)}</td><td class="num">${(+r.order_vs_uptake).toFixed(2)}</td><td class="num">${esc(r.before_same_after)}</td><td>${esc(r.earliest || "too few to test")}</td></tr>`).join("")}</tbody>`;
+}
+
+let bxReady = false;
+function drawBursts() {
+  if (!bxReady) {
+    $("bx-list").innerHTML = bxIds.map(id => `<option value="${esc(BX.concepts[id].name)}"></option>`).join("");
+    $("bx-quick").innerHTML = ["Deep_learning", "ChatGPT", "Large_language_model", "Knowledge_graph", "Federated_learning", "XGBoost"].filter(id => BX.concepts[id]).map(id => `<button class="chip" data-id="${esc(id)}">${esc(BX.concepts[id].name)}</button>`).join("");
+    $("bx-quick").onclick = e => { const b = e.target.closest("[data-id]"); if (b) bxShow(b.dataset.id); };
+    $("bx-pick").addEventListener("change", e => { const v = e.target.value.trim().toLowerCase(), id = bxIds.find(k => BX.concepts[k].name.toLowerCase() === v) || bxIds.find(k => BX.concepts[k].name.toLowerCase().includes(v)); if (id) bxShow(id); });
+    bxReady = true;
+  }
+  bxStats(); bxShow(bxCurrent); bxOrder(); netMap(NETBURST); bxSubs(); bxRob();
+}
+
+let active = "rq1", rq2Drawn = false;
+function setTab(which) {
+  active = which;
+  ["rq1", "rq2", "rq2b"].forEach(k => { $(k).hidden = k !== which; $("tab-" + k).setAttribute("aria-selected", String(k === which)); });
+  if (which === "rq2") { drawAll(); rq2Drawn = true; } else if (which === "rq2b") drawBursts(); else drawRq1();
+}
+$("tab-rq1").addEventListener("click", () => setTab("rq1"));
+$("tab-rq2").addEventListener("click", () => setTab("rq2"));
+$("tab-rq2b").addEventListener("click", () => setTab("rq2b"));
+["b-scope", "b-method", "b-group"].forEach(id => $(id).addEventListener("change", drawIndex));
+$("b-table").addEventListener("click", e => { const b = e.target.closest("[data-b]"); if (b) { bPick = b.dataset.b; drawIndex(); } });
+setupScopes(); table();
+setTab(["#rq2", "#rq2b"].includes(location.hash) ? location.hash.slice(1) : "rq1");
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => setTab(active), 150); });
+</script>

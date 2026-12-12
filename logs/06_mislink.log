@@ -1,0 +1,74 @@
+candidate mappings 84 sources 81
+sample docs 232682 accepted 46 of 84
+remapped document-concept links 67175
+                             source_name                                          target  n_docs  n_acronym  n_support  rate  base_rate     lift  accepted
+                               Attention                    Attention (machine learning)   30187          0          0 0.000      0.000    0.000     False
+                                     CNN                    Convolutional neural network   27552      27542      12489 0.453      0.013   34.457      True
+                               Diffusion                                 Diffusion model   15252        138       3310 0.217      0.001  201.987      True
+                           Reinforcement                          Reinforcement learning   10120       1681       9683 0.957      0.012   82.366      True
+                       Short-term memory                          Long short-term memory    9529       5794       7261 0.762      0.003  242.546      True
+                            Distillation                          Knowledge distillation    8672        973       4056 0.468      0.002  296.535      True
+                          Master of Laws                            Large language model    5060       5032       3497 0.691      0.008   83.711      True
+                            Transformers                     Transformer (deep learning)    4350          0          0 0.000      0.000    0.000     False
+                       Deputy lieutenant                                   Deep learning    3489       3489       2970 0.851      0.030   28.389      True
+                GRU (Russian Federation)                            Gated recurrent unit    2999       2999       1408 0.469      0.001  642.599      True
+           American Broadcasting Company                 Artificial bee colony algorithm    2824          0        685 0.243      0.000  575.921      True
+                           Hallucination         Hallucination (artificial intelligence)    2704          0          0 0.000      0.000    0.000     False
+                      Adversarial system                    Adversarial machine learning    2703          4         37 0.014      0.000   58.983     False
+                                Ablation              Ablation (artificial intelligence)    2577          0          0 0.000      0.000    0.000     False
+                        Singapore dollar                     Stochastic gradient descent    2575        985        371 0.144      0.001  102.521     False
+                                  Poison                    Adversarial machine learning    2518          0          0 0.000      0.000    0.000     False
+                      N-Methyltryptamine                      Neural machine translation    2247       2247       1830 0.814      0.002  519.180      True
+                      Alignment (Israel)                                    AI alignment    2089          1          8 0.004      0.000  222.769     False
+               Vintners Quality Alliance                       Visual question answering    2080       2080       1546 0.743      0.001 1226.563      True
+                                    Shap                                   Shapley value    2029          1         98 0.048      0.000  187.308     False
+ Area under the curve (pharmacokinetics)               Receiver operating characteristic    1995        406        343 0.172      0.001  128.221     False
+                       One-shot (comics)                               One-shot learning    1909          1        320 0.168      0.000 1026.416     False
+                       One-shot (comics)             One-shot learning (computer vision)    1909          1        320 0.168      0.000 1026.416     False
+                The Republicans (France)                             Logistic regression    1902       1899        902 0.474      0.004  112.141      True
+                       PASCAL (database)                                      PASCAL VOC    1813          0       1583 0.873      0.000 1916.638      True
+     Federation (information technology)                              Federated learning    1493        120       1253 0.839      0.005  165.771      True
+                             Formula One                                         F-score    1481          3          0 0.000      0.001    0.000     False
+                                WMT (AM)     Workshop on Statistical Machine Translation    1396          0         37 0.027      0.000  881.010     False
+                                WMT (AM)                             Machine translation    1396        211       1005 0.720      0.006  130.460      True
+                              Topic (DJ)                                     Topic model    1377          2        535 0.389      0.002  169.612      True
+      United Democratic Alliance (Kenya)                               Domain adaptation    1358         70       1300 0.957      0.003  321.420      True
+                        Barisan Nasional                                Bayesian network    1312       1310        808 0.616      0.002  246.640      True
+                      Pembelajaran mesin                                Machine learning    1212         38        995 0.821      0.049   16.759      True
+                    Daytime running lamp                     Deep reinforcement learning    1197       1197       1091 0.911      0.003  332.931      True
+               Deep (mixed martial arts)                                   Deep learning    1194          7        381 0.319      0.030   10.642      True
+  North Eastern Railway (United Kingdom)                        Named-entity recognition    1172       1172         35 0.030      0.000  239.610     False
+         Milwaukee County Transit System                         Monte Carlo tree search    1130       1130        723 0.640      0.000 1488.753      True
+                Perturbation (astronomy)                    Adversarial machine learning    1130          0          3 0.003      0.000   11.440     False
+                                 Firefly                               Firefly algorithm    1038        320        884 0.852      0.000 2042.895      True
+                           Naïve Records                          Naive Bayes classifier    1013         16         20 0.020      0.001   37.048     False
+                  Bay Area Rapid Transit                           BART (language model)     911          0          0 0.000      0.000    0.000     False
+                            Forward pass                      Feedforward neural network     853          0          3 0.004      0.001    5.115     False
+        Liberal Democratic Party (Japan)                      Local differential privacy     816        756        534 0.654      0.000 1903.373      True
+                    Shapley Supercluster                                   Shapley value     745         29        663 0.890      0.000 3451.189      True
+            Christian Democrats (Sweden)                          Knowledge distillation     741        741        636 0.858      0.002  544.171      True
+                              Normalnull               Neural network (machine learning)     736        731        542 0.736      0.066   11.191      True
+                         Replay (sports)                               Experience replay     711         24        208 0.293      0.000 1031.365      True
+                                     QML                        Quantum machine learning     678        678        599 0.883      0.001 1398.436      True
+                        Musical ensemble                               Ensemble learning     654          1         91 0.139      0.002   82.592     False
+                       Ne damo Crnu Goru                      Discounted cumulative gain     643          7         85 0.132      0.000 2197.064     False
+      Movement for Multi-Party Democracy               Kernel embedding of distributions     591          0          0 0.000      0.000    0.000     False
+                                   Lasso                              Lasso (statistics)     587          0          0 0.000      0.000    0.000     False
+                              Absa Group                              Sentiment analysis     559         18        536 0.959      0.008  124.572      True
+                  Segmentation (biology)                              Image segmentation     554          0         17 0.031      0.002   12.374     False
+                      Swarm (simulation)                              Swarm intelligence     548          0        269 0.491      0.001  512.188      True
+Canadian Institute for Advanced Research                                        CIFAR-10     505          0         85 0.168      0.002   84.406     False
+                   Israel Defense Forces                                          Tf–idf     481          0         38 0.079      0.000 6127.454     False
+               ML (programming language)                                Machine learning     481        481         45 0.094      0.049    1.910     False
+                    Transfer of learning                               Transfer learning     474          2        202 0.426      0.005   82.979      True
+    Hyperparameter (Bayesian statistics)               Hyperparameter (machine learning)     466          0          0 0.000      0.000    0.000     False
+         Adaptive Multi-Rate audio codec                 Abstract Meaning Representation     465        457        249 0.535      0.000 4449.909      True
+  United Self-Defense Forces of Colombia               Receiver operating characteristic     450         77         16 0.036      0.001   26.516     False
+       LIME (telecommunications company) Local Interpretable Model-agnostic Explanations     449          0        136 0.303      0.000 2013.665      True
+       LIME (telecommunications company) Local interpretable model-agnostic explanations     449          0        136 0.303      0.000 2013.665      True
+               Q value (nuclear science)                                      Q-learning     427          4        120 0.281      0.001  299.957      True
+          Championship Auto Racing Teams                          Decision tree learning     427          0          0 0.000      0.000    0.000     False
+                SOM (architectural firm)                             Self-organizing map     407        407         61 0.150      0.001  240.508     False
+                                     TCN                  Temporal convolutional network     404        404        266 0.658      0.000 3736.622      True
+                               Sentiment                              Sentiment analysis     404          0        229 0.567      0.008   73.641      True
+             Dropout (streaming service)                       Dropout (neural networks)     403          0          0 0.000      0.000    0.000     False

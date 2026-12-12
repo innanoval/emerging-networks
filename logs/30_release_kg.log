@@ -1,0 +1,18 @@
+papers {'triples': 15496684, 'papers': 3874171} mentions {'triples': 39191609, 'links': 39191609}
+use {'triples': 43901284, 'observations': 6271612}
+cooccurrence 2010: 4,328,754 observations, 25,972,524 triples
+cooccurrence 2011: 4,522,186 observations, 27,140,293 triples
+cooccurrence 2012: 4,654,410 observations, 27,945,457 triples
+cooccurrence 2013: 4,900,224 observations, 29,425,172 triples
+cooccurrence 2014: 5,018,713 observations, 30,137,746 triples
+cooccurrence 2015: 5,160,065 observations, 30,985,411 triples
+cooccurrence 2016: 5,159,464 observations, 30,985,781 triples
+cooccurrence 2017: 5,428,805 observations, 32,602,078 triples
+cooccurrence 2018: 5,900,498 observations, 35,423,206 triples
+cooccurrence 2019: 6,512,811 observations, 39,089,345 triples
+cooccurrence 2020: 7,027,004 observations, 42,174,108 triples
+cooccurrence 2021: 7,423,285 observations, 44,570,909 triples
+cooccurrence 2022: 7,416,790 observations, 44,564,901 triples
+cooccurrence 2023: 8,250,410 observations, 49,623,281 triples
+cooccurrence 2024: 7,887,259 observations, 47,503,906 triples
+done

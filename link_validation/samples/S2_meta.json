@@ -1,0 +1,32 @@
+{
+ "created": "2026-12-01T21:33:18+00:00",
+ "annotator": "gpt",
+ "double_annotator": "opus",
+ "n_items": 284,
+ "n_double": 57,
+ "outcomes": {
+  "main_rows": 40287,
+  "main_status": {
+   "ok": 40287
+  },
+  "replaced_by_rerun": 0,
+  "errors_left": 0,
+  "journal_checked": true,
+  "snapshots": {
+   "liquid/d1.3-ultra": [
+    "liquid/d1.3-ultra-20261130"
+   ],
+   "microsoft/microsoft-decision-1.1": [
+    "microsoft/microsoft-decision-1.1-20261117"
+   ],
+   "perplexity/pplx-decider-v1.2": [
+    "perplexity/pplx-decider-v1.2-20261016"
+   ]
+  }
+ },
+ "panel": [
+  "liquid/d1.3-ultra",
+  "microsoft/microsoft-decision-1.1",
+  "perplexity/pplx-decider-v1.2"
+ ]
+}

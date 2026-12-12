@@ -1,0 +1,34 @@
+candidates 7671 s5.7 1353 s2 7161
+       ai_lift  cs_lift  df_2010_2024
+count  7671.00  7671.00       7671.00
+mean      0.88     0.90       1199.82
+std       0.38     0.35       6098.39
+min       0.00     0.00         15.00
+10%       0.44     0.43        112.00
+25%       0.63     0.65        154.00
+50%       0.83     0.90        290.00
+75%       1.08     1.18        744.50
+90%       1.41     1.36       2050.00
+max       2.12     1.53     315165.00
+ai_lift>=1.25 1193 with DF>=500 428
+ai_lift>=1.5 572 with DF>=500 212
+ai_lift>=2.0 37 with DF>=500 7
+                       concept  df_2010_2024  early_ai  exp_ai  ai_lift  cs_lift  all_ai kl_s2_0_onset
+                 Deep_learning        165771      0.58    0.49     1.18     1.22    0.54        2020Q2
+          Large_language_model         60670      0.73    0.49     1.48     1.39    0.72        2023Q1
+                      COVID-19         22905      0.25    0.50     0.49     0.51    0.24        2020Q2
+                    Blockchain         18422      0.24    0.49     0.48     1.38    0.28        2020Q3
+          Graph_neural_network         14802      0.73    0.50     1.47     1.32    0.69        2021Q2
+            Federated_learning         14084      0.88    0.50     1.76     1.39    0.85        2021Q2
+                       ChatGPT          9766      0.49    0.50     0.97     0.83    0.47        2023Q1
+                       XGBoost          5562      0.43    0.50     0.86     0.91    0.41        2021Q4
+            Prompt_engineering          5493      0.77    0.49     1.57     1.39    0.74        2023Q1
+         Alzheimer%27s_disease          5319      0.38    0.48     0.79     0.69    0.35        2022Q4
+                Master_of_Laws          4191      0.70    0.50     1.41     1.26    0.71        2023Q1
+                         U-Net          3459      0.34    0.49     0.68     0.89    0.37        2021Q1
+                       Florida          3455      0.48    0.48     0.98     0.79    0.76        2022Q1
+      GRU_(Russian_Federation)          2850      0.60    0.49     1.22     1.22    0.52        2021Q3
+Retrieval-augmented_generation          1629      0.80    0.51     1.55     1.33    0.76        2024Q1
+     Vintners_Quality_Alliance          2017      0.04    0.49     0.08     1.48    0.16        2021Q4
+                     Permalink          1890      0.45    0.49     0.92     0.86    0.50        2024Q1
+                  Digital_twin          1328      0.38    0.49     0.78     0.78    0.39        2022Q2

@@ -1,0 +1,30 @@
+707 non-empty files
+25 {'lines': 504505, 'docs': 395433, 'misaligned': 0, 'len_sq08': 4467733}
+50 {'lines': 1006402, 'docs': 799710, 'misaligned': 0, 'len_sq08': 9187558}
+75 {'lines': 1466405, 'docs': 1134391, 'misaligned': 0, 'len_sq08': 12978247}
+100 {'lines': 1919740, 'docs': 1427793, 'misaligned': 0, 'len_sq08': 16253314}
+125 {'lines': 2357395, 'docs': 1724413, 'misaligned': 0, 'len_sq08': 19527947}
+150 {'lines': 2761363, 'docs': 1997811, 'misaligned': 0, 'len_sq08': 22643488}
+175 {'lines': 3149879, 'docs': 2264953, 'misaligned': 0, 'len_sq08': 25545462}
+200 {'lines': 3546916, 'docs': 2518323, 'misaligned': 0, 'len_sq08': 28133447}
+225 {'lines': 3917453, 'docs': 2752386, 'misaligned': 0, 'len_sq08': 30590475}
+250 {'lines': 4277589, 'docs': 2976804, 'misaligned': 0, 'len_sq08': 32838656}
+275 {'lines': 4601447, 'docs': 3172260, 'misaligned': 0, 'len_sq08': 34857278}
+300 {'lines': 4875941, 'docs': 3350491, 'misaligned': 0, 'len_sq08': 36851527}
+325 {'lines': 5123557, 'docs': 3496995, 'misaligned': 0, 'len_sq08': 38478920}
+350 {'lines': 5391344, 'docs': 3658903, 'misaligned': 0, 'len_sq08': 40119427}
+375 {'lines': 5638943, 'docs': 3813989, 'misaligned': 0, 'len_sq08': 41675935}
+400 {'lines': 5884304, 'docs': 3945015, 'misaligned': 0, 'len_sq08': 42898226}
+425 {'lines': 6122071, 'docs': 4082147, 'misaligned': 0, 'len_sq08': 44152616}
+450 {'lines': 6343648, 'docs': 4207981, 'misaligned': 0, 'len_sq08': 45310838}
+475 {'lines': 6543708, 'docs': 4321266, 'misaligned': 0, 'len_sq08': 46282270}
+500 {'lines': 6695068, 'docs': 4410484, 'misaligned': 0, 'len_sq08': 47078884}
+525 {'lines': 6817351, 'docs': 4475000, 'misaligned': 0, 'len_sq08': 47610599}
+550 {'lines': 6946399, 'docs': 4539484, 'misaligned': 0, 'len_sq08': 48016510}
+575 {'lines': 7034047, 'docs': 4588256, 'misaligned': 0, 'len_sq08': 48361123}
+600 {'lines': 7075067, 'docs': 4615054, 'misaligned': 0, 'len_sq08': 48589927}
+625 {'lines': 7085628, 'docs': 4619652, 'misaligned': 0, 'len_sq08': 48622963}
+650 {'lines': 7086334, 'docs': 4619959, 'misaligned': 0, 'len_sq08': 48625953}
+675 {'lines': 7088668, 'docs': 4620674, 'misaligned': 0, 'len_sq08': 48630207}
+700 {'lines': 7106015, 'docs': 4631659, 'misaligned': 0, 'len_sq08': 48697272}
+DONE {'lines': 7117505, 'docs': 4638698, 'misaligned': 0, 'len_sq08': 48745165} errors 0

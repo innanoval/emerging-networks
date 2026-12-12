@@ -1,0 +1,4 @@
+domain,frame,n,incl_prob,no_input,no_abstract
+R1,39191409,2000,5.10316e-05,0,174
+A1,2382016,9480,"per concept: min(30, n_c) / n_c",0,727
+M1,12309,2000,0.162483,0,280

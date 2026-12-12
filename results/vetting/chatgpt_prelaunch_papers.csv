@@ -1,0 +1,112 @@
+doc,date,created,type,lang,mentions,gpt,chat,has_abstract,title
+W4402755240,2014-09-15,2024-09-24,article,en,True,True,True,True,The use and ethical implications of artificial intelligence in scientific research and academic
+W4403169539,2014-10-01,2024-10-07,article,en,True,True,True,True,The Role of AI for Teaching Anatomy in Medicine
+W2771576526,2015-01-01,2017-12-22,paratext,en,True,True,True,True,Proceedings of the 9th International Workshop on Semantic Evaluation (SemEval 2015)
+W4288263211,2019-01-01,2022-07-28,preprint,en,False,True,False,True,BioFLAIR: Pretrained Pooled Contextualized Embeddings for Biomedical Sequence Labeling Tasks
+W2924902521,2019-01-01,2019-04-01,preprint,en,False,True,False,True,Distilling Task-Specific Knowledge from BERT into Simple Neural Networks
+W2967766298,2019-08-13,2019-08-22,preprint,en,False,True,False,True,BioFLAIR: Pretrained Pooled Contextualized Embeddings for Biomedical Sequence Labeling Tasks.
+W3127549303,2019-12-01,2021-02-15,article,en,False,True,False,True,AlBERTo: Modeling Italian Social Media Language with BERT
+W4287824654,2020-01-01,2022-07-26,preprint,en,False,True,False,True,ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators
+W4287645849,2020-01-01,2022-07-25,preprint,en,False,True,False,True,Converting the Point of View of Messages Spoken to Virtual Assistants
+W3034878914,2020-01-01,2020-06-19,preprint,en,False,True,False,True,Probabilistically Masked Language Model Capable of Autoregressive Generation in Arbitrary Word 
+W3104565595,2020-01-01,2020-11-23,preprint,en,False,True,False,True,Performance of Transfer Learning Model vs. Traditional Neural Network in Low System Resource En
+W3111554926,2020-01-01,2020-12-21,preprint,en,False,True,False,True,Query expansion with artificially generated texts
+W3147602080,2020-01-01,2021-04-13,preprint,en,False,True,False,True,RPT: Relational Pre-trained Transformer Is Almost All You Need towards Democratizing Data Prepa
+W3105510767,2020-01-01,2020-11-23,article,en,False,True,False,True,Converting the Point of View of Messages Spoken to Virtual Assistants
+W4304690179,2020-01-01,2022-10-12,preprint,en,False,True,False,True,CERT: Contrastive Self-supervised Learning for Language Understanding
+W3015302318,2020-02-01,2020-04-17,article,en,False,True,False,True,NMT Enhancement based on Knowledge Graph Mining with Pre-trained Language Model
+W3013571468,2020-03-23,2020-04-03,preprint,en,False,True,False,True,ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators
+W3038115231,2020-04-03,2020-07-02,article,en,False,True,True,True,CAiRE: An End-to-End Empathetic Chatbot
+W2996035354,2020-04-30,2019-12-26,article,en,False,True,False,True,ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators
+W3092007373,2020-10-06,2020-10-15,preprint,en,False,True,False,True,Converting the Point of View of Messages Spoken to Virtual Assistants.
+W4403333428,2020-10-10,2024-10-12,book-chapter,en,True,True,True,False,ETHICS IN THE APPLICATION OF CHATGPT IN EDUCATION: NAVIGATING THE OPPORTUNITIES AND CHALLENGES
+W4403860133,2020-10-10,2024-10-30,book-chapter,en,True,True,True,False,HUMAN-CENTERED AI: THE ROLE OF CHATGPT IN ENHANCING CREATIVITY
+W4403860057,2020-10-10,2024-10-30,book-chapter,en,True,True,True,False,ETHICAL AND SOCIAL IMPLICATIONS OF AI AND CHATGPT
+W4403859962,2020-10-10,2024-10-30,book-chapter,en,True,True,True,False,A TRANSFORMATIVE APPROACH OF ARTIFICIAL INTELLIGENCE AND CHATGPT
+W3095004927,2020-11-03,2020-11-09,preprint,en,False,True,False,True,Tabular Transformers for Modeling Multivariate Time Series
+W3114453204,2020-11-12,2021-01-05,preprint,en,False,True,False,True,From Universal Language Model to Downstream Task: Improving RoBERTa-Based Vietnamese Hate Speec
+W3159147402,2021-01-01,2021-05-10,preprint,en,True,True,True,True,LLM helps design and optimize photonic crystal surface emitting lasers
+W4298136841,2021-01-01,2022-10-01,preprint,en,False,True,False,True,Language Models are Few-shot Multilingual Learners
+W4297807045,2021-01-01,2022-10-01,preprint,en,False,True,False,True,Understanding Transformers for Bot Detection in Twitter
+W4287007174,2021-01-01,2022-07-25,preprint,en,False,True,False,True,Fight Fire with Fire: Fine-tuning Hate Detectors using Large Samples of Generated Hate Speech
+W4230541727,2021-01-01,2022-05-11,article,en,False,True,False,True,Fight Fire with Fire: Fine-tuning Hate Detectors using Large Samples of Generated Hate Speech
+W3213696232,2021-01-01,2021-11-22,article,en,False,True,False,True,Investigation of Pre-Trained Bidirectional Encoder Representations from Transformers Checkpoint
+W4205523161,2021-01-01,2022-01-26,article,en,False,True,False,True,Language Models are Few-shot Multilingual Learners
+W4308481913,2021-01-01,2022-11-12,preprint,en,False,True,False,True,Single-Shot Black-Box Adversarial Attacks Against Malware Detectors: A Causal Language Model Ap
+W4286973469,2021-01-01,2022-07-25,preprint,en,True,True,True,True,Context-NER : Contextual Phrase Generation at Scale
+W3165814564,2021-04-01,2021-06-07,article,en,False,True,False,True,RPT
+W3153215593,2021-04-13,2021-04-26,preprint,en,False,True,False,True,Understanding Transformers for Bot Detection in Twitter.
+W3185670382,2021-06-21,2021-08-02,article,en,False,True,False,True,CriminelBART
+W3211962540,2021-09-01,2021-11-22,article,en,False,True,False,True,Fight Fire with Fire: Fine-tuning Hate Detectors using Large Samples of Generated Hate Speech
+W3197202225,2021-09-01,2021-09-13,preprint,en,False,True,False,True,Fight Fire with Fire: Fine-tuning Hate Detectors using Large Samples of Generated Hate Speech
+W3212039360,2021-09-16,2021-11-22,article,en,False,True,False,True,Language Models are Few-shot Multilingual Learners
+W3199377785,2021-09-16,2021-09-27,preprint,en,False,True,False,True,Language Models are Few-shot Multilingual Learners
+W3212466672,2021-10-01,2021-11-22,article,en,False,True,True,True,Design of a Chatbot for People Under Distress using Transformer Model
+W3217319441,2021-11-02,2021-12-06,article,en,False,True,False,True,Single-Shot Black-Box Adversarial Attacks Against Malware Detectors: A Causal Language Model Ap
+W4226030383,2021-12-03,2022-05-05,preprint,en,False,True,False,True,"Single-Shot Black-Box Adversarial Attacks Against Malware Detectors: A
+  Causal Language Model "
+W4207064710,2021-12-05,2022-01-26,article,en,False,True,False,True,Efficient Multilingual Deep Learning Model for Keyword Categorization
+W4311641658,2022-01-01,2022-12-27,review,en,True,True,True,True,Paraphrase Identification with Deep Learning: A Review of Datasets and Methods
+W4312051216,2022-01-01,2023-01-04,preprint,en,True,True,True,True,ChatGPT: The End of Online Exam Integrity?
+W4229053728,2022-01-01,2022-05-08,article,en,False,True,False,True,Provably Confidential Language Modelling
+W4287889085,2022-01-01,2022-07-26,article,en,False,True,False,True,Towards Automatic Generation of Messages Countering Online Hate Speech and Microaggressions
+W4221156072,2022-01-01,2022-04-03,preprint,en,False,True,False,True,NLX-GPT: A Model for Natural Language Explanations in Vision and Vision-Language Tasks
+W4311558004,2022-01-01,2022-12-27,preprint,en,True,True,True,True,The Turing Deception
+W4309184901,2022-01-01,2022-11-24,preprint,en,True,True,True,True,Large Language Models Meet Harry Potter: A Bilingual Dataset for Aligning Dialogue Agents with 
+W4298184357,2022-01-01,2022-10-01,preprint,en,True,True,True,True,An Equal-Size Hard EM Algorithm for Diverse Dialogue Generation
+W4281928299,2022-01-01,2022-06-13,preprint,en,False,True,False,True,Transcormer: Transformer for Sentence Scoring with Sliding Language Modeling
+W4313653422,2022-01-01,2023-01-07,article,en,True,True,True,True,"Generative AI: Here to stay, but for good?"
+W4385574003,2022-01-01,2023-08-05,article,en,False,True,False,True,Exploring Robustness of Prefix Tuning in Noisy Data: A Case Study in Financial Sentiment Analys
+W4385573440,2022-01-01,2023-08-05,article,en,False,True,False,True,A Generative User Simulator with GPT-based Architecture and Goal State Tracking for Reinforced 
+W4312341782,2022-01-01,2023-01-04,article,en,True,True,True,True,The Implications of ChatGPT for Legal Services and Society
+W4312091864,2022-01-01,2023-01-04,preprint,en,True,True,True,True,Transformers Go for the LOLs: Generating (Humourous) Titles from Scientific Abstracts End-to-En
+W4312091816,2022-01-01,2023-01-04,preprint,en,True,True,True,True,ByGPT5: End-to-End Style-conditioned Poetry Generation with Token-free Language Models
+W4310404888,2022-01-01,2022-12-10,preprint,en,True,True,True,True,The European AI Liability Directives -- Critique of a Half-Hearted Approach and Lessons for the
+W4294294916,2022-01-01,2022-09-02,preprint,en,True,True,True,True,A Prescriptive Learning Analytics Framework: Beyond Predictive Modelling and onto Explainable A
+W4281877832,2022-01-01,2022-06-13,preprint,en,True,True,True,True,Actuarial Applications of Natural Language Processing Using Transformers: Case Studies for Usin
+W4312122097,2022-01-01,2023-01-04,preprint,en,True,True,True,True,The Death of the Short-Form Physics Essay in the Coming AI Revolution
+W4313447794,2022-01-01,2023-01-06,preprint,en,True,True,True,True,ChatGPT Makes Medicine Easy to Swallow: An Exploratory Case Study on Simplified Radiology Repor
+W4311430511,2022-01-01,2022-12-26,preprint,en,True,True,True,True,"""I think this is the most disruptive technology"": Exploring Sentiments of ChatGPT Early Adopter"
+W4313447114,2022-01-01,2023-01-06,preprint,en,True,True,True,True,How would Stance Detection Techniques Evolve after the Launch of ChatGPT?
+W4310915611,2022-01-01,2022-12-21,preprint,en,False,True,False,True,Provably Confidential Language Modelling
+W4311408938,2022-01-01,2022-12-26,preprint,en,True,True,True,True,Thinking Fast and Slow in Large Language Models
+W4221149883,2022-01-01,2022-04-03,preprint,en,False,True,False,True,Generating Training Data with Language Models: Towards Zero-Shot Language Understanding
+W4309801942,2022-01-01,2022-11-29,preprint,en,True,True,True,True,Multi-Level Knowledge Distillation for Out-of-Distribution Detection in Text
+W4309801032,2022-01-01,2022-11-29,preprint,en,False,True,False,True,Conceptor-Aided Debiasing of Large Language Models
+W4312053282,2022-01-01,2023-01-04,preprint,en,True,True,True,True,Unsupervised Summarization Re-ranking
+W4391121175,2022-01-01,2024-01-23,article,en,True,True,True,True,Distilling ChatGPT for Short Story Generation
+W4308829884,2022-01-01,2022-11-16,preprint,en,False,True,False,True,Exploring Robustness of Prefix Tuning in Noisy Data: A Case Study in Financial Sentiment Analys
+W4309804074,2022-01-01,2022-11-29,preprint,en,True,True,True,True,Deanthropomorphising NLP: Can a Language Model Be Conscious?
+W4292947474,2022-01-01,2022-08-24,preprint,en,True,True,True,True,Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies
+W4225631575,2022-01-01,2022-05-05,preprint,en,False,True,False,True,SGPT: GPT Sentence Embeddings for Semantic Search
+W4283716464,2022-01-01,2022-07-01,preprint,en,True,True,True,True,CC-Riddle: A Question Answering Dataset of Chinese Character Riddles
+W4387790935,2022-01-01,2023-10-20,article,en,True,True,True,False,Use of Chatgpt in libraries: Optimising language model for library services
+W4289821640,2022-01-01,2022-08-05,article,en,False,True,False,True,Analyzing Booking's Comments Using Stacking Ensemble Deep Learning Model and Neural Topic Model
+W4310429656,2022-01-01,2022-12-10,preprint,en,False,True,False,True,GPT-Neo for commonsense reasoning -- a theoretical and practical lens
+W4300925787,2022-01-01,2022-10-04,preprint,en,True,True,True,True,A Computational Interface to Translate Strategic Intent from Unstructured Language in a Low-Dat
+W4309044825,2022-01-01,2022-11-21,preprint,en,False,True,False,True,Using Persuasive Writing Strategies to Explain and Detect Health Misinformation
+W4282973869,2022-01-01,2022-06-17,preprint,en,True,True,True,True,From Human Days to Machine Seconds: Automatically Answering and Generating Machine Learning Fin
+W4306703754,2022-01-01,2022-10-19,preprint,en,True,True,True,True,Machine Generated Text: A Comprehensive Survey of Threat Models and Detection Methods
+W4307325444,2022-01-01,2022-10-31,preprint,en,True,True,True,True,Neural Theory-of-Mind? On the Limits of Social Intelligence in Large LMs
+W4320306010,2022-01-15,2023-02-13,article,en,True,True,True,True,User preferences for ChatGPT-powered conversational interfaces versus traditional methods
+W4317617491,2022-01-18,2023-01-21,article,en,True,True,True,True,Introduction to Artificial Intelligence and Machine Learning in Nephrology
+W4221040355,2022-03-10,2022-04-03,paratext,en,True,True,True,True,OECD Education Spotlights
+W4225259685,2022-04-30,2022-05-04,article,en,False,True,False,True,Toward Generating Robot-Robot Natural Counseling Dialogue
+W4280583607,2022-05-13,2022-05-22,article,en,False,True,False,True,Turkish abstractive text summarization using pretrained sequence-to-sequence models
+W4313046229,2022-06-01,2023-01-06,article,en,False,True,False,True,NLX-GPT: A Model for Natural Language Explanations in Vision and Vision-Language Tasks
+W4296056389,2022-07-01,2022-09-17,article,en,False,True,True,True,Massive data language models and conversational artificial intelligence: Emerging issues
+W4312385228,2022-07-18,2023-01-04,article,en,False,True,False,True,Tiny RNN Model with Certified Robustness for Text Classification
+W4304208125,2022-08-26,2022-10-11,article,en,False,True,False,True,The Transformers’ Ability to Implement for Solving Intricacies of Language Processing
+W4295064628,2022-08-31,2022-09-10,article,en,False,True,False,False,Detection of Anomaly VMS Messages Using Bi-Directional GPT Networks
+W4379410779,2022-09-01,2023-06-06,article,en,True,True,True,True,Learning to Live with Machine Translation
+W4376624729,2022-09-01,2023-05-17,article,en,False,True,False,True,Language Model for Statistics Domain
+W4323256981,2022-10-01,2023-03-06,article,en,True,True,True,False,"An era of ChatGPT as a significant futuristic support tool: A study on features, abilities, and"
+W4327500636,2022-11-29,2023-03-17,article,en,True,True,True,True,"ChatGPT: Fundamentals, Applications and Social Impacts"
+W4312070352,2022-12-08,2023-01-04,preprint,en,True,True,True,True,Towards The Ultimate Brain: Exploring Scientific Discovery with ChatGPT AI 
+W4400762381,2022-12-13,2024-07-19,article,en,True,True,True,False,Using ChatGPT to Design Language Material and Exercises
+W4313451803,2022-12-20,2023-01-06,preprint,en,True,True,True,True,Performance of ChatGPT on USMLE: Potential for AI-Assisted Medical Education Using Large Langua
+W4313232683,2022-12-26,2023-01-06,preprint,en,True,True,True,True,How Does ChatGPT Perform on the Medical Licensing Exams? The Implications of Large Language Mod
+W4312213844,2022-12-27,2023-01-04,preprint,en,True,True,True,True,ChatGPT Usage and Limitations
+W4313294616,2022-12-27,2023-01-06,preprint,en,True,True,True,True,Comparing scientific abstracts generated by ChatGPT to original abstracts using an artificial i
+W4385778245,2022-12-30,2023-08-13,article,en,True,True,True,True,Eksplorasi Penggunaan ChatGPT dalam Penulisan Artikel Pendidikan Matematika
+W4313470113,2022-12-31,2023-01-06,article,en,True,True,True,True,"Framework for A Foreign Language Teaching Software for Children Utilizing AR, Voicebots and Cha"

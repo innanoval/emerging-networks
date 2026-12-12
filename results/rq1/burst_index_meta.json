@@ -1,0 +1,10 @@
+{
+ "subfield_mode": "primary",
+ "subfield_table": "concept_subfield_quarter",
+ "count_column": "n",
+ "corpus": "main",
+ "scope_denominator": "sum of all concept counts in the subfield and quarter (concept_subfield_quarter), including series below min_df",
+ "burst_denom": "subfield",
+ "min_df": 10,
+ "subfield_pairs_scored": 174315
+}

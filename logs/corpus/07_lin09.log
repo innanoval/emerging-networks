@@ -1,0 +1,32 @@
+vocabulary 20843 removed as noise or mapping source 723 remapped doc links 66606 targets 42
+targets outside vocabulary: ['http://en.wikipedia.org/wiki/Experience_replay', 'http://en.wikipedia.org/wiki/Local_Interpretable_Model-agnostic_Explanations', 'http://en.wikipedia.org/wiki/Local_interpretable_model-agnostic_explanations', 'http://en.wikipedia.org/wiki/Neural_tangent_kernel', 'http://en.wikipedia.org/wiki/PASCAL_VOC', 'http://en.wikipedia.org/wiki/Temporal_convolutional_network', 'http://en.wikipedia.org/wiki/Visual_question_answering']
+AI concepts 317 union 340
+s=5_7: AI with post-2010 burst 57; onset by year {'2011': 1, '2014': 1, '2017': 1, '2018': 1, '2019': 2, '2022': 2, '2023': 24, '2024': 25}
+  top 30: ['Large language model', 'ChatGPT', 'Prompt engineering', 'GPT-4', 'Synthetic media', 'Retrieval-augmented generation', 'Diffusion model', 'Foundation model', 'GPT-3', 'Llama (language model)', 'Fine-tuning (deep learning)', 'Chatbot', 'Vision transformer', 'Multimodal learning', 'OpenAI', 'AI art', 'GPT-4o', 'Generative pre-trained transformer', 'Vision–language model', 'LoRA (machine learning)', 'AI alignment', 'Explainable artificial intelligence', 'Ethics of artificial intelligence', 'Text-to-image model', 'Federated learning', 'Reinforcement learning from human feedback', 'Stable Diffusion', 'Zero-shot learning', 'Artificial Intelligence Act', 'Self-supervised learning']
+s=2_0: AI with post-2010 burst 282; onset by year {'2011': 6, '2012': 3, '2013': 6, '2014': 6, '2015': 8, '2016': 10, '2017': 6, '2018': 15, '2019': 37, '2020': 41, '2021': 60, '2022': 34, '2023': 39, '2024': 11}
+  top 30: ['Large language model', 'Deep learning', 'Artificial intelligence', 'Transformer (deep learning)', 'Prompt engineering', 'ChatGPT', 'Fine-tuning (deep learning)', 'Explainable artificial intelligence', 'Self-supervised learning', 'Federated learning', 'Graph neural network', 'Attention (machine learning)', 'Convolutional neural network', 'BERT (language model)', 'Object detection', 'Multimodal learning', 'Chatbot', 'Few-shot learning', 'Generative model', 'Zero-shot learning', 'GPT-4', 'Data augmentation', 'Random forest', 'Knowledge graph', 'Natural language generation', 'Diffusion model', 'Adversarial machine learning', 'Long short-term memory', 'Synthetic media', 'Generative adversarial network']
+MACD paper top 30 (AI): ['Machine learning', 'Deep learning', 'Artificial intelligence', 'Computer vision', 'Convolutional neural network', 'Object detection', 'Neural network (machine learning)', 'Reinforcement learning', 'Transformer (deep learning)', 'Anomaly detection', 'Large language model', 'Image segmentation', 'Explainable artificial intelligence', 'Long short-term memory', 'Random forest', 'Attention (machine learning)', 'Fine-tuning (deep learning)', 'Natural language generation', 'Sentiment analysis', 'Transfer learning', 'Recurrent neural network', 'Word embedding', 'BERT (language model)', 'Generative model', 'Self-supervised learning', 'Feature engineering', 'Autoencoder', 'Graph neural network', 'Labeled data', 'Generative adversarial network']
+Spearman AI:
+                   macd_paper_score  macd_repo_score  kl_s5_7_score  kl_s2_0_score    df
+macd_paper_score              1.00             0.88          -0.04           0.59  0.90
+macd_repo_score               0.88             1.00           0.21           0.64  0.91
+kl_s5_7_score                -0.04             0.21           1.00           0.41 -0.08
+kl_s2_0_score                 0.59             0.64           0.41           1.00  0.45
+df                            0.90             0.91          -0.08           0.45  1.00
+take-off by year (AI): {'2010': 135, '2011': 12, '2012': 11, '2013': 3, '2014': 10, '2015': 15, '2016': 28, '2017': 28, '2018': 29, '2019': 18, '2020': 7, '2021': 7, '2022': 4, '2023': 8, '2024': 2}
+first burst duration s=2: median 8.0 IQR [3.0, 15.0] still in burst near end 126
+post-burst prevalence / in-burst: median 0.83 share >=0.75 0.68 n 156
+                          name     df  ai_agreed takeoff kl_s5_7_onset kl_s2_0_onset
+                    Blockchain  17388      False  2017Q4                      2020Q3
+                      COVID-19  23219      False  2020Q2        2021Q1        2020Q2
+                       ChatGPT   8821       True  2023Q1        2023Q1        2023Q1
+  Convolutional neural network  66282       True  2016Q1                      2020Q2
+                 Deep learning 145970       True  2016Q3                      2020Q2
+            Federated learning  12142       True  2020Q2        2023Q2        2021Q4
+          Gated recurrent unit   2834       True  2017Q1                      2021Q2
+          Graph neural network  12488       True  2019Q3                      2021Q2
+          Large language model  48782       True  2021Q2        2024Q1        2023Q1
+Retrieval-augmented generation   1596       True  2024Q1        2024Q1        2024Q1
+   Transformer (deep learning)  31390       True  2019Q3        2024Q3        2021Q4
+     Visual question answering   1123       True  2016Q2                      2021Q4
+Kleinberg s=2 onset minus take-off (quarters): median 15.0 IQR [8.0, 37.0]

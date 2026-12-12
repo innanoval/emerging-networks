@@ -1,0 +1,29 @@
+concepts 20843 quarters 2010Q1 2024Q4
+MACD paper: score>0 20843, median runs 4.0
+  top 40: ['Machine_learning', 'Scientific_method', 'Mathematical_model', 'Data_set', 'Deep_learning', 'Statistics', 'Data', 'Information', 'Algorithm', 'Neural_network', 'Artificial_intelligence', 'Computer', 'Research', 'Technology', 'Mathematical_optimization', 'Experiment', 'Data_analysis', 'Computer_vision', 'Education', 'Knowledge', 'Accuracy_and_precision', 'Convolutional_neural_network', 'Function_(mathematics)', 'Software', 'Graph_(discrete_mathematics)', 'Medicine', 'Problem_solving', 'Correlation', 'Causality', 'Decision-making', 'Natural_language_processing', 'Reinforcement_learning', 'Neural_network_(machine_learning)', 'Statistical_classification', 'Parameter', 'Large_language_model', 'Quantum_mechanics', 'Training,_validation,_and_test_data_sets', 'Time', 'Regression_analysis']
+MACD repo: score>0 20843, median runs 9.0
+  top 40: ['Machine_learning', 'Scientific_method', 'Algorithm', 'Mathematical_model', 'Artificial_intelligence', 'Information', 'Large_language_model', 'Data_set', 'Statistics', 'Computer', 'Data', 'Technology', 'Deep_learning', 'Neural_network', 'Software', 'Mathematical_optimization', 'Function_(mathematics)', 'Research', 'Experiment', 'Knowledge', 'Accuracy_and_precision', 'Data_analysis', 'Education', 'Simulation', 'Computer_vision', 'COVID-19', 'Problem_solving', 'Language', 'Semantics', 'System', 'COVID-19_pandemic', 'Graph_(discrete_mathematics)', 'Design', 'ChatGPT', 'Decision-making', 'Convolutional_neural_network', 'Reinforcement_learning', 'Natural_language_processing', 'Parameter', 'Database']
+Kleinberg s=5.7: with burst 2543
+  onset by year: {'2010': 1190, '2011': 203, '2012': 127, '2013': 109, '2014': 109, '2015': 106, '2016': 93, '2017': 73, '2018': 28, '2019': 35, '2020': 61, '2021': 34, '2022': 37, '2023': 126, '2024': 212}
+  top 40: ['Large_language_model', 'ChatGPT', 'Master_of_Laws', 'Prompt_engineering', 'GPT-4', 'XML', 'Synthetic_media', 'Retrieval-augmented_generation', 'Web_service', 'Service-oriented_architecture', 'Diffusion_model', 'COVID-19', 'Foundation_model', 'Permalink', 'GPT-3', 'Hallucination', 'Chatbot', 'Anomaly', 'Llama_(language_model)', 'Multimodal_learning', 'Explainable_artificial_intelligence', 'Vision_transformer', 'OpenAI', 'American_Physical_Society', 'Physical_education', 'Mixtepec_Mixtec', 'Mixtec_languages', 'Imperial_Chemical_Industries', 'Fine-tuning_(deep_learning)', 'GPT-4o', 'Vision%e2%80%93language_model', 'COVID-19_pandemic', 'Digital_object_identifier', 'Generative_pre-trained_transformer', 'University_Grants_Commission_(India)', 'Semantic_Web', 'Self-supervised_learning', 'Athletic_Association_of_the_Great_Public_Schools_of_New_South_Wales', 'Ethics', 'Federated_learning']
+Kleinberg s=2.0: with burst 14945
+  onset by year: {'2010': 7784, '2011': 439, '2012': 456, '2013': 478, '2014': 518, '2015': 592, '2016': 541, '2017': 470, '2018': 381, '2019': 353, '2020': 548, '2021': 558, '2022': 609, '2023': 596, '2024': 622}
+  top 40: ['Large_language_model', 'Artificial_intelligence', 'Deep_learning', 'COVID-19', 'COVID-19_pandemic', 'GitHub', 'ChatGPT', 'Transformer_(deep_learning)', 'Self-supervised_learning', 'Federated_learning', 'Graph_neural_network', 'BERT_(language_model)', 'Ontology', 'Explainable_artificial_intelligence', 'Web_service', 'Attention_(machine_learning)', 'Semantic_Web', 'XML', 'Prompt_engineering', 'Chatbot', 'Fine-tuning_(deep_learning)', 'Convolutional_neural_network', 'Master_of_Laws', 'Ethics', 'GPT-4', 'Web_browser', 'Ontology_(information_science)', 'Blockchain', 'Language', 'Data_augmentation', 'CNN', 'Few-shot_learning', 'Random_forest', 'Service-oriented_architecture', 'Knowledge_graph', 'Health_care', 'Intelligence', 'Geographic_information_system', 'Adversarial_machine_learning', 'Fuzzy_logic']
+top-500 overlap: paper-vs-repo MACD 397 paper MACD-Kleinberg 14 repo MACD-Kleinberg 36
+Spearman:
+                   macd_paper_score  macd_repo_score  kl_s5_7_score  df_2010_2024
+macd_paper_score              1.00             0.72          -0.21          0.75
+macd_repo_score               0.72             1.00          -0.09          0.83
+kl_s5_7_score                -0.21            -0.09           1.00         -0.21
+df_2010_2024                  0.75             0.83          -0.21          1.00
+                       concept macd_paper_strongest macd_repo_strongest      kl_s5_7_intervals      kl_s2_0_intervals
+             Scientific_method        2010Q2-2024Q4       2017Q3-2021Q4                     []                     []
+                 Deep_learning        2010Q2-2024Q4       2010Q2-2021Q4                     [] [["2020Q2", "2024Q4"]]
+          Large_language_model        2010Q2-2024Q4       2015Q2-2024Q4 [["2024Q1", "2024Q4"]] [["2023Q1", "2024Q4"]]
+                      COVID-19        2015Q2-2024Q1       2017Q2-2022Q1 [["2021Q1", "2022Q1"]] [["2020Q2", "2023Q3"]]
+          Graph_neural_network        2016Q2-2024Q4       2015Q4-2023Q4                     [] [["2021Q2", "2024Q4"]]
+            Federated_learning        2016Q1-2024Q4       2017Q1-2024Q1 [["2023Q2", "2024Q1"]] [["2021Q2", "2024Q4"]]
+                       ChatGPT        2019Q3-2024Q4       2018Q2-2024Q4 [["2023Q1", "2024Q4"]] [["2023Q1", "2024Q4"]]
+                Master_of_Laws        2020Q2-2024Q4       2019Q3-2024Q4 [["2024Q1", "2024Q4"]] [["2023Q1", "2024Q4"]]
+      GRU_(Russian_Federation)        2015Q1-2024Q4       2015Q1-2023Q4                     [] [["2021Q3", "2024Q4"]]
+Retrieval-augmented_generation        2020Q2-2024Q4       2023Q1-2024Q4 [["2024Q1", "2024Q4"]] [["2024Q1", "2024Q4"]]

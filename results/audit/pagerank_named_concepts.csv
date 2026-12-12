@@ -1,0 +1,13 @@
+concept,n,mention_rate,auc_pagerank,auc_share,auc_ratio,auc_rank,pr_mention,pr_no_mention
+Large_language_model,68334,0.587,0.945,0.969,0.943,0.974,0.02267,0.00708
+BERT_(language_model),17695,0.995,0.625,0.647,0.613,0.624,0.01649,0.01164
+Graph_neural_network,15881,1.0,0.561,0.686,0.71,0.763,0.01737,0.01907
+Federated_learning,15068,1.0,,,,,0.01984,
+ChatGPT,11211,0.966,0.928,0.966,0.953,0.968,0.02993,0.0071
+XGBoost,6209,1.0,,,,,0.01429,
+Prompt_engineering,6208,0.773,0.389,0.387,0.389,0.377,0.01178,0.01602
+GPT-4,4165,1.0,,,,,0.0189,
+Vision_transformer,3996,0.969,0.312,0.344,0.328,0.327,0.01784,0.02438
+U-Net,3723,1.0,,,,,0.01356,
+Diffusion_model,3495,0.972,0.632,0.711,0.702,0.745,0.01367,0.00967
+Retrieval-augmented_generation,2213,0.994,0.47,0.571,0.633,0.659,0.02462,0.05875

@@ -1,0 +1,27 @@
+{
+ "n": 284,
+ "raw": 0.9436619718309859,
+ "kappa": 0.8706150341685648,
+ "class_specific": {
+  "correct": 0.9612403100775194,
+  "wrong": 0.9111111111111111,
+  "cannot_tell": 0.0
+ },
+ "confusion": {
+  "correct": {
+   "correct": 186,
+   "wrong": 6,
+   "cannot_tell": 0
+  },
+  "wrong": {
+   "correct": 9,
+   "wrong": 82,
+   "cannot_tell": 1
+  },
+  "cannot_tell": {
+   "correct": 0,
+   "wrong": 0,
+   "cannot_tell": 0
+  }
+ }
+}

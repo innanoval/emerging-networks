@@ -1,0 +1,174 @@
+{
+ "models": [
+  "gemma4:26b-a4b-it-q4_K_M",
+  "gpt-oss:20b",
+  "llama3:8b",
+  "qwen2.5:7b"
+ ],
+ "pairs": 199,
+ "consistency": {
+  "gemma4:26b-a4b-it-q4_K_M|names": {
+   "asked": 199,
+   "consistent": 0.77
+  },
+  "gpt-oss:20b|names": {
+   "asked": 199,
+   "consistent": 0.76
+  },
+  "llama3:8b|names": {
+   "asked": 199,
+   "consistent": 0.44
+  },
+  "qwen2.5:7b|names": {
+   "asked": 199,
+   "consistent": 0.83
+  },
+  "gemma4:26b-a4b-it-q4_K_M|series": {
+   "asked": 199,
+   "consistent": 0.76
+  },
+  "gpt-oss:20b|series": {
+   "asked": 199,
+   "consistent": 0.77
+  },
+  "llama3:8b|series": {
+   "asked": 199,
+   "consistent": 0.67
+  },
+  "qwen2.5:7b|series": {
+   "asked": 199,
+   "consistent": 0.83
+  }
+ },
+ "kappa": {
+  "names": {
+   "mean_pairwise": 0.81,
+   "range": [
+    0.66,
+    0.95
+   ]
+  },
+  "series": {
+   "mean_pairwise": 0.84,
+   "range": [
+    0.68,
+    0.93
+   ]
+  }
+ },
+ "names_vs_series": {
+  "gemma4:26b-a4b-it-q4_K_M": 0.86,
+  "gpt-oss:20b": 0.85,
+  "llama3:8b": 0.86,
+  "qwen2.5:7b": 0.81
+ },
+ "majority_votes_names": 114,
+ "majority_votes_series": 124,
+ "onset": {
+  "gemma4:26b-a4b-it-q4_K_M|take-off": {
+   "n": 316,
+   "mae": 3.4,
+   "median_signed": -2.0,
+   "within_2y": 0.42,
+   "spearman": 0.65
+  },
+  "gemma4:26b-a4b-it-q4_K_M|first burst s=2": {
+   "n": 295,
+   "mae": 7.2,
+   "median_signed": -7.0,
+   "within_2y": 0.12,
+   "spearman": 0.34
+  },
+  "gemma4:26b-a4b-it-q4_K_M|first burst s=5.7": {
+   "n": 58,
+   "mae": 6.0,
+   "median_signed": -7.0,
+   "within_2y": 0.24,
+   "spearman": 0.12
+  },
+  "gpt-oss:20b|take-off": {
+   "n": 316,
+   "mae": 3.4,
+   "median_signed": -2.0,
+   "within_2y": 0.47,
+   "spearman": 0.77
+  },
+  "gpt-oss:20b|first burst s=2": {
+   "n": 295,
+   "mae": 8.0,
+   "median_signed": -7.0,
+   "within_2y": 0.09,
+   "spearman": 0.3
+  },
+  "gpt-oss:20b|first burst s=5.7": {
+   "n": 58,
+   "mae": 6.2,
+   "median_signed": -5.5,
+   "within_2y": 0.14,
+   "spearman": -0.01
+  },
+  "llama3:8b|take-off": {
+   "n": 316,
+   "mae": 5.3,
+   "median_signed": -5.0,
+   "within_2y": 0.19,
+   "spearman": 0.73
+  },
+  "llama3:8b|first burst s=2": {
+   "n": 295,
+   "mae": 10.5,
+   "median_signed": -10.0,
+   "within_2y": 0.05,
+   "spearman": 0.16
+  },
+  "llama3:8b|first burst s=5.7": {
+   "n": 58,
+   "mae": 8.9,
+   "median_signed": -8.5,
+   "within_2y": 0.12,
+   "spearman": -0.06
+  },
+  "qwen2.5:7b|take-off": {
+   "n": 316,
+   "mae": 3.6,
+   "median_signed": -3.0,
+   "within_2y": 0.45,
+   "spearman": 0.72
+  },
+  "qwen2.5:7b|first burst s=2": {
+   "n": 295,
+   "mae": 8.9,
+   "median_signed": -9.0,
+   "within_2y": 0.06,
+   "spearman": 0.24
+  },
+  "qwen2.5:7b|first burst s=5.7": {
+   "n": 58,
+   "mae": 8.1,
+   "median_signed": -8.0,
+   "within_2y": 0.1,
+   "spearman": -0.08
+  },
+  "Median of judges|take-off": {
+   "n": 316,
+   "mae": 3.5,
+   "median_signed": -3.0,
+   "within_2y": 0.35,
+   "spearman": 0.79
+  },
+  "Median of judges|first burst s=2": {
+   "n": 295,
+   "mae": 8.6,
+   "median_signed": -8.0,
+   "within_2y": 0.06,
+   "spearman": 0.28
+  },
+  "Median of judges|first burst s=5.7": {
+   "n": 58,
+   "mae": 7.0,
+   "median_signed": -7.0,
+   "within_2y": 0.14,
+   "spearman": -0.01
+  }
+ }
+}

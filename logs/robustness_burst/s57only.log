@@ -1,0 +1,43 @@
+C:\Python39\lib\site-packages\scipy\__init__.py:177: UserWarning: A NumPy version >=1.18.5 and <1.26.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+Subfield mode primary (concept_subfield_quarter); bursts: primary subfields; uptake: primary field
+episodes 22288 (overall 1415, subfield 20873); concepts 20124, bursty overall 1337, at s=5.7 1337
+episodes found by both settings 0.0 with MACD overlap 0.784
+AI concepts 316: bursty overall 58, bursting in any subfield 254, median subfields 3.0, median fields 2.0
+
+Cascade episodes: 1053 of 1694 AI subfield episodes have 10+ papers
+
+Field cascades from 106 AI concepts bursting in 2+ fields; significant edges 0 of 136
+CS bursts at all: 91; CS first or tied 36, CS strictly first 26
+Field bursting first (ties count for each): {'Computer Science': 36, 'Engineering': 26, 'Social Sciences': 13, 'Biochemistry, Genetics and Molecular Biology': 8, 'Decision Sciences': 8, 'Psychology': 8, 'Mathematics': 7, 'Business, Management and Accounting': 7}
+                                      field_name  concepts_bursting  median_lag_from_takeoff  median_lag_from_cs_burst  net_precedence  uptake_median_lag
+25                             Materials Science                  3                      3.0                       1.0               0               14.5
+26                                   Mathematics                 13                      8.0                      -3.5               0               13.0
+27                                      Medicine                 19                     10.0                       2.0               0                8.0
+13  Biochemistry, Genetics and Molecular Biology                 36                     14.0                       1.0               0                5.0
+31                         Physics and Astronomy                 15                     14.0                       1.5               0               13.5
+18                             Decision Sciences                 32                     14.5                       1.0               0                7.0
+14           Business, Management and Accounting                 18                     15.0                       0.0               0               12.0
+28                                  Neuroscience                 22                     17.0                       0.0               0               15.0
+32                                    Psychology                 34                     17.5                       1.0               0               11.5
+17                              Computer Science                 91                     18.0                       0.0               0                NaN
+33                               Social Sciences                 41                     18.0                       1.0               0                7.0
+36                            Health Professions                  8                     19.5                       4.0               0               12.5
+22                                   Engineering                 70                     20.0                      -1.0               0               12.0
+23                         Environmental Science                 17                     20.0                      -1.0               0               15.0
+19                  Earth and Planetary Sciences                 14                     20.0                      -2.0               0               14.5
+20           Economics, Econometrics and Finance                 10                     25.0                      -3.0               0               11.0
+21                                        Energy                  6                     28.0                       0.0               0               19.5
+12                           Arts and Humanities                 12                     33.0                       1.0               0               21.0
+11          Agricultural and Biological Sciences                  3                     41.0                      -6.5               0               21.0
+Burst order vs uptake order across 14 fields with 10+ concepts (bursts: primary subfields; uptake: primary field): Spearman 0.38 (p 0.181)
+Burst minus uptake in the same field, 286 concept-field pairs: median 6 quarters; burst before uptake 0.16, same quarter 0.13, after 0.71
+Concept-field uptakes without any burst in that field: 0.58
+Non-CS fields with a burst, by trajectory type: {'stays close to CS': 'median 0, mean 1.6, n 133', 'spreads early and broadly': 'median 0, mean 1.2, n 35'} Mann-Whitney p 0.56
+
+Subfield cascades: 9 subfields with 30+ bursting AI concepts, 97 concepts; significant edges 0 of 35
+Earliest subfields (net lead): [('Electrical and Electronic Engineering', 0), ('Control and Systems Engineering', 0), ('Signal Processing', 0), ('Information Systems', 0), ('Computer Vision and Pattern Recognition', 0), ('Computer Networks and Communications', 0), ('Computational Theory and Mathematics', 0), ('Artificial Intelligence', 0)]
+Latest subfields: [('Molecular Biology', 0), ('Artificial Intelligence', 0), ('Computational Theory and Mathematics', 0), ('Computer Networks and Communications', 0), ('Computer Vision and Pattern Recognition', 0), ('Information Systems', 0), ('Signal Processing', 0), ('Control and Systems Engineering', 0)]
+Empty DataFrame
+Columns: [source_name, target_name, net, q_bh]
+Index: []

@@ -1,0 +1,221 @@
+{
+ "chars_per_token": 3.167255594817432,
+ "models": {
+  "baseten/bison-1": {
+   "passed": true,
+   "n_ok": 10,
+   "web_searches": 0,
+   "cost_ratio": 1.0,
+   "snapshots": [
+    "baseten/bison-1-20261120"
+   ],
+   "providers": [
+    "BaseTen"
+   ],
+   "labels_diag": {
+    "W4402385942|http://en.wikipedia.org/wiki/Large_language_model": "correct",
+    "W2071158909|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W1935984657|http://en.wikipedia.org/wiki/Markov_chain": "wrong",
+    "W2689886837|http://en.wikipedia.org/wiki/Markov_chain": "wrong",
+    "W4312896039|http://en.wikipedia.org/wiki/Self-driving_car": "correct",
+    "W2019107999|http://en.wikipedia.org/wiki/Causality": "wrong",
+    "W3025951671|http://en.wikipedia.org/wiki/Natural_selection": "wrong",
+    "W2322868967|http://en.wikipedia.org/wiki/Platform_as_a_service": "wrong",
+    "W4400208860|http://en.wikipedia.org/wiki/Pipeline": "wrong",
+    "W3196333738|http://en.wikipedia.org/wiki/Recommender_system": "correct"
+   },
+   "statuses": {
+    "ok": 10
+   }
+  },
+  "cloudflare/clef": {
+   "passed": true,
+   "n_ok": 10,
+   "web_searches": 0,
+   "cost_ratio": 1.0,
+   "snapshots": [
+    "cloudflare/clef"
+   ],
+   "providers": [
+    "DeepInfra"
+   ],
+   "labels_diag": {
+    "W4402385942|http://en.wikipedia.org/wiki/Large_language_model": "correct",
+    "W2071158909|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W1935984657|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W2689886837|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W4312896039|http://en.wikipedia.org/wiki/Self-driving_car": "wrong",
+    "W2019107999|http://en.wikipedia.org/wiki/Causality": "wrong",
+    "W3025951671|http://en.wikipedia.org/wiki/Natural_selection": "wrong",
+    "W2322868967|http://en.wikipedia.org/wiki/Platform_as_a_service": "wrong",
+    "W4400208860|http://en.wikipedia.org/wiki/Pipeline": "cannot_tell",
+    "W3196333738|http://en.wikipedia.org/wiki/Recommender_system": "correct"
+   },
+   "statuses": {
+    "ok": 10
+   }
+  },
+  "google/gemini-decision-1": {
+   "passed": true,
+   "n_ok": 10,
+   "web_searches": 0,
+   "cost_ratio": 1.0,
+   "snapshots": [
+    "google/gemini-decision-1-20261111"
+   ],
+   "providers": [
+    "Google AI Studio"
+   ],
+   "labels_diag": {
+    "W4402385942|http://en.wikipedia.org/wiki/Large_language_model": "correct",
+    "W2071158909|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W1935984657|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W2689886837|http://en.wikipedia.org/wiki/Markov_chain": "wrong",
+    "W4312896039|http://en.wikipedia.org/wiki/Self-driving_car": "wrong",
+    "W2019107999|http://en.wikipedia.org/wiki/Causality": "wrong",
+    "W3025951671|http://en.wikipedia.org/wiki/Natural_selection": "wrong",
+    "W2322868967|http://en.wikipedia.org/wiki/Platform_as_a_service": "wrong",
+    "W4400208860|http://en.wikipedia.org/wiki/Pipeline": "wrong",
+    "W3196333738|http://en.wikipedia.org/wiki/Recommender_system": "correct"
+   },
+   "statuses": {
+    "ok": 10
+   }
+  },
+  "liquid/d1.3-ultra": {
+   "passed": true,
+   "n_ok": 10,
+   "web_searches": 0,
+   "cost_ratio": 1.0,
+   "snapshots": [
+    "liquid/d1.3-ultra-20261130"
+   ],
+   "providers": [
+    "Liquid"
+   ],
+   "labels_diag": {
+    "W4402385942|http://en.wikipedia.org/wiki/Large_language_model": "correct",
+    "W2071158909|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W1935984657|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W2689886837|http://en.wikipedia.org/wiki/Markov_chain": "wrong",
+    "W4312896039|http://en.wikipedia.org/wiki/Self-driving_car": "wrong",
+    "W2019107999|http://en.wikipedia.org/wiki/Causality": "wrong",
+    "W3025951671|http://en.wikipedia.org/wiki/Natural_selection": "wrong",
+    "W2322868967|http://en.wikipedia.org/wiki/Platform_as_a_service": "wrong",
+    "W4400208860|http://en.wikipedia.org/wiki/Pipeline": "wrong",
+    "W3196333738|http://en.wikipedia.org/wiki/Recommender_system": "correct"
+   },
+   "statuses": {
+    "ok": 10
+   }
+  },
+  "microsoft/microsoft-decision-1.1": {
+   "passed": true,
+   "n_ok": 10,
+   "web_searches": 0,
+   "cost_ratio": 1.0,
+   "snapshots": [
+    "microsoft/microsoft-decision-1.1-20261117"
+   ],
+   "providers": [
+    "Azure"
+   ],
+   "labels_diag": {
+    "W4402385942|http://en.wikipedia.org/wiki/Large_language_model": "correct",
+    "W2071158909|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W1935984657|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W2689886837|http://en.wikipedia.org/wiki/Markov_chain": "wrong",
+    "W4312896039|http://en.wikipedia.org/wiki/Self-driving_car": "wrong",
+    "W2019107999|http://en.wikipedia.org/wiki/Causality": "wrong",
+    "W3025951671|http://en.wikipedia.org/wiki/Natural_selection": "wrong",
+    "W2322868967|http://en.wikipedia.org/wiki/Platform_as_a_service": "wrong",
+    "W4400208860|http://en.wikipedia.org/wiki/Pipeline": "wrong",
+    "W3196333738|http://en.wikipedia.org/wiki/Recommender_system": "correct"
+   },
+   "statuses": {
+    "ok": 10
+   }
+  },
+  "openai/gpt-6-luna-decisions": {
+   "passed": true,
+   "n_ok": 10,
+   "web_searches": 0,
+   "cost_ratio": 1.0000000000000002,
+   "snapshots": [
+    "openai/gpt-6-luna-decisions-20261006"
+   ],
+   "providers": [
+    "OpenAI"
+   ],
+   "labels_diag": {
+    "W4402385942|http://en.wikipedia.org/wiki/Large_language_model": "correct",
+    "W2071158909|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W1935984657|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W2689886837|http://en.wikipedia.org/wiki/Markov_chain": "wrong",
+    "W4312896039|http://en.wikipedia.org/wiki/Self-driving_car": "wrong",
+    "W2019107999|http://en.wikipedia.org/wiki/Causality": "wrong",
+    "W3025951671|http://en.wikipedia.org/wiki/Natural_selection": "wrong",
+    "W2322868967|http://en.wikipedia.org/wiki/Platform_as_a_service": "wrong",
+    "W4400208860|http://en.wikipedia.org/wiki/Pipeline": "wrong",
+    "W3196333738|http://en.wikipedia.org/wiki/Recommender_system": "correct"
+   },
+   "statuses": {
+    "ok": 10
+   }
+  },
+  "perplexity/pplx-decider-v1.2": {
+   "passed": true,
+   "n_ok": 10,
+   "web_searches": 0,
+   "cost_ratio": 1.0,
+   "snapshots": [
+    "perplexity/pplx-decider-v1.2-20261016"
+   ],
+   "providers": [
+    "Perplexity"
+   ],
+   "labels_diag": {
+    "W4402385942|http://en.wikipedia.org/wiki/Large_language_model": "correct",
+    "W2071158909|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W1935984657|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W2689886837|http://en.wikipedia.org/wiki/Markov_chain": "wrong",
+    "W4312896039|http://en.wikipedia.org/wiki/Self-driving_car": "wrong",
+    "W2019107999|http://en.wikipedia.org/wiki/Causality": "wrong",
+    "W3025951671|http://en.wikipedia.org/wiki/Natural_selection": "wrong",
+    "W2322868967|http://en.wikipedia.org/wiki/Platform_as_a_service": "wrong",
+    "W4400208860|http://en.wikipedia.org/wiki/Pipeline": "wrong",
+    "W3196333738|http://en.wikipedia.org/wiki/Recommender_system": "correct"
+   },
+   "statuses": {
+    "ok": 10
+   }
+  },
+  "typesafe/jev-1.14": {
+   "passed": true,
+   "n_ok": 10,
+   "web_searches": 0,
+   "cost_ratio": 1.0,
+   "snapshots": [
+    "typesafe/jev-1.14-20261014"
+   ],
+   "providers": [
+    "TypeSafe"
+   ],
+   "labels_diag": {
+    "W4402385942|http://en.wikipedia.org/wiki/Large_language_model": "correct",
+    "W2071158909|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+    "W1935984657|http://en.wikipedia.org/wiki/Markov_chain": "wrong",
+    "W2689886837|http://en.wikipedia.org/wiki/Markov_chain": "wrong",
+    "W4312896039|http://en.wikipedia.org/wiki/Self-driving_car": "wrong",
+    "W2019107999|http://en.wikipedia.org/wiki/Causality": "wrong",
+    "W3025951671|http://en.wikipedia.org/wiki/Natural_selection": "wrong",
+    "W2322868967|http://en.wikipedia.org/wiki/Platform_as_a_service": "wrong",
+    "W4400208860|http://en.wikipedia.org/wiki/Pipeline": "wrong",
+    "W3196333738|http://en.wikipedia.org/wiki/Recommender_system": "correct"
+   },
+   "statuses": {
+    "ok": 10
+   }
+  }
+ }
+}

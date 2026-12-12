@@ -1,0 +1,305 @@
+id,url,name,df_2010_2024,onset
+320,http://en.wikipedia.org/wiki/Artificial_intelligence,Artificial intelligence,226649,2023Q2
+1063,http://en.wikipedia.org/wiki/Deep_learning,Deep learning,165771,2020Q2
+3244,http://en.wikipedia.org/wiki/Computer_vision,Computer vision,122471,2023Q2
+1760,http://en.wikipedia.org/wiki/Convolutional_neural_network,Convolutional neural network,70208,2020Q2
+3220,http://en.wikipedia.org/wiki/Large_language_model,Large language model,60670,2023Q1
+3284,http://en.wikipedia.org/wiki/Reinforcement_learning,Reinforcement learning,57174,2021Q2
+3317,http://en.wikipedia.org/wiki/Sentiment_analysis,Sentiment analysis,33054,2023Q4
+1173,http://en.wikipedia.org/wiki/Image_segmentation,Image segmentation,30461,2023Q4
+790,http://en.wikipedia.org/wiki/Feature_engineering,Feature engineering,29798,2022Q3
+1691,http://en.wikipedia.org/wiki/Random_forest,Random forest,27423,2021Q3
+1243,http://en.wikipedia.org/wiki/Anomaly_detection,Anomaly detection,27422,2023Q2
+2987,http://en.wikipedia.org/wiki/Long_short-term_memory,Long short-term memory,27210,2019Q3
+2157,http://en.wikipedia.org/wiki/Transformer_(deep_learning),Transformer (deep learning),26802,2021Q4
+1740,http://en.wikipedia.org/wiki/Recurrent_neural_network,Recurrent neural network,25361,2017Q3
+445,http://en.wikipedia.org/wiki/Attention_(machine_learning),Attention (machine learning),21403,2020Q4
+3163,http://en.wikipedia.org/wiki/Transfer_learning,Transfer learning,20334,2020Q4
+2684,http://en.wikipedia.org/wiki/Autoencoder,Autoencoder,19063,2020Q2
+2238,http://en.wikipedia.org/wiki/Gradient_descent,Gradient descent,18095,2019Q1
+2260,http://en.wikipedia.org/wiki/Question_answering,Question answering,17379,2023Q2
+3529,http://en.wikipedia.org/wiki/Object_detection,Object detection,17354,2021Q4
+2828,http://en.wikipedia.org/wiki/BERT_(language_model),BERT (language model),16923,2020Q1
+3096,http://en.wikipedia.org/wiki/Word_embedding,Word embedding,16639,2018Q2
+1321,http://en.wikipedia.org/wiki/Language_model,Language model,16578,2021Q2
+2695,http://en.wikipedia.org/wiki/Feature_learning,Feature learning,16234,2020Q4
+2506,http://en.wikipedia.org/wiki/Adversarial_machine_learning,Adversarial machine learning,15276,2020Q1
+641,http://en.wikipedia.org/wiki/Graph_neural_network,Graph neural network,14802,2021Q2
+1807,http://en.wikipedia.org/wiki/Self-supervised_learning,Self-supervised learning,14453,2021Q2
+2825,http://en.wikipedia.org/wiki/Overfitting,Overfitting,14234,2022Q2
+1860,http://en.wikipedia.org/wiki/Federated_learning,Federated learning,14084,2021Q2
+845,http://en.wikipedia.org/wiki/Generative_model,Generative model,13988,2023Q2
+3544,http://en.wikipedia.org/wiki/Knowledge_graph,Knowledge graph,13953,2020Q3
+123,http://en.wikipedia.org/wiki/Explainable_artificial_intelligence,Explainable artificial intelligence,13838,2021Q3
+3293,http://en.wikipedia.org/wiki/Generative_adversarial_network,Generative adversarial network,13769,2020Q1
+803,http://en.wikipedia.org/wiki/Data_augmentation,Data augmentation,12952,2020Q4
+1167,http://en.wikipedia.org/wiki/Chatbot,Chatbot,12712,2023Q1
+2672,http://en.wikipedia.org/wiki/Hyperparameter_(machine_learning),Hyperparameter (machine learning),12441,2020Q4
+3563,http://en.wikipedia.org/wiki/Labeled_data,Labeled data,11530,2021Q2
+1032,http://en.wikipedia.org/wiki/Named-entity_recognition,Named-entity recognition,11523,2022Q3
+3016,http://en.wikipedia.org/wiki/Ensemble_learning,Ensemble learning,10713,2023Q3
+2318,http://en.wikipedia.org/wiki/Fine-tuning_(deep_learning),Fine-tuning (deep learning),10711,2022Q1
+3696,http://en.wikipedia.org/wiki/Synthetic_data,Synthetic data,9913,2024Q2
+1745,http://en.wikipedia.org/wiki/ChatGPT,ChatGPT,9766,2023Q1
+2375,http://en.wikipedia.org/wiki/Domain_adaptation,Domain adaptation,9609,2021Q2
+1595,http://en.wikipedia.org/wiki/Natural_language_generation,Natural language generation,8983,2023Q1
+41,http://en.wikipedia.org/wiki/Few-shot_learning,Few-shot learning,8568,2021Q1
+261,http://en.wikipedia.org/wiki/Computational_linguistics,Computational linguistics,8565,2015Q1
+508,http://en.wikipedia.org/wiki/Activation_function,Activation function,8416,2021Q1
+89,http://en.wikipedia.org/wiki/Binary_classification,Binary classification,8318,2022Q2
+289,http://en.wikipedia.org/wiki/CIFAR-10,CIFAR-10,8187,2019Q2
+308,http://en.wikipedia.org/wiki/Zero-shot_learning,Zero-shot learning,7962,2021Q4
+1144,http://en.wikipedia.org/wiki/Stochastic_gradient_descent,Stochastic gradient descent,7741,2019Q1
+2428,http://en.wikipedia.org/wiki/Deep_reinforcement_learning,Deep reinforcement learning,7685,2019Q2
+3342,http://en.wikipedia.org/wiki/MNIST_database,MNIST database,7530,2018Q1
+250,http://en.wikipedia.org/wiki/Latent_space,Latent space,7524,2021Q1
+2871,http://en.wikipedia.org/wiki/N-gram,N-gram,7169,2014Q3
+2831,http://en.wikipedia.org/wiki/Residual_neural_network,Residual neural network,6665,2020Q2
+2974,http://en.wikipedia.org/wiki/Multimodal_learning,Multimodal learning,6597,2023Q1
+3054,http://en.wikipedia.org/wiki/Graphical_model,Graphical model,6098,2011Q4
+497,http://en.wikipedia.org/wiki/Neural_machine_translation,Neural machine translation,6028,2017Q4
+871,http://en.wikipedia.org/wiki/Meta-learning_(computer_science),Meta-learning (computer science),5862,2020Q1
+108,http://en.wikipedia.org/wiki/Differential_evolution,Differential evolution,5756,2013Q2
+582,http://en.wikipedia.org/wiki/Gradient_boosting,Gradient boosting,5618,2021Q4
+3683,http://en.wikipedia.org/wiki/Natural_language_understanding,Natural language understanding,5583,2020Q1
+325,http://en.wikipedia.org/wiki/XGBoost,XGBoost,5562,2021Q4
+3542,http://en.wikipedia.org/wiki/Prompt_engineering,Prompt engineering,5493,2023Q1
+823,http://en.wikipedia.org/wiki/Learning_rate,Learning rate,5432,2020Q4
+3408,http://en.wikipedia.org/wiki/Hyperparameter_optimization,Hyperparameter optimization,5410,2021Q4
+2490,http://en.wikipedia.org/wiki/Emotion_recognition,Emotion recognition,5406,2022Q3
+1806,http://en.wikipedia.org/wiki/Link_prediction,Link prediction,5344,2019Q3
+1586,http://en.wikipedia.org/wiki/Q-learning,Q-learning,5317,2019Q2
+1064,http://en.wikipedia.org/wiki/Multi-task_learning,Multi-task learning,5223,2020Q2
+1383,http://en.wikipedia.org/wiki/Incremental_learning,Incremental learning,5098,2022Q2
+2956,http://en.wikipedia.org/wiki/Knowledge_distillation,Knowledge distillation,5081,2021Q1
+3125,http://en.wikipedia.org/wiki/Neuromorphic_computing,Neuromorphic computing,4793,2022Q1
+633,http://en.wikipedia.org/wiki/Latent_Dirichlet_allocation,Latent Dirichlet allocation,4710,2014Q3
+2095,http://en.wikipedia.org/wiki/Word2vec,Word2vec,4480,2017Q3
+258,http://en.wikipedia.org/wiki/Variational_Bayesian_methods,Variational Bayesian methods,4464,2018Q1
+1630,http://en.wikipedia.org/wiki/Seq2seq,Seq2seq,4416,2018Q1
+334,http://en.wikipedia.org/wiki/Variational_autoencoder,Variational autoencoder,4371,2019Q1
+1665,http://en.wikipedia.org/wiki/Association_for_Computational_Linguistics,Association for Computational Linguistics,4056,2015Q1
+1587,http://en.wikipedia.org/wiki/Bayesian_optimization,Bayesian optimization,3996,2020Q1
+3341,http://en.wikipedia.org/wiki/Linear_discriminant_analysis,Linear discriminant analysis,3903,2012Q1
+3173,http://en.wikipedia.org/wiki/GPT-4,GPT-4,3709,2023Q1
+2439,http://en.wikipedia.org/wiki/Spiking_neural_network,Spiking neural network,3706,2024Q1
+3709,http://en.wikipedia.org/wiki/Word_error_rate,Word error rate,3702,2020Q4
+1584,http://en.wikipedia.org/wiki/Catastrophic_interference,Catastrophic interference,3654,2021Q1
+3256,http://en.wikipedia.org/wiki/Rectified_linear_unit,Rectified linear unit,3630,2019Q2
+2347,http://en.wikipedia.org/wiki/Vision_transformer,Vision transformer,3626,2022Q1
+12,http://en.wikipedia.org/wiki/Sample_complexity,Sample complexity,3592,2019Q1
+3198,http://en.wikipedia.org/wiki/U-Net,U-Net,3459,2021Q1
+967,http://en.wikipedia.org/wiki/Relationship_extraction,Relationship extraction,3442,2022Q3
+2240,http://en.wikipedia.org/wiki/Softmax_function,Softmax function,3335,2019Q2
+3600,http://en.wikipedia.org/wiki/C4%2e5_algorithm,C4.5 algorithm,3260,2018Q3
+3235,http://en.wikipedia.org/wiki/Virtual_assistant,Virtual assistant,3224,2022Q2
+3469,http://en.wikipedia.org/wiki/Graph_embedding,Graph embedding,3212,2020Q2
+2015,http://en.wikipedia.org/wiki/Diffusion_model,Diffusion model,3144,2023Q1
+1141,http://en.wikipedia.org/wiki/OpenAI,OpenAI,3132,2023Q1
+2171,http://en.wikipedia.org/wiki/TensorFlow,TensorFlow,3009,2018Q1
+892,http://en.wikipedia.org/wiki/Mel-frequency_cepstrum,Mel-frequency cepstrum,2998,2013Q2
+886,http://en.wikipedia.org/wiki/GPT-3,GPT-3,2975,2023Q1
+608,http://en.wikipedia.org/wiki/Software_agent,Software agent,2973,2010Q1
+504,http://en.wikipedia.org/wiki/Confusion_matrix,Confusion matrix,2960,2021Q4
+1516,http://en.wikipedia.org/wiki/Reservoir_computing,Reservoir computing,2859,2022Q1
+2166,http://en.wikipedia.org/wiki/Multi-armed_bandit,Multi-armed bandit,2641,2019Q2
+45,http://en.wikipedia.org/wiki/Bag-of-words_model,Bag-of-words model,2634,2015Q3
+2659,http://en.wikipedia.org/wiki/Similarity_learning,Similarity learning,2628,2020Q2
+2189,http://en.wikipedia.org/wiki/Knowledge_Graph_(Google),Knowledge Graph (Google),2525,2022Q4
+1969,http://en.wikipedia.org/wiki/Kaggle,Kaggle,2466,2021Q4
+572,http://en.wikipedia.org/wiki/Coreference,Coreference,2425,2012Q2
+722,http://en.wikipedia.org/wiki/Synthetic_media,Synthetic media,2391,2023Q1
+20,http://en.wikipedia.org/wiki/Receptive_field,Receptive field,2377,2021Q3
+949,http://en.wikipedia.org/wiki/Quantum_machine_learning,Quantum machine learning,2316,2022Q1
+2357,http://en.wikipedia.org/wiki/Optical_flow,Optical flow,2253,2018Q2
+2920,http://en.wikipedia.org/wiki/AlexNet,AlexNet,2240,2019Q4
+2365,http://en.wikipedia.org/wiki/Generalization_error,Generalization error,2227,2021Q2
+1724,http://en.wikipedia.org/wiki/Foundation_model,Foundation model,2189,2023Q1
+154,http://en.wikipedia.org/wiki/Named_entity,Named entity,2169,2022Q3
+697,http://en.wikipedia.org/wiki/Answer_set_programming,Answer set programming,2121,2011Q1
+724,http://en.wikipedia.org/wiki/Interpretability,Interpretability,2073,2022Q2
+2528,http://en.wikipedia.org/wiki/Value_function,Value function,2057,2019Q1
+1103,http://en.wikipedia.org/wiki/Gated_recurrent_unit,Gated recurrent unit,2036,2021Q2
+1946,http://en.wikipedia.org/wiki/Pooling_layer,Pooling layer,2017,2020Q2
+581,http://en.wikipedia.org/wiki/Policy_gradient_method,Policy gradient method,2017,2018Q1
+2930,http://en.wikipedia.org/wiki/Neural_architecture_search,Neural architecture search,1986,2020Q1
+423,http://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning,Multi-agent reinforcement learning,1976,2021Q1
+1244,http://en.wikipedia.org/wiki/PyTorch,PyTorch,1931,2020Q2
+919,http://en.wikipedia.org/wiki/Autonomous_agent,Autonomous agent,1908,2011Q1
+520,http://en.wikipedia.org/wiki/Boltzmann_machine,Boltzmann machine,1901,2015Q3
+1890,http://en.wikipedia.org/wiki/Acoustic_model,Acoustic model,1893,2014Q2
+3228,http://en.wikipedia.org/wiki/SemEval,SemEval,1884,2017Q4
+2224,http://en.wikipedia.org/wiki/VGGNet,VGGNet,1858,2020Q3
+2568,http://en.wikipedia.org/wiki/Language_technology,Language technology,1808,2018Q1
+1430,http://en.wikipedia.org/wiki/Automated_machine_learning,Automated machine learning,1788,2020Q2
+2803,http://en.wikipedia.org/wiki/Batch_normalization,Batch normalization,1765,2019Q2
+1865,http://en.wikipedia.org/wiki/Extreme_learning_machine,Extreme learning machine,1740,2014Q3
+2941,http://en.wikipedia.org/wiki/Partially_observable_Markov_decision_process,Partially observable Markov decision process,1683,2013Q1
+1810,http://en.wikipedia.org/wiki/Decision_boundary,Decision boundary,1673,2021Q4
+3335,http://en.wikipedia.org/wiki/You_Only_Look_Once,You Only Look Once,1666,2021Q3
+3442,http://en.wikipedia.org/wiki/Retrieval-augmented_generation,Retrieval-augmented generation,1629,2024Q1
+523,http://en.wikipedia.org/wiki/Inductive_bias,Inductive bias,1602,2021Q1
+550,http://en.wikipedia.org/wiki/Human-in-the-loop,Human-in-the-loop,1570,2022Q2
+682,http://en.wikipedia.org/wiki/Semantic_parsing,Semantic parsing,1556,2020Q4
+1623,http://en.wikipedia.org/wiki/North_American_Chapter_of_the_Association_for_Computational_Linguistics,North American Chapter of the Association for Computational Linguistics,1508,2018Q1
+1737,http://en.wikipedia.org/wiki/Model_compression,Model compression,1506,2020Q2
+2716,http://en.wikipedia.org/wiki/Sequence_labeling,Sequence labeling,1506,2019Q3
+71,http://en.wikipedia.org/wiki/Inception_(deep_learning_architecture),Inception (deep learning architecture),1470,2021Q3
+1136,http://en.wikipedia.org/wiki/3D_pose_estimation,3D pose estimation,1463,2021Q2
+3412,http://en.wikipedia.org/wiki/Emotion_classification,Emotion classification,1440,2023Q4
+1443,http://en.wikipedia.org/wiki/Symbolic_regression,Symbolic regression,1406,2024Q2
+2577,http://en.wikipedia.org/wiki/Commonsense_knowledge_(artificial_intelligence),Commonsense knowledge (artificial intelligence),1404,2020Q2
+2272,http://en.wikipedia.org/wiki/Apriori_algorithm,Apriori algorithm,1402,2011Q3
+2843,http://en.wikipedia.org/wiki/Restricted_Boltzmann_machine,Restricted Boltzmann machine,1384,2015Q1
+546,http://en.wikipedia.org/wiki/Llama_(language_model),Llama (language model),1382,2023Q1
+1700,http://en.wikipedia.org/wiki/Transduction_(machine_learning),Transduction (machine learning),1357,2021Q2
+351,http://en.wikipedia.org/wiki/GPT-2,GPT-2,1348,2020Q1
+1857,http://en.wikipedia.org/wiki/FastText,FastText,1314,2019Q2
+3266,http://en.wikipedia.org/wiki/List_of_metaphor-based_metaheuristics,List of metaphor-based metaheuristics,1297,2012Q1
+2905,http://en.wikipedia.org/wiki/Generative_pre-trained_transformer,Generative pre-trained transformer,1291,2023Q1
+2014,http://en.wikipedia.org/wiki/Empirical_risk_minimization,Empirical risk minimization,1274,2017Q1
+336,http://en.wikipedia.org/wiki/GloVe,GloVe,1274,2019Q1
+3129,http://en.wikipedia.org/wiki/Commonsense_reasoning,Commonsense reasoning,1267,2020Q4
+835,http://en.wikipedia.org/wiki/Region_Based_Convolutional_Neural_Networks,Region Based Convolutional Neural Networks,1221,2019Q2
+2711,http://en.wikipedia.org/wiki/Approximate_inference,Approximate inference,1191,2012Q1
+225,http://en.wikipedia.org/wiki/LightGBM,LightGBM,1160,2021Q4
+1234,http://en.wikipedia.org/wiki/Lemmatization,Lemmatization,1144,2019Q1
+1551,http://en.wikipedia.org/wiki/Beam_search,Beam search,1117,2020Q2
+3031,http://en.wikipedia.org/wiki/Vision%e2%80%93language_model,Vision–language model,1112,2023Q1
+1651,http://en.wikipedia.org/wiki/Flow-based_generative_model,Flow-based generative model,1106,2020Q1
+2809,http://en.wikipedia.org/wiki/Google_Translate,Google Translate,1103,2024Q1
+2364,http://en.wikipedia.org/wiki/MobileNet,MobileNet,1098,2020Q3
+897,http://en.wikipedia.org/wiki/Artificial_neuron,Artificial neuron,1095,2020Q2
+1765,http://en.wikipedia.org/wiki/Text-to-image_model,Text-to-image model,1091,2023Q1
+1979,http://en.wikipedia.org/wiki/Artificial_general_intelligence,Artificial general intelligence,1074,2023Q1
+889,http://en.wikipedia.org/wiki/Proximal_policy_optimization,Proximal policy optimization,1073,2021Q2
+3056,http://en.wikipedia.org/wiki/Imitation_learning,Imitation learning,1072,2019Q1
+2917,http://en.wikipedia.org/wiki/Fashion-MNIST,Fashion-MNIST,1051,2020Q1
+2514,http://en.wikipedia.org/wiki/Mixture_of_experts,Mixture of experts,1016,2024Q1
+2565,http://en.wikipedia.org/wiki/Sparse_dictionary_learning,Sparse dictionary learning,1011,2015Q2
+1453,http://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence,Ethics of artificial intelligence,1008,2022Q2
+1093,http://en.wikipedia.org/wiki/Algorithmic_bias,Algorithmic bias,1004,2023Q2
+2741,http://en.wikipedia.org/wiki/Defuzzification,Defuzzification,977,2012Q2
+470,http://en.wikipedia.org/wiki/Structured_prediction,Structured prediction,953,2014Q2
+3459,http://en.wikipedia.org/wiki/Keyword_spotting,Keyword spotting,949,2021Q1
+3021,http://en.wikipedia.org/wiki/Saliency_map,Saliency map,922,2020Q1
+601,http://en.wikipedia.org/wiki/AI_agent,AI agent,906,2023Q2
+2258,http://en.wikipedia.org/wiki/Hebbian_theory,Hebbian theory,901,2016Q3
+1840,http://en.wikipedia.org/wiki/Connectionist_temporal_classification,Connectionist temporal classification,897,2018Q2
+538,http://en.wikipedia.org/wiki/EfficientNet,EfficientNet,888,2021Q1
+2221,http://en.wikipedia.org/wiki/Non-negative_matrix_factorization,Non-negative matrix factorization,885,2015Q3
+1519,http://en.wikipedia.org/wiki/Speech_translation,Speech translation,880,2020Q4
+2191,http://en.wikipedia.org/wiki/Automatic_differentiation,Automatic differentiation,875,2021Q1
+2656,http://en.wikipedia.org/wiki/StarCraft_(video_game),StarCraft (video game),865,2021Q2
+1553,http://en.wikipedia.org/wiki/Model-free_(reinforcement_learning),Model-free (reinforcement learning),856,2019Q1
+3697,http://en.wikipedia.org/wiki/Siri,Siri,839,2019Q2
+3550,http://en.wikipedia.org/wiki/Universal_approximation_theorem,Universal approximation theorem,838,2018Q2
+3597,http://en.wikipedia.org/wiki/Semantic_gap,Semantic gap,836,2011Q1
+1238,http://en.wikipedia.org/wiki/Fuzzy_cognitive_map,Fuzzy cognitive map,816,2016Q3
+1334,http://en.wikipedia.org/wiki/Distributional_semantics,Distributional semantics,803,2013Q1
+188,http://en.wikipedia.org/wiki/Program_synthesis,Program synthesis,778,2021Q1
+2516,http://en.wikipedia.org/wiki/CMA-ES,CMA-ES,768,2017Q2
+732,http://en.wikipedia.org/wiki/Scale-invariant_feature_transform,Scale-invariant feature transform,764,2013Q2
+1162,http://en.wikipedia.org/wiki/OpenCV,OpenCV,760,2023Q1
+2183,http://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback,Reinforcement learning from human feedback,757,2023Q1
+3014,http://en.wikipedia.org/wiki/Probabilistic_programming,Probabilistic programming,755,2016Q1
+1184,http://en.wikipedia.org/wiki/Okapi_BM25,Okapi BM25,748,2021Q1
+1578,http://en.wikipedia.org/wiki/Artificial_intelligence_in_video_games,Artificial intelligence in video games,737,2018Q2
+3648,http://en.wikipedia.org/wiki/Probably_approximately_correct_learning,Probably approximately correct learning,736,2020Q1
+677,http://en.wikipedia.org/wiki/LeNet,LeNet,730,2019Q1
+1917,http://en.wikipedia.org/wiki/Universal_Dependencies,Universal Dependencies,730,2016Q2
+3515,http://en.wikipedia.org/wiki/Spoken_dialog_system,Spoken dialog system,726,2010Q1
+2529,http://en.wikipedia.org/wiki/Neural_style_transfer,Neural style transfer,722,2019Q2
+3338,http://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding,T-distributed stochastic neighbor embedding,720,2020Q2
+819,http://en.wikipedia.org/wiki/CatBoost,CatBoost,716,2022Q2
+665,http://en.wikipedia.org/wiki/Conformal_prediction,Conformal prediction,699,2023Q1
+2124,http://en.wikipedia.org/wiki/Fairness_(machine_learning),Fairness (machine learning),699,2020Q1
+2805,http://en.wikipedia.org/wiki/Conference_on_Neural_Information_Processing_Systems,Conference on Neural Information Processing Systems,699,2019Q4
+990,http://en.wikipedia.org/wiki/Embodied_agent,Embodied agent,695,2023Q1
+248,http://en.wikipedia.org/wiki/Local_outlier_factor,Local outlier factor,693,2024Q1
+2208,http://en.wikipedia.org/wiki/MuJoCo,MuJoCo,691,2019Q1
+2045,http://en.wikipedia.org/wiki/Layer_(deep_learning),Layer (deep learning),685,2019Q3
+2874,http://en.wikipedia.org/wiki/Inpainting,Inpainting,685,2020Q2
+1019,http://en.wikipedia.org/wiki/Boosting_(machine_learning),Boosting (machine learning),685,2024Q2
+99,http://en.wikipedia.org/wiki/Google_Assistant,Google Assistant,681,2019Q2
+3136,http://en.wikipedia.org/wiki/Sequential_decision_making,Sequential decision making,679,2020Q1
+2725,http://en.wikipedia.org/wiki/Early_stopping,Early stopping,676,2020Q3
+1485,http://en.wikipedia.org/wiki/Triplet_loss,Triplet loss,673,2019Q1
+3567,http://en.wikipedia.org/wiki/Amazon_Alexa,Amazon Alexa,673,2018Q4
+2304,http://en.wikipedia.org/wiki/Siamese_neural_network,Siamese neural network,668,2021Q3
+872,http://en.wikipedia.org/wiki/Types_of_artificial_neural_networks,Types of artificial neural networks,666,2015Q3
+1544,http://en.wikipedia.org/wiki/Scikit-learn,Scikit-learn,664,2019Q2
+1125,http://en.wikipedia.org/wiki/RapidMiner,RapidMiner,660,2022Q3
+2745,http://en.wikipedia.org/wiki/Robot_learning,Robot learning,652,2024Q3
+2172,http://en.wikipedia.org/wiki/Text_simplification,Text simplification,628,2023Q1
+3484,http://en.wikipedia.org/wiki/Cognitive_computing,Cognitive computing,621,2016Q4
+824,http://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare,Artificial intelligence in healthcare,591,2023Q2
+864,http://en.wikipedia.org/wiki/Freebase_(database),Freebase (database),590,2013Q1
+782,http://en.wikipedia.org/wiki/Vanishing_gradient_problem,Vanishing gradient problem,588,2019Q2
+395,http://en.wikipedia.org/wiki/Multimodal_sentiment_analysis,Multimodal sentiment analysis,587,2022Q1
+3192,http://en.wikipedia.org/wiki/Data_annotation,Data annotation,587,2021Q1
+379,http://en.wikipedia.org/wiki/ELMo,ELMo,583,2018Q3
+1627,http://en.wikipedia.org/wiki/MovieLens,MovieLens,581,2019Q3
+1590,http://en.wikipedia.org/wiki/Outline_of_machine_learning,Outline of machine learning,578,2019Q3
+213,http://en.wikipedia.org/wiki/Hyper-heuristic,Hyper-heuristic,577,2014Q3
+3325,http://en.wikipedia.org/wiki/Physics-informed_neural_networks,Physics-informed neural networks,570,2022Q1
+652,http://en.wikipedia.org/wiki/Radial_basis_function_kernel,Radial basis function kernel,569,2016Q3
+1056,http://en.wikipedia.org/wiki/Thompson_sampling,Thompson sampling,569,2017Q1
+1199,http://en.wikipedia.org/wiki/Reasoning_model,Reasoning model,562,2023Q2
+837,http://en.wikipedia.org/wiki/Perplexity,Perplexity,551,2023Q4
+3526,http://en.wikipedia.org/wiki/Grey_Wolf_Optimization,Grey Wolf Optimization,551,2022Q1
+228,http://en.wikipedia.org/wiki/Quantum_neural_network,Quantum neural network,544,2021Q4
+1502,http://en.wikipedia.org/wiki/Automated_decision-making,Automated decision-making,543,2020Q4
+1944,http://en.wikipedia.org/wiki/Inference_attack,Inference attack,537,2021Q2
+2661,http://en.wikipedia.org/wiki/XLNet,XLNet,529,2020Q1
+3199,http://en.wikipedia.org/wiki/Stable_Diffusion,Stable Diffusion,529,2023Q1
+2248,http://en.wikipedia.org/wiki/List_of_datasets_for_machine-learning_research,List of datasets for machine-learning research,526,2020Q1
+428,http://en.wikipedia.org/wiki/Artificial_Intelligence_Act,Artificial Intelligence Act,523,2022Q3
+2303,http://en.wikipedia.org/wiki/Google_DeepMind,Google DeepMind,514,2021Q1
+1265,http://en.wikipedia.org/wiki/Natural_Language_Toolkit,Natural Language Toolkit,513,2021Q4
+2113,http://en.wikipedia.org/wiki/Hinge_loss,Hinge loss,512,2015Q1
+84,http://en.wikipedia.org/wiki/Keras,Keras,511,2019Q3
+3475,http://en.wikipedia.org/wiki/RCNN,RCNN,507,2021Q3
+2668,http://en.wikipedia.org/wiki/Neuro-symbolic_AI,Neuro-symbolic AI,506,2021Q2
+3044,http://en.wikipedia.org/wiki/Mode_collapse,Mode collapse,502,2019Q4
+985,http://en.wikipedia.org/wiki/GPT-4o,GPT-4o,498,2024Q2
+945,http://en.wikipedia.org/wiki/3D_reconstruction,3D reconstruction,496,2024Q2
+3134,http://en.wikipedia.org/wiki/Weka_(software),Weka (software),494,2014Q1
+3653,http://en.wikipedia.org/wiki/AI_art,AI art,484,2023Q1
+2893,http://en.wikipedia.org/wiki/Cross-modal_retrieval,Cross-modal retrieval,467,2021Q2
+2107,http://en.wikipedia.org/wiki/LoRA_(machine_learning),LoRA (machine learning),464,2023Q1
+37,http://en.wikipedia.org/wiki/Hidden_layer,Hidden layer,456,2016Q3
+239,http://en.wikipedia.org/wiki/Natural-language_user_interface,Natural-language user interface,448,2016Q1
+1157,http://en.wikipedia.org/wiki/Offline_learning,Offline learning,448,2020Q4
+3397,http://en.wikipedia.org/wiki/Distributed_learning,Distributed learning,446,2022Q4
+247,http://en.wikipedia.org/wiki/Optical_neural_network,Optical neural network,442,2020Q3
+32,http://en.wikipedia.org/wiki/Meta-learning,Meta-learning,435,2020Q3
+3521,http://en.wikipedia.org/wiki/Trustworthy_AI,Trustworthy AI,433,2022Q2
+731,http://en.wikipedia.org/wiki/Open_Mind_Common_Sense,Open Mind Common Sense,425,2020Q2
+820,http://en.wikipedia.org/wiki/Rademacher_complexity,Rademacher complexity,423,2019Q1
+1882,http://en.wikipedia.org/wiki/METEOR,METEOR,418,2024Q1
+2012,http://en.wikipedia.org/wiki/Symbolic_artificial_intelligence,Symbolic artificial intelligence,412,2021Q3
+13,http://en.wikipedia.org/wiki/IMDb,IMDb,412,2022Q2
+1294,http://en.wikipedia.org/wiki/Preference_learning,Preference learning,403,2024Q1
+3523,http://en.wikipedia.org/wiki/Evidence_lower_bound,Evidence lower bound,402,2019Q1
+1571,http://en.wikipedia.org/wiki/SqueezeNet,SqueezeNet,397,2020Q2
+3680,http://en.wikipedia.org/wiki/One-shot_learning_(computer_vision),One-shot learning (computer vision),391,2018Q1
+957,http://en.wikipedia.org/wiki/StarCraft_II%3a_Wings_of_Liberty,StarCraft II: Wings of Liberty,383,2019Q1
+2192,http://en.wikipedia.org/wiki/Hugging_Face,Hugging Face,382,2022Q3
+3321,http://en.wikipedia.org/wiki/Context_window,Context window,370,2023Q4
+357,http://en.wikipedia.org/wiki/Self-play,Self-play,369,2019Q2
+3151,http://en.wikipedia.org/wiki/WaveNet,WaveNet,365,2018Q1
+1752,http://en.wikipedia.org/wiki/Conversational_user_interface,Conversational user interface,362,2018Q2
+3259,http://en.wikipedia.org/wiki/Neural_processing_unit,Neural processing unit,353,2020Q3
+3108,http://en.wikipedia.org/wiki/AI_alignment,AI alignment,353,2022Q4
+1189,http://en.wikipedia.org/wiki/AlphaGo,AlphaGo,351,2017Q2
+2508,http://en.wikipedia.org/wiki/Applications_of_artificial_intelligence,Applications of artificial intelligence,345,2022Q1
+3273,http://en.wikipedia.org/wiki/Recursive_neural_network,Recursive neural network,338,2014Q4
+1910,http://en.wikipedia.org/wiki/Cortana_(virtual_assistant),Cortana (virtual assistant),336,2016Q3
+3059,http://en.wikipedia.org/wiki/Argument_mining,Argument mining,333,2020Q4
+2962,http://en.wikipedia.org/wiki/Visual_temporal_attention,Visual temporal attention,325,2021Q2
+3224,http://en.wikipedia.org/wiki/Consensus_clustering,Consensus clustering,322,2017Q1
+3722,http://en.wikipedia.org/wiki/Firefly_algorithm,Firefly algorithm,319,2016Q3
+2536,http://en.wikipedia.org/wiki/Self-attention,Self-attention,317,2019Q1
+1252,http://en.wikipedia.org/wiki/Statistical_relational_learning,Statistical relational learning,304,2010Q1
+3103,http://en.wikipedia.org/wiki/Frame_(artificial_intelligence),Frame (artificial intelligence),304,2017Q2

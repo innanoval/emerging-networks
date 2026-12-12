@@ -1,0 +1,144 @@
+{
+ "rule": {
+  "metric": "strict wrong rate over decisive final labels",
+  "confirmed": "Wilson 95% lower bound > 0.20",
+  "off_topic": "lenient wrong rate Wilson 95% lower bound > 0.20",
+  "n_per_concept": 40
+ },
+ "seed": 20261201,
+ "concepts": [
+  {
+   "concept": "http://en.wikipedia.org/wiki/AI_art",
+   "name": "AI art",
+   "n_links": 453,
+   "available_fresh": 423,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Knowledge_Graph_(Google)",
+   "name": "Knowledge Graph (Google)",
+   "n_links": 2113,
+   "available_fresh": 2083,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Synthetic_media",
+   "name": "Synthetic media",
+   "n_links": 2209,
+   "available_fresh": 2179,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/AI_alignment",
+   "name": "AI alignment",
+   "n_links": 315,
+   "available_fresh": 285,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Inpainting",
+   "name": "Inpainting",
+   "n_links": 575,
+   "available_fresh": 545,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/GPT-3",
+   "name": "GPT-3",
+   "n_links": 2464,
+   "available_fresh": 2434,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Inception_(deep_learning_architecture)",
+   "name": "Inception (deep learning architecture)",
+   "n_links": 1288,
+   "available_fresh": 1258,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Self-supervised_learning",
+   "name": "Self-supervised learning",
+   "n_links": 11260,
+   "available_fresh": 11230,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Vanishing_gradient_problem",
+   "name": "Vanishing gradient problem",
+   "n_links": 503,
+   "available_fresh": 473,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Visual_temporal_attention",
+   "name": "Visual temporal attention",
+   "n_links": 282,
+   "available_fresh": 252,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Neural_style_transfer",
+   "name": "Neural style transfer",
+   "n_links": 548,
+   "available_fresh": 518,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Prompt_engineering",
+   "name": "Prompt engineering",
+   "n_links": 4723,
+   "available_fresh": 4692,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/StarCraft_(video_game)",
+   "name": "StarCraft (video game)",
+   "n_links": 729,
+   "available_fresh": 699,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Algorithmic_bias",
+   "name": "Algorithmic bias",
+   "n_links": 854,
+   "available_fresh": 824,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Object_detection",
+   "name": "Object detection",
+   "n_links": 14897,
+   "available_fresh": 14866,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Sparse_dictionary_learning",
+   "name": "Sparse dictionary learning",
+   "n_links": 904,
+   "available_fresh": 874,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Context_window",
+   "name": "Context window",
+   "n_links": 313,
+   "available_fresh": 283,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Google_Assistant",
+   "name": "Google Assistant",
+   "n_links": 623,
+   "available_fresh": 593,
+   "drawn": 40
+  },
+  {
+   "concept": "http://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback",
+   "name": "Reinforcement learning from human feedback",
+   "n_links": 699,
+   "available_fresh": 669,
+   "drawn": 40
+  }
+ ]
+}

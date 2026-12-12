@@ -1,0 +1,13 @@
+domain,cell,N_h,target,n_h,incl_prob,whole_cell
+R1,correct,1232,100,100,0.08116883116883117,False
+R1,wrong,764,30,30,0.03926701570680628,False
+R1,unresolved,4,10,4,1.0,True
+R1,no_input,0,0,0,0.0,False
+A1,correct,8693,50,50,0.005751754285056942,False
+A1,wrong,766,20,20,0.02610966057441253,False
+A1,unresolved,21,10,10,0.47619047619047616,False
+A1,no_input,0,0,0,0.0,False
+M1,correct,1958,50,50,0.02553626149131767,False
+M1,wrong,42,20,20,0.47619047619047616,False
+M1,unresolved,0,10,0,,True
+M1,no_input,0,0,0,0.0,False

@@ -1,0 +1,51 @@
+ngram,n,kl57,kl57_onset,macd,concept,category,manual_code,manual_concept
+llms,1,28625.527249272913,2024Q1,27.805594971220494,,no concept,AI term,Large language model
+large language,2,20269.38632231299,2024Q1,25.5192288030618,,no concept,AI term,Large language model
+large language models,3,16638.657204043237,2024Q1,23.386505919546323,Large language model,AI concept,AI term,Large language model
+language models,2,14767.091115370858,2024Q1,34.189628137449866,Language model,AI concept,AI term,Large language model
+llm,1,13421.761919673532,2024Q1,19.212024623168723,,no concept,AI term,Large language model
+ai,1,12225.435100164264,2024Q1,62.303455015238555,,no concept,AI term,Artificial intelligence
+models llms,2,8038.027972893324,2024Q1,14.869206929406612,,no concept,AI term,Large language model
+large language models llms,4,7941.450971804028,2024Q1,14.700904005034818,,no concept,AI term,Large language model
+chatgpt,1,7821.612907357514,2023Q1,15.139550949160682,ChatGPT,AI concept,AI term,ChatGPT
+language models llms,3,7562.37982738571,2024Q1,14.755222778752136,,no concept,AI term,Large language model
+enhancing,1,6672.296554904431,2023Q4,24.17062838068113,,no concept,writing style,
+gpt,1,3843.161556314677,2024Q1,17.00297721626279,,no concept,AI term,Generative pre-trained transformer
+prompt,1,3577.0216651149094,2024Q1,17.94067899079538,,no concept,AI term,Prompt engineering
+advancements,1,3068.5596038661897,2023Q4,16.822064588779252,,no concept,writing style,
+obat,1,2926.4689124003053,2020Q4,13.71933074313572,,no concept,metadata or noise,
+generative ai,2,2774.683872421272,2024Q1,8.962864977245879,,no concept,AI term,Generative artificial intelligence
+aborsi,1,2755.1053792238235,2020Q4,8.850199415633295,,no concept,metadata or noise,
+large language model,3,2645.6723817279562,2024Q1,9.590809865516269,Large language model,AI concept,AI term,Large language model
+rag,1,2624.604124546051,2024Q1,5.7116258124817385,,no concept,AI term,Retrieval-augmented generation
+full text,2,2485.6691527329385,2014Q3,10.614332842126302,,no concept,metadata or noise,
+prompts,1,2356.198821824044,2024Q1,12.960787466988716,,no concept,AI term,Prompt engineering
+tex,1,2254.6613948233426,2021Q3,30.810176122655882,TeX,other Wikipedia concept,metadata or noise,
+offering,1,2140.2671762779355,2024Q1,13.738995620066168,,no concept,writing style,
+covid,1,1994.978842396289,2021Q2,32.70995364012168,,no concept,other,
+enhances,1,1922.0231498032808,2024Q1,15.577236669923812,,no concept,writing style,
+prompting,1,1867.835235837847,2024Q1,10.579483735691326,,no concept,AI term,Prompt engineering
+leveraging,1,1796.64634103328,2024Q2,23.913928670136762,,no concept,writing style,
+wiley,1,1762.3592138122767,2011Q2,8.494869999718938,Wiley (publisher),other Wikipedia concept,metadata or noise,
+insights,1,1708.9968343786895,2024Q1,27.205273778784242,Insight,other Wikipedia concept,writing style,
+llm based,2,1708.6841429597698,2024Q1,6.8954470228259845,,no concept,AI term,Large language model
+retrieval augmented,2,1702.8478854596615,2024Q1,7.017819363794821,,no concept,AI term,Retrieval-augmented generation
+underscores,1,1685.2386921420693,2023Q4,6.78213175945531,,no concept,writing style,
+pivotal,1,1649.5815439261496,2023Q4,9.348608372505366,,no concept,writing style,
+llama,1,1641.4728062413633,2024Q1,6.71851531073145,Llama (language model),AI concept,AI term,Llama (language model)
+valuable insights,2,1626.9688831139356,2023Q3,9.531361210925294,,no concept,writing style,
+diffusion,1,1626.3952873311937,2024Q2,14.600823109493437,,no concept,AI term,Diffusion model
+google scholar,2,1600.193457506597,2014Q2,15.539236143773127,Google Scholar,other Wikipedia concept,metadata or noise,
+papers author,2,1589.472800921183,2011Q2,9.457387677658957,,no concept,metadata or noise,
+highlighting,1,1560.6101805232465,2024Q1,13.567245207800326,,no concept,writing style,
+scholar,1,1541.2873511202633,2014Q2,16.71747945486814,Scholar,other Wikipedia concept,metadata or noise,
+mml:math xmlns:mml http www w3,5,1503.071799651947,2024Q2,16.029416999697677,,no concept,metadata or noise,
+intricate,1,1464.251280285418,2023Q4,8.870636571633643,,no concept,writing style,
+tex xmlns:mml,2,1460.5752112399787,2021Q3,9.572913188666883,,no concept,metadata or noise,
+delves,1,1444.6806724704802,2023Q3,6.529723676055417,,no concept,writing style,
+title abstract title,3,1417.6770673576393,2024Q2,4.135129247776963,,no concept,metadata or noise,
+title,1,1410.5244017243385,2024Q2,18.901703733635628,,no concept,metadata or noise,
+capabilities,1,1410.3345479629934,2024Q2,24.94215422483682,,no concept,writing style,
+augmented generation,2,1399.646244988311,2024Q1,4.702622996931657,,no concept,AI term,Retrieval-augmented generation
+abstract title,2,1398.7561825886369,2024Q2,4.293807397352683,,no concept,metadata or noise,
+advancing,1,1387.638342447579,2024Q1,10.130887131219305,,no concept,writing style,

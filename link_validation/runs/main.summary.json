@@ -1,0 +1,73 @@
+{
+ "phase": "main",
+ "complete": true,
+ "planned": 40287,
+ "terminal": 40287,
+ "by_status": {
+  "ok": 40287
+ },
+ "n_incomplete": 0,
+ "incomplete": [],
+ "per_model": {
+  "liquid/d1.3-ultra": {
+   "planned": 13429,
+   "incomplete": 0,
+   "ok": 13429,
+   "refusal": 0,
+   "error_final": 0,
+   "stopped_model": 0,
+   "snapshots": {
+    "liquid/d1.3-ultra-20261130": 13429
+   },
+   "providers": {
+    "Liquid": 13429
+   },
+   "snapshot_missing": 0,
+   "provider_missing": 0
+  },
+  "microsoft/microsoft-decision-1.1": {
+   "planned": 13429,
+   "incomplete": 0,
+   "ok": 13429,
+   "refusal": 0,
+   "error_final": 0,
+   "stopped_model": 0,
+   "snapshots": {
+    "microsoft/microsoft-decision-1.1-20261117": 13429
+   },
+   "providers": {
+    "Azure": 13429
+   },
+   "snapshot_missing": 0,
+   "provider_missing": 0
+  },
+  "perplexity/pplx-decider-v1.2": {
+   "planned": 13429,
+   "incomplete": 0,
+   "ok": 13429,
+   "refusal": 0,
+   "error_final": 0,
+   "stopped_model": 0,
+   "snapshots": {
+    "perplexity/pplx-decider-v1.2-20261016": 13429
+   },
+   "providers": {
+    "Perplexity": 13429
+   },
+   "snapshot_missing": 0,
+   "provider_missing": 0
+  }
+ },
+ "drift": {},
+ "spend_phase": 0.9140182847151404,
+ "spend_proven": 0.9139505920000046,
+ "spend_reserved_kept": 6.76927151357382e-05,
+ "attempts": 40288,
+ "attempts_cost_unproven": 1,
+ "warnings": [],
+ "stop_reason": null,
+ "session_spend": 0.9140182847151391,
+ "stopped_models": {},
+ "server_usage_delta": 0.9113743919999999,
+ "server_minus_journal": -0.0026438927151392067
+}

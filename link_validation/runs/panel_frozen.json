@@ -1,0 +1,169 @@
+{
+ "created": "2026-12-01T20:27:01+00:00",
+ "spec": "v0.2",
+ "models": [
+  "liquid/d1.3-ultra",
+  "microsoft/microsoft-decision-1.1",
+  "perplexity/pplx-decider-v1.2"
+ ],
+ "fallback": null,
+ "reason": "20 eligible triples, 10 tied with best; chosen: tied with best (google/gemini-decision-1 + microsoft/microsoft-decision-1.1 + perplexity/pplx-decider-v1.2); preferred by open-weight member, then cost",
+ "makers": {
+  "liquid/d1.3-ultra": "Liquid AI",
+  "microsoft/microsoft-decision-1.1": "Microsoft",
+  "perplexity/pplx-decider-v1.2": "Perplexity"
+ },
+ "open_weights": {
+  "liquid/d1.3-ultra": false,
+  "microsoft/microsoft-decision-1.1": false,
+  "perplexity/pplx-decider-v1.2": true
+ },
+ "snapshots_seen_in_selection": {
+  "liquid/d1.3-ultra": {
+   "liquid/d1.3-ultra-20261130": 600
+  },
+  "microsoft/microsoft-decision-1.1": {
+   "microsoft/microsoft-decision-1.1-20261117": 600
+  },
+  "perplexity/pplx-decider-v1.2": {
+   "perplexity/pplx-decider-v1.2-20261016": 600
+  }
+ },
+ "providers_seen_in_selection": {
+  "liquid/d1.3-ultra": {
+   "Liquid": 600
+  },
+  "microsoft/microsoft-decision-1.1": {
+   "Azure": 600
+  },
+  "perplexity/pplx-decider-v1.2": {
+   "Perplexity": 600
+  }
+ },
+ "prompt_sha256": "033fd4de0b58fe5778c45b5d800c38ff44c0ef8f186f36af5dc8ec81f99d0e54",
+ "question_key": "link",
+ "labels": [
+  "correct",
+  "wrong",
+  "cannot_tell"
+ ],
+ "instructions": "An automatic entity-linking tool linked this scientific paper to the concept described in the state (name, English label, aliases, description). Judge ONLY from the paper title and abstract whether the text refers to this concept itself, in the sense described.",
+ "criteria": {
+  "correct": "The title or abstract refers to this concept itself: by its name, an inflection (e.g. plural), one of its listed aliases, or a standard abbreviation that the text defines or that is unambiguous in context. A brief mention is enough. Also correct when the text names a related concept AND refers to this concept itself (e.g. 'Markov chain Monte Carlo ... re-running the Markov chain' for Markov chain).",
+  "wrong": "The text refers to something else: a different meaning of the same word (e.g. students' attention for 'Attention (machine learning)'), a related but distinct concept (e.g. Markov random field or Markov decision process for 'Markov chain'), a broader concept (e.g. 'autonomous vehicles and mobile robots' for 'Self-driving car'), or only a narrower concept or named instance (e.g. 'ResNet' alone for 'Convolutional neural network'); or the text plainly does not refer to the concept.",
+  "cannot_tell": "The text is present but cannot settle the question, for example an ambiguous acronym that is never expanded in a title-only record. Do not use this when the text clearly does or does not refer to the concept."
+ },
+ "provider_prefs": {
+  "allow_fallbacks": false
+ },
+ "gates": {
+  "coverage": 0.9,
+  "recall_wrong": 0.6,
+  "fpr": 0.1,
+  "repeatability": 0.9
+ },
+ "cost_per_1000_links": {
+  "liquid/d1.3-ultra": 0.028201320000000002,
+  "microsoft/microsoft-decision-1.1": 0.02796108,
+  "perplexity/pplx-decider-v1.2": 0.013953199999999999
+ },
+ "findings": {
+  "chars_per_token": 3.167255594817432,
+  "models": {
+   "liquid/d1.3-ultra": {
+    "passed": true,
+    "n_ok": 10,
+    "web_searches": 0,
+    "cost_ratio": 1.0,
+    "snapshots": [
+     "liquid/d1.3-ultra-20261130"
+    ],
+    "providers": [
+     "Liquid"
+    ],
+    "labels_diag": {
+     "W4402385942|http://en.wikipedia.org/wiki/Large_language_model": "correct",
+     "W2071158909|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+     "W1935984657|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+     "W2689886837|http://en.wikipedia.org/wiki/Markov_chain": "wrong",
+     "W4312896039|http://en.wikipedia.org/wiki/Self-driving_car": "wrong",
+     "W2019107999|http://en.wikipedia.org/wiki/Causality": "wrong",
+     "W3025951671|http://en.wikipedia.org/wiki/Natural_selection": "wrong",
+     "W2322868967|http://en.wikipedia.org/wiki/Platform_as_a_service": "wrong",
+     "W4400208860|http://en.wikipedia.org/wiki/Pipeline": "wrong",
+     "W3196333738|http://en.wikipedia.org/wiki/Recommender_system": "correct"
+    },
+    "statuses": {
+     "ok": 10
+    }
+   },
+   "microsoft/microsoft-decision-1.1": {
+    "passed": true,
+    "n_ok": 10,
+    "web_searches": 0,
+    "cost_ratio": 1.0,
+    "snapshots": [
+     "microsoft/microsoft-decision-1.1-20261117"
+    ],
+    "providers": [
+     "Azure"
+    ],
+    "labels_diag": {
+     "W4402385942|http://en.wikipedia.org/wiki/Large_language_model": "correct",
+     "W2071158909|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+     "W1935984657|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+     "W2689886837|http://en.wikipedia.org/wiki/Markov_chain": "wrong",
+     "W4312896039|http://en.wikipedia.org/wiki/Self-driving_car": "wrong",
+     "W2019107999|http://en.wikipedia.org/wiki/Causality": "wrong",
+     "W3025951671|http://en.wikipedia.org/wiki/Natural_selection": "wrong",
+     "W2322868967|http://en.wikipedia.org/wiki/Platform_as_a_service": "wrong",
+     "W4400208860|http://en.wikipedia.org/wiki/Pipeline": "wrong",
+     "W3196333738|http://en.wikipedia.org/wiki/Recommender_system": "correct"
+    },
+    "statuses": {
+     "ok": 10
+    }
+   },
+   "perplexity/pplx-decider-v1.2": {
+    "passed": true,
+    "n_ok": 10,
+    "web_searches": 0,
+    "cost_ratio": 1.0,
+    "snapshots": [
+     "perplexity/pplx-decider-v1.2-20261016"
+    ],
+    "providers": [
+     "Perplexity"
+    ],
+    "labels_diag": {
+     "W4402385942|http://en.wikipedia.org/wiki/Large_language_model": "correct",
+     "W2071158909|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+     "W1935984657|http://en.wikipedia.org/wiki/Markov_chain": "correct",
+     "W2689886837|http://en.wikipedia.org/wiki/Markov_chain": "wrong",
+     "W4312896039|http://en.wikipedia.org/wiki/Self-driving_car": "wrong",
+     "W2019107999|http://en.wikipedia.org/wiki/Causality": "wrong",
+     "W3025951671|http://en.wikipedia.org/wiki/Natural_selection": "wrong",
+     "W2322868967|http://en.wikipedia.org/wiki/Platform_as_a_service": "wrong",
+     "W4400208860|http://en.wikipedia.org/wiki/Pipeline": "wrong",
+     "W3196333738|http://en.wikipedia.org/wiki/Recommender_system": "correct"
+    },
+    "statuses": {
+     "ok": 10
+    }
+   }
+  }
+ },
+ "inputs": {
+  "selection.results.csv": "5a9a58a7bffd05a4cedcaa6f9de1fe4ff69f8e89a02855eb49a3322debd6863f",
+  "S0_final.parquet": "83e7cee8b154062aaa8f6ea267410ca21d8ae5c886b924e952d22b9a0f7aa8d5",
+  "S0.parquet": "53fee824d6414688d02bf1d48b85f223747ddd3231c7c9622fec62eb52c6378c",
+  "journal_checked": true
+ },
+ "s0_counts": {
+  "items": 200,
+  "scored": 200,
+  "no_input": 0,
+  "reference_wrong": 85,
+  "model_disagreements": 64
+ }
+}

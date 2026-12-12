@@ -1,0 +1,86 @@
+n-gram rows in subfield 1702: 21609 {1: 11451, 2: 8493, 3: 1177, 4: 324, 5: 164}
+AI concepts 317, with papers in subfield 1702 316, linked to an n-gram 163
+{
+ "ngram_rows_1702": 21609,
+ "ai_concepts": 317,
+ "ai_in_1702": 316,
+ "linked": 163,
+ "linked_share": 0.52,
+ "series_spearman_median": 0.8,
+ "series_spearman_q25_q75": [
+  0.71,
+  0.88
+ ],
+ "score_spearman_macd": 0.72,
+ "top20_overlap_macd": 16,
+ "score_spearman_kl57": 0.68,
+ "top20_overlap_kl57": 14,
+ "score_spearman_kl2": 0.59,
+ "top20_overlap_kl2": 14,
+ "kl57_burst": {
+  "both": 14,
+  "concept_only": 6,
+  "ngram_only": 7,
+  "neither": 136,
+  "onset_diff_median_q": 0.5,
+  "onset_within_4q": 1.0,
+  "ngram_earlier": 2,
+  "same": 5,
+  "ngram_later": 7
+ },
+ "kl2_burst": {
+  "both": 120,
+  "concept_only": 28,
+  "ngram_only": 6,
+  "neither": 9,
+  "onset_diff_median_q": 1.0,
+  "onset_within_4q": 0.61,
+  "ngram_earlier": 40,
+  "same": 17,
+  "ngram_later": 63
+ },
+ "top_ngrams_categories": {
+  "no concept": 40,
+  "AI concept": 5,
+  "other Wikipedia concept": 5
+ },
+ "top_ngrams_manual": {
+  "AI term": 22,
+  "writing style": 14,
+  "metadata or noise": 13,
+  "other": 1
+ },
+ "top_ngrams_manual_concepts": {
+  "Large language model": 10,
+  "Prompt engineering": 3,
+  "Retrieval-augmented generation": 3,
+  "ChatGPT": 1,
+  "Artificial intelligence": 1,
+  "Generative pre-trained transformer": 1,
+  "Generative artificial intelligence": 1,
+  "Llama (language model)": 1,
+  "Diffusion model": 1
+ },
+ "top_ngrams_uncoded": [],
+ "top_concepts_ai": 28,
+ "top_ngrams_distinct_ai_concepts": 4
+}
+
+Top n-grams (s = 5.7): [('llms', 'no concept'), ('large language', 'no concept'), ('large language models', 'AI concept'), ('language models', 'AI concept'), ('llm', 'no concept'), ('ai', 'no concept'), ('models llms', 'no concept'), ('large language models llms', 'no concept'), ('chatgpt', 'AI concept'), ('language models llms', 'no concept'), ('enhancing', 'no concept'), ('gpt', 'no concept'), ('prompt', 'no concept'), ('advancements', 'no concept'), ('obat', 'no concept'), ('generative ai', 'no concept'), ('aborsi', 'no concept'), ('large language model', 'AI concept'), ('rag', 'no concept'), ('full text', 'no concept'), ('prompts', 'no concept'), ('tex', 'other Wikipedia concept'), ('offering', 'no concept'), ('covid', 'no concept'), ('enhances', 'no concept'), ('prompting', 'no concept'), ('leveraging', 'no concept'), ('wiley', 'other Wikipedia concept'), ('insights', 'other Wikipedia concept'), ('llm based', 'no concept'), ('retrieval augmented', 'no concept'), ('underscores', 'no concept'), ('pivotal', 'no concept'), ('llama', 'AI concept'), ('valuable insights', 'no concept'), ('diffusion', 'no concept'), ('google scholar', 'other Wikipedia concept'), ('papers author', 'no concept'), ('highlighting', 'no concept'), ('scholar', 'other Wikipedia concept'), ('mml:math xmlns:mml http www w3', 'no concept'), ('intricate', 'no concept'), ('tex xmlns:mml', 'no concept'), ('delves', 'no concept'), ('title abstract title', 'no concept'), ('title', 'no concept'), ('capabilities', 'no concept'), ('augmented generation', 'no concept'), ('abstract title', 'no concept'), ('advancing', 'no concept')]
+
+Top concepts (s = 5.7): [('Large language model', True), ('ChatGPT', True), ('Prompt engineering', True), ('GPT-4', True), ('Retrieval-augmented generation', True), ('Diffusion model', True), ('Synthetic media', True), ('Foundation model', True), ('Llama (language model)', True), ('Anomaly', False), ('Multimodal learning', True), ('GPT-3', True), ('R (programming language)', False), ('Fine-tuning (deep learning)', True), ('GPT-4o', True), ('COVID-19', False), ('Vision transformer', True), ('Explainable artificial intelligence', True), ('Reinforcement learning from human feedback', True), ('Generative pre-trained transformer', True), ('Vision–language model', True), ('LoRA (machine learning)', True), ('Federated learning', True), ('GitHub', False), ('Text-to-image model', True), ('Ethics', False), ('COVID-19 pandemic', False), ('OpenAI', True), ('North American Chapter of the Association for Computational Linguistics', False), ('Chatbot', True), ('Stable Diffusion', True), ('Hormone', False), ('AI art', True), ('Uterus', False), ('Cervix', False), ('Quantum discord', False), ('Conflict of interest', False), ('Wessex', False), ('Mistral AI', False), ('Gemini (language model)', False), ('Hour', False), ('Claude (AI)', False), ('Personalized learning', False), ('Ethics of artificial intelligence', True), ('NASCAR Cup Series at Kansas Speedway', False), ('Institute of Physics', False), ('ELMo', True), ('Relative articulation', False), ('Artificial Intelligence Act', True), ('Kolmogorov–Arnold Networks', False)]
+
+Largest disagreements in onset (kl2):
+                           concept                                    ngrams concept_kl2_onset ngram_kl2_onset  series_spearman
+                  Keyword spotting                          keyword spotting            2022Q2          2014Q2         0.763735
+                            CMA-ES                                    cma es            2019Q1          2011Q2         0.681062
+               Language technology language technology|language technologies            2018Q1          2011Q4         0.258941
+                       Coreference                               coreference            2018Q2          2012Q3         0.399333
+               Cognitive computing                       cognitive computing            2016Q4          2012Q2         0.720440
+               Fuzzy cognitive map  fuzzy cognitive map|fuzzy cognitive maps            2016Q2          2012Q1         0.667973
+            Differential evolution                    differential evolution            2011Q2          2014Q3         0.663165
+Multi-agent reinforcement learning        multi agent reinforcement learning            2021Q1          2024Q2         0.799871
+       Latent Dirichlet allocation               latent dirichlet allocation            2014Q3          2011Q3         0.736890
+                 Data augmentation                         data augmentation            2020Q4          2023Q4         0.931429
+                    Acoustic model            acoustic model|acoustic models            2014Q2          2011Q2         0.830013
+        Neural machine translation                neural machine translation            2017Q4          2020Q4         0.745998

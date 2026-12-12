@@ -1,0 +1,83 @@
+{
+ "all S0": {
+  "n": 200,
+  "raw": 0.955,
+  "kappa": 0.9090449722081859,
+  "class_specific": {
+   "correct": 0.961038961038961,
+   "wrong": 0.9518072289156626,
+   "cannot_tell": 0.6666666666666666
+  },
+  "confusion": {
+   "correct": {
+    "correct": 111,
+    "wrong": 1,
+    "cannot_tell": 0
+   },
+   "wrong": {
+    "correct": 7,
+    "wrong": 79,
+    "cannot_tell": 0
+   },
+   "cannot_tell": {
+    "correct": 1,
+    "wrong": 0,
+    "cannot_tell": 1
+   }
+  }
+ },
+ "R0": {
+  "n": 100,
+  "raw": 0.95,
+  "kappa": 0.8992747784045124,
+  "class_specific": {
+   "correct": 0.9541284403669725,
+   "wrong": 0.945054945054945,
+   "cannot_tell": NaN
+  },
+  "confusion": {
+   "correct": {
+    "correct": 52,
+    "wrong": 1,
+    "cannot_tell": 0
+   },
+   "wrong": {
+    "correct": 4,
+    "wrong": 43,
+    "cannot_tell": 0
+   },
+   "cannot_tell": {
+    "correct": 0,
+    "wrong": 0,
+    "cannot_tell": 0
+   }
+  }
+ },
+ "challenge (H1\u2013H4)": {
+  "n": 100,
+  "raw": 0.96,
+  "kappa": 0.9179823662087349,
+  "class_specific": {
+   "correct": 0.9672131147540983,
+   "wrong": 0.96,
+   "cannot_tell": 0.6666666666666666
+  },
+  "confusion": {
+   "correct": {
+    "correct": 59,
+    "wrong": 0,
+    "cannot_tell": 0
+   },
+   "wrong": {
+    "correct": 3,
+    "wrong": 36,
+    "cannot_tell": 0
+   },
+   "cannot_tell": {
+    "correct": 1,
+    "wrong": 0,
+    "cannot_tell": 1
+   }
+  }
+ }
+}

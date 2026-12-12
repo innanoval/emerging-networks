@@ -1,0 +1,7 @@
+stratum,n,catchment,rule
+R0,100,39191609,simple random sample of all links
+H1,30,12309,links created only by the mislink remap
+H2a,15,446,acronym-like concept names; concept-first (catchment = concepts)
+H2b,15,1365,short (<=5 chars) common-word names; concept-first (catchment = concepts)
+H3,20,1672,parenthetical (disambiguated) Wikipedia titles; concept-first
+H4,20,340,"pool of 600 random AI-concept links; eligible = concept QID absent from paper's OpenAlex concepts; pool status {'disagrees': 340, 'agrees': 260}"

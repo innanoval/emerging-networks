@@ -1,0 +1,56 @@
+C:\Python39\lib\site-packages\scipy\__init__.py:177: UserWarning: A NumPy version >=1.18.5 and <1.26.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+Subfield mode primary (concept_subfield_quarter); bursts: primary subfields; uptake: primary field
+episodes 44668 (overall 9297, subfield 35371); concepts 20122, bursty overall 8240, at s=5.7 1393
+episodes found by both settings 0.164 with MACD overlap 0.777
+AI concepts 316: bursty overall 293, bursting in any subfield 314, median subfields 4.0, median fields 2.0
+
+Cascade episodes: 2781 of 3129 AI subfield episodes have 10+ papers
+
+Field cascades from 190 AI concepts bursting in 2+ fields; significant edges 40 of 216
+CS bursts at all: 188; CS first or tied 108, CS strictly first 89
+Field bursting first (ties count for each): {'Computer Science': 108, 'Engineering': 36, 'Biochemistry, Genetics and Molecular Biology': 15, 'Psychology': 13, 'Decision Sciences': 13, 'Social Sciences': 10, 'Physics and Astronomy': 10, 'Neuroscience': 6}
+                                      field_name  concepts_bursting  median_lag_from_takeoff  median_lag_from_cs_burst  net_precedence  uptake_median_lag
+17                              Computer Science                188                     11.0                       0.0              13                NaN
+25                             Materials Science                 11                     12.0                       4.0              -1               17.0
+18                             Decision Sciences                 79                     14.0                       4.0              -3                8.0
+13  Biochemistry, Genetics and Molecular Biology                 71                     14.0                       2.0               0                7.0
+14           Business, Management and Accounting                 29                     14.0                       3.0               2               13.0
+27                                      Medicine                 58                     14.5                       6.0              -2                8.5
+22                                   Engineering                131                     16.0                       1.0              11               12.0
+33                               Social Sciences                 77                     17.0                       4.0               0                7.0
+28                                  Neuroscience                 51                     17.0                       5.0              -2               14.0
+31                         Physics and Astronomy                 60                     17.5                       4.0              -1               13.0
+23                         Environmental Science                 25                     18.0                       6.0              -2               16.0
+32                                    Psychology                 64                     18.5                       3.0              -1               10.5
+19                  Earth and Planetary Sciences                 28                     19.5                       2.5               1               15.0
+20           Economics, Econometrics and Finance                 23                     24.0                       0.0               4               10.5
+16                                     Chemistry                  2                     24.0                       5.5               0               26.5
+26                                   Mathematics                 28                     26.0                       5.0               0               10.0
+36                            Health Professions                 40                     28.0                      10.5             -11               13.0
+35                                     Dentistry                  5                     35.0                       7.0               0               17.5
+21                                        Energy                 13                     36.0                       8.0              -4               20.0
+12                           Arts and Humanities                 13                     37.0                       7.5              -4               23.0
+11          Agricultural and Biological Sciences                  8                     38.0                       7.0               0               20.5
+30    Pharmacology, Toxicology and Pharmaceutics                  1                     43.0                       3.0               0                NaN
+Burst order vs uptake order across 17 fields with 10+ concepts (bursts: primary subfields; uptake: primary field): Spearman 0.39 (p 0.122)
+Burst minus uptake in the same field, 449 concept-field pairs: median 1 quarters; burst before uptake 0.39, same quarter 0.11, after 0.50
+Concept-field uptakes without any burst in that field: 0.24
+Non-CS fields with a burst, by trajectory type: {'stays close to CS': 'median 1, mean 2.9, n 135', 'spreads early and broadly': 'median 2, mean 3.4, n 30'} Mann-Whitney p 0.195
+
+Subfield cascades: 21 subfields with 30+ bursting AI concepts, 241 concepts; significant edges 60 of 202
+Earliest subfields (net lead): [('Molecular Biology', 8), ('Computer Vision and Pattern Recognition', 7), ('Artificial Intelligence', 6), ('Control and Systems Engineering', 6), ('Experimental and Cognitive Psychology', 4), ('Signal Processing', 4), ('Aerospace Engineering', 3), ('Management Science and Operations Research', 2)]
+Latest subfields: [('Health Information Management', -19), ('Radiology, Nuclear Medicine and Imaging', -15), ('Information Systems', -4), ('Computer Networks and Communications', -3), ('Sociology and Political Science', -3), ('Electrical and Electronic Engineering', -1), ('Social Psychology', 0), ('Cognitive Neuroscience', 0)]
+                            source_name                             target_name  net     q_bh
+                Artificial Intelligence         Sociology and Political Science 33.0 0.007761
+                Artificial Intelligence Radiology, Nuclear Medicine and Imaging 25.0 0.007761
+                  Aerospace Engineering           Health Information Management 14.0 0.007761
+Computer Vision and Pattern Recognition           Health Information Management 20.0 0.007761
+                Artificial Intelligence           Health Information Management 31.0 0.007761
+Computer Vision and Pattern Recognition         Sociology and Political Science 23.0 0.007761
+                      Signal Processing                  Biomedical Engineering 19.0 0.007761
+Computer Vision and Pattern Recognition Radiology, Nuclear Medicine and Imaging 24.0 0.007761
+                    Information Systems           Health Information Management 22.0 0.007761
+  Electrical and Electronic Engineering           Health Information Management 28.0 0.007761
+   Computer Networks and Communications           Health Information Management 29.0 0.007761
+      Statistical and Nonlinear Physics           Health Information Management 15.0 0.007761

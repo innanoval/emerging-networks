@@ -1,0 +1,58 @@
+files 0
+files 200
+files 400
+files 600
+metadata rows 4638698
+
+A. Does the paper mention the named concept? (AUC 0.5 = no separation)
+                        concept     n  mention_rate  auc_pagerank  auc_share  auc_ratio  auc_rank  pr_mention  pr_no_mention
+          Large_language_model 68334         0.587         0.945      0.969      0.943     0.974     0.02267        0.00708
+         BERT_(language_model) 17695         0.995         0.625      0.647      0.613     0.624     0.01649        0.01164
+          Graph_neural_network 15881         1.000         0.561      0.686      0.710     0.763     0.01737        0.01907
+            Federated_learning 15068         1.000           NaN        NaN        NaN       NaN     0.01984            NaN
+                       ChatGPT 11211         0.966         0.928      0.966      0.953     0.968     0.02993        0.00710
+                       XGBoost  6209         1.000           NaN        NaN        NaN       NaN     0.01429            NaN
+            Prompt_engineering  6208         0.773         0.389      0.387      0.389     0.377     0.01178        0.01602
+                         GPT-4  4165         1.000           NaN        NaN        NaN       NaN     0.01890            NaN
+            Vision_transformer  3996         0.969         0.312      0.344      0.328     0.327     0.01784        0.02438
+                         U-Net  3723         1.000           NaN        NaN        NaN       NaN     0.01356            NaN
+               Diffusion_model  3495         0.972         0.632      0.711      0.702     0.745     0.01367        0.00967
+Retrieval-augmented_generation  2213         0.994         0.470      0.571      0.633     0.659     0.02462        0.05875
+
+B. Kept links by concept label
+   label   links  med_pr  med_share  med_ratio  med_rank  p10_pr  p90_pr
+     AI 1953416 0.01394    0.07223    0.57846       2.0 0.00645 0.04641
+ DOMAIN 2658211 0.01094    0.03831    0.44608       5.0 0.00504 0.04400
+GENERIC 2293090 0.00980    0.02986    0.38010       6.0 0.00509 0.04340
+  NOISE  941784 0.01521    0.05376    0.52468       3.0 0.00572 0.06648
+AUC AI vs NOISE links: pagerank 0.476 share 0.546 ratio 0.532 rank 0.573
+
+Threshold tests: share of links removed
+ score  threshold  bad_named_removed  good_named_removed  noise_removed  ai_removed  all_links_removed
+   pr      0.001              0.000               0.000          0.000       0.000              0.000
+   pr      0.002              0.001               0.001          0.003       0.001              0.003
+   pr      0.005              0.119               0.010          0.063       0.031              0.098
+   pr      0.010              0.802               0.147          0.318       0.311              0.521
+   pr      0.020              0.964               0.517          0.612       0.684              0.785
+share      0.005              0.002               0.000          0.003       0.001              0.003
+share      0.010              0.041               0.003          0.030       0.009              0.039
+share      0.020              0.564               0.038          0.192       0.126              0.311
+share      0.050              0.925               0.184          0.480       0.388              0.663
+ratio      0.100              0.000               0.000          0.000       0.000              0.000
+ratio      0.200              0.112               0.012          0.039       0.031              0.071
+ratio      0.300              0.544               0.062          0.180       0.157              0.313
+ratio      0.500              0.923               0.224          0.470       0.421              0.665
+
+Types: {'article': 3171126, 'preprint': 600246, 'book-chapter': 456044, 'dissertation': 128381, 'dataset': 100676, 'book': 36359, 'review': 32788, 'libguides': 27366, 'other': 16753, 'peer-review': 16486}
+paratext 15887 retracted 4002 no DOI 1116417 no abstract 1567312 short or missing title 101280
+pub_year differs from date: 0
+title groups 4115996 papers in a duplicated title 739335 surplus copies 421422 share 0.0929 largest 1694
+by type among duplicates: {'article': 307189, 'preprint': 287649, 'book-chapter': 57000, 'dataset': 49207, 'peer-review': 11560, 'book': 6441}
+years from publication to OpenAlex record: quantiles {0.01: -0.31, 0.1: 0.01, 0.5: 0.65, 0.9: 5.56, 0.99: 10.47} created before published by >1y 19016
+record created since 2020, 2-5 years after stated date: 226197 by year {'2018': 53146, '2019': 50767, '2020': 45572, '2021': 22453, '2022': 7865, '2023': 553}
+record created since 2020, 5-99 years after stated date: 251381 by year {'2015': 33558, '2016': 28443, '2017': 20367, '2018': 8162, '2019': 7712, '2020': 201}
+future dated (after 2025-06): 2
+ChatGPT: 11211 papers, 102 dated before 2022-11-30, of which mention it 43; those with record created after that date 27; dated 1 Jan 31
+GPT-4: 4165 papers, 1051 dated before 2023-03-14, of which mention it 1051; those with record created after that date 1027; dated 1 Jan 1049
+Retrieval-augmented_generation: 2213 papers, 3 dated before 2020-05-01, of which mention it 3; those with record created after that date 2; dated 1 Jan 2
+mention rate after launch: {'ChatGPT': 0.971, 'GPT-4': 1.0, 'Retrieval-augmented_generation': 0.994}

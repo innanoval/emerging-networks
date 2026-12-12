@@ -1,0 +1,32 @@
+passA batch0: rows 938 expected 938 missing 0 extra [] dup 0 bad labels []
+passA batch1: rows 938 expected 938 missing 0 extra [] dup 0 bad labels []
+passA batch2: rows 938 expected 938 missing 0 extra [] dup 0 bad labels []
+passA batch3: rows 937 expected 937 missing 0 extra [] dup 0 bad labels []
+passB batch0: rows 938 expected 938 missing 0 extra [] dup 0 bad labels []
+passB batch1: rows 938 expected 938 missing 0 extra [] dup 0 bad labels []
+passB batch2: rows 938 expected 938 missing 0 extra [] dup 0 bad labels []
+passB batch3: rows 937 expected 937 missing 0 extra [] dup 0 bad labels []
+population 3751 unlabelled 0 0
+agreement 0.858 kappa 0.792
+AI vs rest: kappa 0.954 A 326 B 309 both 304
+label_B   AI  DOMAIN  GENERIC  NOISE
+label_A                             
+AI       304      10        7      5
+DOMAIN     1    1495      154     11
+GENERIC    4      61      704     11
+NOISE      0     142      128    714
+mapping suggestions 81 same in both 40
+AI disagreements to review 27
+top agreed AI: ['Artificial intelligence', 'Deep learning', 'Computer vision', 'Convolutional neural network', 'Large language model', 'Reinforcement learning', 'Sentiment analysis', 'Image segmentation', 'Feature engineering', 'Random forest', 'Anomaly detection', 'Long short-term memory', 'Transformer (deep learning)', 'Recurrent neural network', 'Attention (machine learning)', 'Transfer learning', 'Autoencoder', 'Gradient descent', 'Question answering', 'Object detection', 'BERT (language model)', 'Word embedding', 'Language model', 'Feature learning', 'Adversarial machine learning', 'Graph neural network', 'Self-supervised learning', 'Overfitting', 'Federated learning', 'Generative model', 'Knowledge graph', 'Explainable artificial intelligence', 'Generative adversarial network', 'Data augmentation', 'Chatbot', 'Hyperparameter (machine learning)', 'Labeled data', 'Named-entity recognition', 'Ensemble learning', 'Fine-tuning (deep learning)', 'Synthetic data', 'ChatGPT', 'Domain adaptation', 'Natural language generation', 'Few-shot learning', 'Computational linguistics', 'Activation function', 'Binary classification', 'CIFAR-10', 'Zero-shot learning']
+top AI disagreements: [('Embedding', 'AI', 'GENERIC'), ('Differential privacy', 'AI', 'DOMAIN'), ('Mixture model', 'AI', 'GENERIC'), ('Self-driving car', 'AI', 'DOMAIN'), ('Dirichlet process', 'AI', 'GENERIC'), ('DBpedia', 'GENERIC', 'AI'), ('Social robot', 'AI', 'DOMAIN'), ('Speech corpus', 'AI', 'DOMAIN'), ('Vocoder', 'AI', 'DOMAIN'), ('Undersampling', 'AI', 'GENERIC'), ('One-hot', 'AI', 'GENERIC'), ('Referring expression', 'AI', 'DOMAIN'), ('Kinect', 'AI', 'DOMAIN'), ('Forward pass', 'AI', 'NOISE'), ('Model-based clustering', 'AI', 'GENERIC'), ('Scene graph', 'DOMAIN', 'AI'), ('Discourse relation', 'AI', 'DOMAIN'), ('Voice user interface', 'AI', 'DOMAIN'), ('Swarm (simulation)', 'AI', 'NOISE'), ('Bellman equation', 'AI', 'GENERIC'), ('Hyperparameter (Bayesian statistics)', 'AI', 'NOISE'), ('Coreset', 'GENERIC', 'AI'), ('Atari 2600', 'AI', 'NOISE'), ('Abox', 'GENERIC', 'AI'), ('Local consistency', 'GENERIC', 'AI'), ('Q-function', 'AI', 'NOISE'), ('Visual reasoning', 'AI', 'DOMAIN')]
+top mappings: [('Attention', 'Attention (machine learning)', 'Attention (machine learning)'), ('CNN', 'Convolutional neural network', 'Convolutional neural network'), ('Diffusion', 'Diffusion model', ''), ('Reinforcement', 'Reinforcement learning', 'Reinforcement learning'), ('Short-term memory', 'Long short-term memory', 'Long short-term memory'), ('Distillation', 'Knowledge distillation', 'Knowledge distillation'), ('Master of Laws', 'Large language model', 'Large language model'), ('Transformers', 'Transformer (deep learning)', 'Transformer (deep learning)'), ('Deputy lieutenant', '', 'Deep learning'), ('GRU (Russian Federation)', 'Gated recurrent unit', 'Gated recurrent unit'), ('American Broadcasting Company', '', 'Artificial bee colony algorithm'), ('Adversarial system', 'Adversarial machine learning', 'Adversarial machine learning'), ('Singapore dollar', 'Stochastic gradient descent', 'Stochastic gradient descent'), ('Poison', '', 'Adversarial machine learning'), ('Ablation', '', 'Ablation (artificial intelligence)'), ('Hallucination', 'Hallucination (artificial intelligence)', 'Hallucination (artificial intelligence)'), ('N-Methyltryptamine', '', 'Neural machine translation'), ('Vintners Quality Alliance', 'Visual question answering', 'Visual question answering'), ('Alignment (Israel)', 'AI alignment', 'AI alignment'), ('Area under the curve (pharmacokinetics)', 'Receiver operating characteristic', 'Receiver operating characteristic'), ('One-shot (comics)', 'One-shot learning (computer vision)', 'One-shot learning'), ('The Republicans (France)', '', 'Logistic regression'), ('PASCAL (database)', '', 'PASCAL VOC'), ('Shap', 'Shapley value', 'Shapley value'), ('Formula One', '', 'F-score'), ('WMT (AM)', 'Workshop on Statistical Machine Translation', 'Machine translation'), ('Topic (DJ)', 'Topic model', ''), ('United Democratic Alliance (Kenya)', '', 'Domain adaptation'), ('Barisan Nasional', '', 'Bayesian network'), ('Federation (information technology)', 'Federated learning', 'Federated learning')]
+ChatGPT [['AI', 'AI', '', '']]
+Master of Laws [['NOISE', 'NOISE', 'Large language model', 'Large language model']]
+GRU (Russian Federation) [['NOISE', 'NOISE', 'Gated recurrent unit', 'Gated recurrent unit']]
+Vintners Quality Alliance [['NOISE', 'NOISE', 'Visual question answering', 'Visual question answering']]
+COVID-19 [['DOMAIN', 'DOMAIN', '', '']]
+Blockchain [['DOMAIN', 'DOMAIN', '', '']]
+Digital twin [['DOMAIN', 'DOMAIN', '', '']]
+Permalink [['NOISE', 'NOISE', '', '']]
+Deep learning [['AI', 'AI', '', '']]
+Large language model [['AI', 'AI', '', '']]

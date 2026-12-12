@@ -1,0 +1,104 @@
+focal 182 controls 453 study concepts 635
+majority non-CS neighbours 7150
+hub neighbours excluded 57 field-characteristic neighbours 1330 corpus non-CS share 2012/2023 0.345 0.33
+pair rows 16719757
+metrics 0
+metrics 200
+metrics 400
+metrics 600
+
+Difference-in-differences, T+4..T+8 vs T-4..T-1, focal minus controls
+         metric   n     did  ci_low  ci_high
+   noncs_share 179   0.011  -0.012    0.034
+  excess_noncs 179   0.011  -0.012    0.033
+    eff_fields 179   0.216   0.106    0.321
+   rare_fields 122   0.208   0.090    0.329
+   rare_degree 122  -0.081  -7.661    7.078
+      rare_new 122 -43.965 -52.964  -35.413
+ foreign_share 179   0.001  -0.000    0.002
+majority_share 179   0.008   0.003    0.014
+
+Focal mean by relative quarter
+      noncs_share  excess_noncs  eff_fields  rare_fields  rare_degree  rare_new  foreign_share  majority_share
+rel                                                                                                          
+-4         0.159        -0.186       1.704        2.091      210.939   100.059          0.001           0.048
+-3         0.157        -0.187       1.682        2.151      211.015    94.564          0.001           0.049
+-2         0.153        -0.190       1.667        2.078      213.116   103.530          0.001           0.049
+-1         0.158        -0.185       1.736        2.125      215.949   103.508          0.002           0.051
+ 0         0.157        -0.186       1.795        2.056      213.937   110.348          0.002           0.053
+ 1         0.160        -0.183       1.800        2.077      211.132   105.320          0.002           0.053
+ 2         0.159        -0.183       1.851        2.110      213.345   101.726          0.002           0.054
+ 3         0.161        -0.180       1.867        2.118      212.046    91.027          0.002           0.055
+ 4         0.163        -0.178       1.909        2.152      211.661    78.224          0.002           0.055
+ 5         0.169        -0.172       1.941        2.187      214.044    72.376          0.002           0.056
+ 6         0.171        -0.169       1.955        2.173      214.919    66.324          0.002           0.056
+ 7         0.169        -0.170       1.961        2.176      215.113    61.320          0.002           0.055
+ 8         0.173        -0.166       1.964        2.188      216.138    58.155          0.002           0.056
+
+Controls mean by relative quarter
+      noncs_share_ctrl  excess_noncs_ctrl  eff_fields_ctrl  rare_fields_ctrl  rare_degree_ctrl  rare_new_ctrl  foreign_share_ctrl  majority_share_ctrl
+rel                                                                                                                                                  
+-4              0.231             -0.114            2.306             2.711           227.308         72.315               0.005                0.088
+-3              0.223             -0.121            2.291             2.736           225.369         62.594               0.005                0.088
+-2              0.218             -0.125            2.301             2.753           224.363         61.064               0.004                0.087
+-1              0.227             -0.117            2.330             2.786           225.898         60.366               0.005                0.088
+ 0              0.234             -0.108            2.354             2.759           224.395         59.696               0.005                0.090
+ 1              0.232             -0.111            2.363             2.667           224.852         59.506               0.005                0.088
+ 2              0.239             -0.103            2.401             2.635           224.878         62.728               0.005                0.090
+ 3              0.231             -0.110            2.353             2.636           226.618         62.684               0.005                0.088
+ 4              0.231             -0.110            2.359             2.616           225.682         59.354               0.005                0.087
+ 5              0.229             -0.111            2.366             2.683           226.433         58.777               0.005                0.088
+ 6              0.225             -0.115            2.350             2.630           224.038         57.426               0.005                0.086
+ 7              0.233             -0.106            2.388             2.653           222.663         55.392               0.005                0.087
+ 8              0.232             -0.107            2.371             2.619           221.729         55.332               0.005                0.086
+
+Lead-lag n 181 raw network vs frequency {'within 1 quarter': 98, 'earlier': 76, 'later': 7} median -1.0
+observed vs size-expected network {'within 1 quarter': 133, 'later': 38, 'earlier': 10} median 0.0
+
+Precedence from 121 concepts; edges with q<0.05: 86 of 201
+
+Cluster scores { "2": { "silhouette": 0.4157803092168284, "stability_ari": 0.8127951968367545 }, "3": { "silhouette": 0.23892599417881, "stability_ari": 0.7986736292174453 }, "4": { "silhouette": 0.2376650779711856, "stability_ari": 0.643078684121799 }, "5": { "silhouette": 0.2428140350714042, "stability_ari": 0.6340822576911147 }, "6": { "silhouette": 0.21109162743434, "stability_ari": 0.5321288091899347 }, "7": { "silhouette": 0.19181986052036623, "stability_ari": 0.4214904757813814 } } chosen 2
+             df  fields_by_t8  end_noncs_share  end_rare_fields  end_majority_share    n
+cluster                                                                                 
+0.0      1649.0           0.0             0.18             2.49                0.06  131
+1.0       881.5           1.0             0.35             3.15                0.12   36
+cluster 0 ['Inductive bias', 'OpenAI', 'Rectified linear unit', 'Variational autoencoder', 'Pooling layer', 'Model compression', 'Inception (deep learning architecture)', 'Text-to-image model', 'Conversational user interface', 'Layer (deep learning)', 'TensorFlow', 'Proximal policy optimization', 'Generative adversarial network', 'VGGNet']
+cluster 1 ['Confusion matrix', 'Trustworthy AI', 'AI art', 'Human-in-the-loop', 'LightGBM', 'Algorithmic bias', 'Grey Wolf Optimization', 'Quantum neural network', 'EfficientNet', 'Kaggle', 'Fairness (machine learning)', 'Automatic differentiation', 'Temporal convolutional network', 'Gradient boosting']
+Early breadth AUROC, frequency only: 0.927 +/- 0.038 (n=161, cut=1.0)
+Early breadth AUROC, network and field features: 0.957 +/- 0.022 (n=161, cut=1.0)
+
+Top by end non-CS share:
+                              name    df takeoff  end_noncs_share  fields_entered
+           Neuromorphic computing  4993  2014Q1             0.63               3
+Ethics of artificial intelligence  1335  2020Q1             0.56               6
+                           VGGNet  1832  2017Q3             0.45               2
+                          ChatGPT  8821  2023Q1             0.44              14
+                         LightGBM  1094  2019Q3             0.42               5
+                           Kaggle  2309  2019Q2             0.42               9
+                            U-Net  3355  2018Q4             0.42               8
+                Gradient boosting  5900  2017Q4             0.41              17
+                          XGBoost  5265  2019Q2             0.40              15
+                          AlexNet  1979  2016Q2             0.39               5
+                 Algorithmic bias  1476  2018Q3             0.37               4
+                  Synthetic media  2579  2023Q2             0.36              11
+                    Random forest 26110  2014Q2             0.36              19
+                           OpenAI  2783  2019Q3             0.35               9
+                        MobileNet  1092  2018Q3             0.35               3
+
+Lowest:
+                           name    df takeoff  end_noncs_share  fields_entered
+                    PASCAL VOC  1186  2014Q2             0.01               0
+    Neural machine translation  4816  2016Q2             0.04               2
+  Adversarial machine learning 12595  2017Q4             0.08               8
+                         GloVe  1075  2016Q2             0.08               2
+            Federated learning 12142  2020Q2             0.09              11
+     Visual question answering  1123  2016Q2             0.09               0
+         Vision–language model  1001  2022Q2             0.09               3
+     Catastrophic interference  2818  2018Q2             0.10               4
+        Knowledge distillation  5110  2019Q2             0.12               7
+      Quantum machine learning  1949  2018Q3             0.12               4
+                         GPT-2  1025  2019Q3             0.12               0
+Retrieval-augmented generation  1596  2024Q1             0.12               6
+                      CIFAR-10  6303  2016Q3             0.12               4
+            Zero-shot learning  7914  2019Q1             0.12              10
+               Graph embedding  2812  2016Q3             0.12               2

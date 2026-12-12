@@ -1,0 +1,22 @@
+,field_name,concepts_bursting,median_lag_from_takeoff,median_lag_from_cs_burst,net_precedence,uptake_median_lag
+25,Materials Science,8,6.5,1.0,0,15.5
+13,"Biochemistry, Genetics and Molecular Biology",58,11.0,2.5,1,6.0
+17,Computer Science,165,12.0,0.0,12,
+14,"Business, Management and Accounting",19,12.0,3.0,0,12.0
+27,Medicine,59,13.0,3.0,-1,7.0
+19,Earth and Planetary Sciences,21,15.0,5.0,-1,17.0
+20,"Economics, Econometrics and Finance",8,15.5,5.5,0,17.0
+18,Decision Sciences,65,16.0,3.0,0,7.0
+28,Neuroscience,45,17.0,6.0,-1,14.0
+22,Engineering,108,18.0,3.0,5,11.0
+33,Social Sciences,66,18.5,5.0,-1,5.0
+31,Physics and Astronomy,49,19.0,3.0,1,12.5
+32,Psychology,49,19.0,4.0,0,10.5
+36,Health Professions,31,23.0,9.0,-13,14.5
+23,Environmental Science,24,23.0,6.0,-1,14.0
+26,Mathematics,21,25.0,4.0,1,12.0
+12,Arts and Humanities,13,25.0,8.0,-1,18.0
+16,Chemistry,1,30.0,10.0,0,31.0
+11,Agricultural and Biological Sciences,6,36.0,7.5,0,17.0
+21,Energy,11,45.0,12.0,-1,18.5
+35,Dentistry,4,45.0,4.5,0,15.5

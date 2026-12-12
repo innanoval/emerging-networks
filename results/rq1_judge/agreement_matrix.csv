@@ -1,0 +1,163 @@
+task,row,col,n,agree,kappa
+names,gemma4,gemma4,153,1.0,1.0
+names,gemma4,gpt-oss,120,0.97,0.95
+names,gemma4,llama3,71,0.93,0.86
+names,gemma4,qwen2.5,137,0.88,0.77
+names,gemma4,Kleinberg s=5.7,44,0.89,0.76
+names,gemma4,Kleinberg s=2,153,0.71,0.43
+names,gemma4,MACD 24/48/12,153,0.56,0.12
+names,gemma4,Total papers,153,0.5,-0.01
+names,gemma4,Recency (take-off year),126,0.84,0.68
+names,gpt-oss,gemma4,120,0.97,0.95
+names,gpt-oss,gpt-oss,151,1.0,1.0
+names,gpt-oss,llama3,70,0.83,0.66
+names,gpt-oss,qwen2.5,130,0.88,0.77
+names,gpt-oss,Kleinberg s=5.7,52,0.87,0.73
+names,gpt-oss,Kleinberg s=2,150,0.7,0.4
+names,gpt-oss,MACD 24/48/12,151,0.52,0.05
+names,gpt-oss,Total papers,151,0.48,-0.04
+names,gpt-oss,Recency (take-off year),126,0.87,0.73
+names,llama3,gemma4,71,0.93,0.86
+names,llama3,gpt-oss,70,0.83,0.66
+names,llama3,llama3,87,1.0,1.0
+names,llama3,qwen2.5,75,0.92,0.84
+names,llama3,Kleinberg s=5.7,32,0.84,0.69
+names,llama3,Kleinberg s=2,87,0.74,0.47
+names,llama3,MACD 24/48/12,87,0.69,0.38
+names,llama3,Total papers,87,0.67,0.33
+names,llama3,Recency (take-off year),75,0.73,0.47
+names,qwen2.5,gemma4,137,0.88,0.77
+names,qwen2.5,gpt-oss,130,0.88,0.77
+names,qwen2.5,llama3,75,0.92,0.84
+names,qwen2.5,qwen2.5,165,1.0,1.0
+names,qwen2.5,Kleinberg s=5.7,54,0.85,0.69
+names,qwen2.5,Kleinberg s=2,165,0.74,0.48
+names,qwen2.5,MACD 24/48/12,165,0.6,0.2
+names,qwen2.5,Total papers,165,0.54,0.09
+names,qwen2.5,Recency (take-off year),137,0.85,0.69
+names,Kleinberg s=5.7,gemma4,44,0.89,0.76
+names,Kleinberg s=5.7,gpt-oss,52,0.87,0.73
+names,Kleinberg s=5.7,llama3,32,0.84,0.69
+names,Kleinberg s=5.7,qwen2.5,54,0.85,0.69
+names,Kleinberg s=5.7,Kleinberg s=5.7,63,1.0,1.0
+names,Kleinberg s=5.7,Kleinberg s=2,62,0.85,0.7
+names,Kleinberg s=5.7,MACD 24/48/12,63,0.54,0.06
+names,Kleinberg s=5.7,Total papers,63,0.54,0.06
+names,Kleinberg s=5.7,Recency (take-off year),61,0.92,0.83
+names,Kleinberg s=2,gemma4,153,0.71,0.43
+names,Kleinberg s=2,gpt-oss,150,0.7,0.4
+names,Kleinberg s=2,llama3,87,0.74,0.47
+names,Kleinberg s=2,qwen2.5,165,0.74,0.48
+names,Kleinberg s=2,Kleinberg s=5.7,62,0.85,0.7
+names,Kleinberg s=2,Kleinberg s=2,198,1.0,1.0
+names,Kleinberg s=2,MACD 24/48/12,198,0.78,0.56
+names,Kleinberg s=2,Total papers,198,0.72,0.44
+names,Kleinberg s=2,Recency (take-off year),166,0.78,0.57
+names,MACD 24/48/12,gemma4,153,0.56,0.12
+names,MACD 24/48/12,gpt-oss,151,0.52,0.05
+names,MACD 24/48/12,llama3,87,0.69,0.38
+names,MACD 24/48/12,qwen2.5,165,0.6,0.2
+names,MACD 24/48/12,Kleinberg s=5.7,63,0.54,0.06
+names,MACD 24/48/12,Kleinberg s=2,198,0.78,0.56
+names,MACD 24/48/12,MACD 24/48/12,199,1.0,1.0
+names,MACD 24/48/12,Total papers,199,0.9,0.8
+names,MACD 24/48/12,Recency (take-off year),166,0.59,0.18
+names,Total papers,gemma4,153,0.5,-0.01
+names,Total papers,gpt-oss,151,0.48,-0.04
+names,Total papers,llama3,87,0.67,0.33
+names,Total papers,qwen2.5,165,0.54,0.09
+names,Total papers,Kleinberg s=5.7,63,0.54,0.06
+names,Total papers,Kleinberg s=2,198,0.72,0.44
+names,Total papers,MACD 24/48/12,199,0.9,0.8
+names,Total papers,Total papers,199,1.0,1.0
+names,Total papers,Recency (take-off year),166,0.51,0.01
+names,Recency (take-off year),gemma4,126,0.84,0.68
+names,Recency (take-off year),gpt-oss,126,0.87,0.73
+names,Recency (take-off year),llama3,75,0.73,0.47
+names,Recency (take-off year),qwen2.5,137,0.85,0.69
+names,Recency (take-off year),Kleinberg s=5.7,61,0.92,0.83
+names,Recency (take-off year),Kleinberg s=2,166,0.78,0.57
+names,Recency (take-off year),MACD 24/48/12,166,0.59,0.18
+names,Recency (take-off year),Total papers,166,0.51,0.01
+names,Recency (take-off year),Recency (take-off year),166,1.0,1.0
+series,gemma4,gemma4,151,1.0,1.0
+series,gemma4,gpt-oss,125,0.96,0.92
+series,gemma4,llama3,107,0.94,0.89
+series,gemma4,qwen2.5,126,0.88,0.76
+series,gemma4,Kleinberg s=5.7,57,0.93,0.86
+series,gemma4,Kleinberg s=2,150,0.85,0.69
+series,gemma4,MACD 24/48/12,151,0.62,0.25
+series,gemma4,Total papers,151,0.54,0.08
+series,gemma4,Recency (take-off year),131,0.93,0.86
+series,gpt-oss,gemma4,125,0.96,0.92
+series,gpt-oss,gpt-oss,154,1.0,1.0
+series,gpt-oss,llama3,112,0.92,0.84
+series,gpt-oss,qwen2.5,133,0.84,0.68
+series,gpt-oss,Kleinberg s=5.7,57,0.89,0.79
+series,gpt-oss,Kleinberg s=2,153,0.81,0.62
+series,gpt-oss,MACD 24/48/12,154,0.63,0.27
+series,gpt-oss,Total papers,154,0.56,0.16
+series,gpt-oss,Recency (take-off year),131,0.85,0.71
+series,llama3,gemma4,107,0.94,0.89
+series,llama3,gpt-oss,112,0.92,0.84
+series,llama3,llama3,134,1.0,1.0
+series,llama3,qwen2.5,123,0.97,0.93
+series,llama3,Kleinberg s=5.7,52,0.9,0.8
+series,llama3,Kleinberg s=2,134,0.95,0.9
+series,llama3,MACD 24/48/12,134,0.81,0.61
+series,llama3,Total papers,134,0.72,0.45
+series,llama3,Recency (take-off year),110,0.92,0.84
+series,qwen2.5,gemma4,126,0.88,0.76
+series,qwen2.5,gpt-oss,133,0.84,0.68
+series,qwen2.5,llama3,123,0.97,0.93
+series,qwen2.5,qwen2.5,165,1.0,1.0
+series,qwen2.5,Kleinberg s=5.7,56,0.89,0.78
+series,qwen2.5,Kleinberg s=2,165,0.93,0.85
+series,qwen2.5,MACD 24/48/12,165,0.84,0.68
+series,qwen2.5,Total papers,165,0.75,0.49
+series,qwen2.5,Recency (take-off year),141,0.84,0.69
+series,Kleinberg s=5.7,gemma4,57,0.93,0.86
+series,Kleinberg s=5.7,gpt-oss,57,0.89,0.79
+series,Kleinberg s=5.7,llama3,52,0.9,0.8
+series,Kleinberg s=5.7,qwen2.5,56,0.89,0.78
+series,Kleinberg s=5.7,Kleinberg s=5.7,63,1.0,1.0
+series,Kleinberg s=5.7,Kleinberg s=2,62,0.85,0.7
+series,Kleinberg s=5.7,MACD 24/48/12,63,0.54,0.06
+series,Kleinberg s=5.7,Total papers,63,0.54,0.06
+series,Kleinberg s=5.7,Recency (take-off year),61,0.92,0.83
+series,Kleinberg s=2,gemma4,150,0.85,0.69
+series,Kleinberg s=2,gpt-oss,153,0.81,0.62
+series,Kleinberg s=2,llama3,134,0.95,0.9
+series,Kleinberg s=2,qwen2.5,165,0.93,0.85
+series,Kleinberg s=2,Kleinberg s=5.7,62,0.85,0.7
+series,Kleinberg s=2,Kleinberg s=2,198,1.0,1.0
+series,Kleinberg s=2,MACD 24/48/12,198,0.78,0.56
+series,Kleinberg s=2,Total papers,198,0.72,0.44
+series,Kleinberg s=2,Recency (take-off year),166,0.78,0.57
+series,MACD 24/48/12,gemma4,151,0.62,0.25
+series,MACD 24/48/12,gpt-oss,154,0.63,0.27
+series,MACD 24/48/12,llama3,134,0.81,0.61
+series,MACD 24/48/12,qwen2.5,165,0.84,0.68
+series,MACD 24/48/12,Kleinberg s=5.7,63,0.54,0.06
+series,MACD 24/48/12,Kleinberg s=2,198,0.78,0.56
+series,MACD 24/48/12,MACD 24/48/12,199,1.0,1.0
+series,MACD 24/48/12,Total papers,199,0.9,0.8
+series,MACD 24/48/12,Recency (take-off year),166,0.59,0.18
+series,Total papers,gemma4,151,0.54,0.08
+series,Total papers,gpt-oss,154,0.56,0.16
+series,Total papers,llama3,134,0.72,0.45
+series,Total papers,qwen2.5,165,0.75,0.49
+series,Total papers,Kleinberg s=5.7,63,0.54,0.06
+series,Total papers,Kleinberg s=2,198,0.72,0.44
+series,Total papers,MACD 24/48/12,199,0.9,0.8
+series,Total papers,Total papers,199,1.0,1.0
+series,Total papers,Recency (take-off year),166,0.51,0.01
+series,Recency (take-off year),gemma4,131,0.93,0.86
+series,Recency (take-off year),gpt-oss,131,0.85,0.71
+series,Recency (take-off year),llama3,110,0.92,0.84
+series,Recency (take-off year),qwen2.5,141,0.84,0.69
+series,Recency (take-off year),Kleinberg s=5.7,61,0.92,0.83
+series,Recency (take-off year),Kleinberg s=2,166,0.78,0.57
+series,Recency (take-off year),MACD 24/48/12,166,0.59,0.18
+series,Recency (take-off year),Total papers,166,0.51,0.01
+series,Recency (take-off year),Recency (take-off year),166,1.0,1.0

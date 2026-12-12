@@ -1,0 +1,10 @@
+{
+ "subfield_mode": "primary",
+ "subfield_table": "concept_subfield_quarter",
+ "count_column": "n",
+ "corpus": "main",
+ "scope_denominator": "global: sum of all vetted concept series per quarter (the overall scope's denominator)",
+ "burst_denom": "global",
+ "min_df": 10,
+ "subfield_pairs_scored": 174315
+}

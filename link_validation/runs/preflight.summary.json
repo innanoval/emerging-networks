@@ -1,0 +1,153 @@
+{
+ "phase": "preflight",
+ "complete": true,
+ "planned": 80,
+ "terminal": 80,
+ "by_status": {
+  "ok": 80
+ },
+ "n_incomplete": 0,
+ "incomplete": [],
+ "per_model": {
+  "typesafe/jev-1.14": {
+   "planned": 10,
+   "incomplete": 0,
+   "ok": 10,
+   "refusal": 0,
+   "error_final": 0,
+   "stopped_model": 0,
+   "snapshots": {
+    "typesafe/jev-1.14-20261014": 10
+   },
+   "providers": {
+    "TypeSafe": 10
+   },
+   "snapshot_missing": 0,
+   "provider_missing": 0
+  },
+  "openai/gpt-6-luna-decisions": {
+   "planned": 10,
+   "incomplete": 0,
+   "ok": 10,
+   "refusal": 0,
+   "error_final": 0,
+   "stopped_model": 0,
+   "snapshots": {
+    "openai/gpt-6-luna-decisions-20261006": 10
+   },
+   "providers": {
+    "OpenAI": 10
+   },
+   "snapshot_missing": 0,
+   "provider_missing": 0
+  },
+  "google/gemini-decision-1": {
+   "planned": 10,
+   "incomplete": 0,
+   "ok": 10,
+   "refusal": 0,
+   "error_final": 0,
+   "stopped_model": 0,
+   "snapshots": {
+    "google/gemini-decision-1-20261111": 10
+   },
+   "providers": {
+    "Google AI Studio": 10
+   },
+   "snapshot_missing": 0,
+   "provider_missing": 0
+  },
+  "microsoft/microsoft-decision-1.1": {
+   "planned": 10,
+   "incomplete": 0,
+   "ok": 10,
+   "refusal": 0,
+   "error_final": 0,
+   "stopped_model": 0,
+   "snapshots": {
+    "microsoft/microsoft-decision-1.1-20261117": 10
+   },
+   "providers": {
+    "Azure": 10
+   },
+   "snapshot_missing": 0,
+   "provider_missing": 0
+  },
+  "liquid/d1.3-ultra": {
+   "planned": 10,
+   "incomplete": 0,
+   "ok": 10,
+   "refusal": 0,
+   "error_final": 0,
+   "stopped_model": 0,
+   "snapshots": {
+    "liquid/d1.3-ultra-20261130": 10
+   },
+   "providers": {
+    "Liquid": 10
+   },
+   "snapshot_missing": 0,
+   "provider_missing": 0
+  },
+  "perplexity/pplx-decider-v1.2": {
+   "planned": 10,
+   "incomplete": 0,
+   "ok": 10,
+   "refusal": 0,
+   "error_final": 0,
+   "stopped_model": 0,
+   "snapshots": {
+    "perplexity/pplx-decider-v1.2-20261016": 10
+   },
+   "providers": {
+    "Perplexity": 10
+   },
+   "snapshot_missing": 0,
+   "provider_missing": 0
+  },
+  "baseten/bison-1": {
+   "planned": 10,
+   "incomplete": 0,
+   "ok": 10,
+   "refusal": 0,
+   "error_final": 0,
+   "stopped_model": 0,
+   "snapshots": {
+    "baseten/bison-1-20261120": 10
+   },
+   "providers": {
+    "BaseTen": 10
+   },
+   "snapshot_missing": 0,
+   "provider_missing": 0
+  },
+  "cloudflare/clef": {
+   "planned": 10,
+   "incomplete": 0,
+   "ok": 10,
+   "refusal": 0,
+   "error_final": 0,
+   "stopped_model": 0,
+   "snapshots": {
+    "cloudflare/clef": 10
+   },
+   "providers": {
+    "DeepInfra": 10
+   },
+   "snapshot_missing": 0,
+   "provider_missing": 0
+  }
+ },
+ "drift": {},
+ "spend_phase": 0.009111880000000001,
+ "spend_proven": 0.006154830000000001,
+ "spend_reserved_kept": 0.0029570499999999997,
+ "attempts": 91,
+ "attempts_cost_unproven": 11,
+ "warnings": [],
+ "stop_reason": null,
+ "session_spend": 0.009111880000000001,
+ "stopped_models": {},
+ "server_usage_delta": 0.0024610179999999815,
+ "server_minus_journal": -0.0066508620000000195
+}

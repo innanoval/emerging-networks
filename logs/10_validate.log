@@ -1,0 +1,77 @@
+AI concepts 347 flagged 67 excluded links 1103925 of 2887903
+count    346.000
+mean       0.772
+std        0.331
+min        0.000
+25%        0.630
+50%        0.970
+75%        1.000
+max        1.000
+                                               name      n  support  worst_year_support
+                                   Machine learning 786725     0.27                0.14
+                            Artificial intelligence 226711     0.38                0.17
+                                      Deep learning 165928     0.75                0.43
+                                    Computer vision 122478     0.18                0.10
+                               Large language model  60698     0.55                0.00
+                                 Image segmentation  30463     0.34                0.29
+                                Feature engineering  29799     0.15                0.02
+                                   Object detection  17354     0.66                0.44
+                                   Feature learning  16237     0.22                0.16
+                       Adversarial machine learning  15270     0.05                0.04
+                           Self-supervised learning  14454     0.38                0.34
+                Explainable artificial intelligence  13897     0.24                0.14
+                           Named-entity recognition  11526     0.39                0.21
+                                  Ensemble learning  10785     0.54                0.39
+                        Natural language generation   8981     0.28                0.17
+                                  Few-shot learning   8572     0.52                0.44
+                                 Zero-shot learning   7961     0.26                0.16
+                                     MNIST database   7529     0.03                0.02
+                                   Self-driving car   7140     0.17                0.12
+                            Residual neural network   6668     0.09                0.08
+                                Multimodal learning   6594     0.11                0.08
+                                 Prompt engineering   5497     0.23                0.08
+                        Hyperparameter optimization   5407     0.38                0.37
+                               Incremental learning   5096     0.59                0.47
+                             Neuromorphic computing   4794     0.49                0.38
+                       Variational Bayesian methods   4463     0.01                0.00
+                                            Seq2seq   4420     0.32                0.16
+                          Catastrophic interference   3657     0.03                0.01
+                              Rectified linear unit   3633     0.21                0.17
+                            Relationship extraction   3442     0.14                0.07
+                                   Softmax function   3337     0.15                0.10
+                                     C4.5 algorithm   3259     0.25                0.18
+                                  Virtual assistant   3227     0.47                0.45
+                             Mel-frequency cepstrum   2997     0.05                0.02
+                                     Software agent   2970     0.54                0.13
+                                 Bag-of-words model   2631     0.14                0.07
+                                Similarity learning   2627     0.16                0.12
+                                    Synthetic media   2392     0.03                0.02
+                             Policy gradient method   2018     0.32                0.21
+                                             VGGNet   1855     0.19                0.15
+                                Language technology   1810     0.33                0.08
+                                 3D pose estimation   1458     0.07                0.05
+                    Transduction (machine learning)   1359     0.04                0.03
+              List of metaphor-based metaheuristics   1297     0.00                0.00
+                 Generative pre-trained transformer   1288     0.25                0.27
+         Region Based Convolutional Neural Networks   1219     0.01                0.00
+                        Flow-based generative model   1110     0.04                0.01
+                                Text-to-image model   1093     0.18                0.11
+                         Sparse dictionary learning   1010     0.06                0.01
+                  Ethics of artificial intelligence   1010     0.06                0.04
+                                     Hebbian theory    902     0.01                0.00
+                    Universal approximation theorem    840     0.21                0.26
+         Reinforcement learning from human feedback    756     0.43                0.48
+                                         Okapi BM25    750     0.09                0.02
+            Probably approximately correct learning    737     0.05                0.05
+        T-distributed stochastic neighbor embedding    724     0.36                0.32
+                              Neural style transfer    723     0.16                0.08
+Conference on Neural Information Processing Systems    699     0.09                0.05
+                             Siamese neural network    670     0.28                0.21
+              Artificial intelligence in healthcare    595     0.23                0.18
+                        Outline of machine learning    580     0.00                0.00
+     List of datasets for machine-learning research    526     0.00                0.00
+                        Artificial Intelligence Act    525     0.36                0.29
+                                    Google DeepMind    511     0.14                0.05
+                                  Neuro-symbolic AI    510     0.14                0.15
+                                             AI art    483     0.06                0.04
+            Applications of artificial intelligence    350     0.28                0.21

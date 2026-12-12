@@ -1,0 +1,65 @@
+{
+ "ngram_rows_1702": 21609,
+ "ai_concepts": 316,
+ "ai_in_1702": 316,
+ "linked": 163,
+ "linked_share": 0.52,
+ "series_spearman_median": 0.8,
+ "series_spearman_q25_q75": [
+  0.71,
+  0.88
+ ],
+ "score_spearman_macd": 0.72,
+ "top20_overlap_macd": 16,
+ "score_spearman_kl57": 0.68,
+ "top20_overlap_kl57": 14,
+ "score_spearman_kl2": 0.59,
+ "top20_overlap_kl2": 14,
+ "kl57_burst": {
+  "both": 14,
+  "concept_only": 6,
+  "ngram_only": 7,
+  "neither": 136,
+  "onset_diff_median_q": 0.5,
+  "onset_within_4q": 1.0,
+  "ngram_earlier": 2,
+  "same": 5,
+  "ngram_later": 7
+ },
+ "kl2_burst": {
+  "both": 120,
+  "concept_only": 28,
+  "ngram_only": 6,
+  "neither": 9,
+  "onset_diff_median_q": 1.0,
+  "onset_within_4q": 0.61,
+  "ngram_earlier": 40,
+  "same": 17,
+  "ngram_later": 63
+ },
+ "top_ngrams_categories": {
+  "no concept": 40,
+  "AI concept": 5,
+  "other Wikipedia concept": 5
+ },
+ "top_ngrams_manual": {
+  "AI term": 22,
+  "writing style": 14,
+  "metadata or noise": 13,
+  "other": 1
+ },
+ "top_ngrams_manual_concepts": {
+  "Large language model": 10,
+  "Prompt engineering": 3,
+  "Retrieval-augmented generation": 3,
+  "Artificial intelligence": 1,
+  "ChatGPT": 1,
+  "Generative pre-trained transformer": 1,
+  "Generative artificial intelligence": 1,
+  "Llama (language model)": 1,
+  "Diffusion model": 1
+ },
+ "top_ngrams_uncoded": [],
+ "top_concepts_ai": 28,
+ "top_ngrams_distinct_ai_concepts": 4
+}

@@ -1,0 +1,317 @@
+concept,name,n_links,n_sampled,n,correct,wrong,unresolved,no_input,error_rate,p_value,p_bh,p_rank,flag
+http://en.wikipedia.org/wiki/Types_of_artificial_neural_networks,Types of artificial neural networks,535,30,30,0,30,0,0,1.0,1.000000000000003e-30,3.1600000000000095e-28,1,True
+http://en.wikipedia.org/wiki/AI_art,AI art,453,30,30,1,29,0,0,0.9666666666666667,2.7100000000000086e-28,2.8545333333333423e-26,2,True
+http://en.wikipedia.org/wiki/Knowledge_Graph_(Google),Knowledge Graph (Google),2113,30,30,0,29,1,0,0.9666666666666667,2.7100000000000086e-28,2.8545333333333423e-26,3,True
+http://en.wikipedia.org/wiki/Synthetic_media,Synthetic media,2209,30,30,4,26,0,0,0.8666666666666667,1.8279945100000054e-22,1.4441156629000044e-20,4,True
+http://en.wikipedia.org/wiki/Feature_engineering,Feature engineering,27631,30,30,7,23,0,0,0.7666666666666667,1.0061322306220027e-17,5.298963081275881e-16,5,True
+http://en.wikipedia.org/wiki/Similarity_learning,Similarity learning,2173,30,30,7,23,0,0,0.7666666666666667,1.0061322306220027e-17,5.298963081275881e-16,6,True
+http://en.wikipedia.org/wiki/3D_pose_estimation,3D pose estimation,1248,30,30,6,21,3,0,0.7,5.8048936010115095e-15,2.6204948255994817e-13,7,True
+http://en.wikipedia.org/wiki/Computer_vision,Computer vision,105271,30,30,10,20,0,0,0.6666666666666666,1.105653832308228e-13,3.4938661100940003e-12,8,True
+http://en.wikipedia.org/wiki/Frame_(artificial_intelligence),Frame (artificial intelligence),265,30,30,10,20,0,0,0.6666666666666666,1.105653832308228e-13,3.4938661100940003e-12,9,True
+http://en.wikipedia.org/wiki/Reasoning_model,Reasoning model,482,30,30,9,20,1,0,0.6666666666666666,1.105653832308228e-13,3.4938661100940003e-12,10,True
+http://en.wikipedia.org/wiki/AI_alignment,AI alignment,315,30,30,11,19,0,0,0.6333333333333333,1.824827940809553e-12,5.2422329935983516e-11,11,True
+http://en.wikipedia.org/wiki/Inpainting,Inpainting,575,30,30,12,18,0,0,0.6,2.6253069386306456e-11,6.381515327748338e-10,12,True
+http://en.wikipedia.org/wiki/Machine_learning,Machine learning,671205,30,30,12,18,0,0,0.6,2.6253069386306456e-11,6.381515327748338e-10,13,True
+http://en.wikipedia.org/wiki/GPT-3,GPT-3,2464,30,30,14,16,0,0,0.5333333333333333,3.6574708939273673e-09,6.420893347116934e-08,14,True
+http://en.wikipedia.org/wiki/Inception_(deep_learning_architecture),Inception (deep learning architecture),1288,30,30,14,16,0,0,0.5333333333333333,3.6574708939273673e-09,6.420893347116934e-08,15,True
+http://en.wikipedia.org/wiki/Self-supervised_learning,Self-supervised learning,11260,30,30,14,16,0,0,0.5333333333333333,3.6574708939273673e-09,6.420893347116934e-08,16,True
+http://en.wikipedia.org/wiki/Vanishing_gradient_problem,Vanishing gradient problem,503,30,30,14,16,0,0,0.5333333333333333,3.6574708939273673e-09,6.420893347116934e-08,17,True
+http://en.wikipedia.org/wiki/Visual_temporal_attention,Visual temporal attention,282,30,30,14,16,0,0,0.5333333333333333,3.6574708939273673e-09,6.420893347116934e-08,18,True
+http://en.wikipedia.org/wiki/Neural_style_transfer,Neural style transfer,548,30,30,16,14,0,0,0.4666666666666667,3.050659453862823e-07,4.8200419371032605e-06,19,True
+http://en.wikipedia.org/wiki/Prompt_engineering,Prompt engineering,4723,30,30,16,14,0,0,0.4666666666666667,3.050659453862823e-07,4.8200419371032605e-06,20,True
+http://en.wikipedia.org/wiki/Artificial_neuron,Artificial neuron,915,30,30,18,12,0,0,0.4,1.5284491786197416e-05,0.00021954088201992653,21,True
+http://en.wikipedia.org/wiki/Computational_linguistics,Computational linguistics,6156,30,30,18,12,0,0,0.4,1.5284491786197416e-05,0.00021954088201992653,22,True
+http://en.wikipedia.org/wiki/StarCraft_(video_game),StarCraft (video game),729,30,30,19,11,0,0,0.36666666666666664,8.907787382303543e-05,0.0011728586720032997,23,True
+http://en.wikipedia.org/wiki/Symbolic_artificial_intelligence,Symbolic artificial intelligence,354,30,30,19,11,0,0,0.36666666666666664,8.907787382303543e-05,0.0011728586720032997,24,True
+http://en.wikipedia.org/wiki/Algorithmic_bias,Algorithmic bias,854,30,30,20,10,0,0,0.3333333333333333,0.0004543551149053836,0.004950904010693145,25,True
+http://en.wikipedia.org/wiki/Artificial_intelligence,Artificial intelligence,205819,30,30,20,10,0,0,0.3333333333333333,0.0004543551149053836,0.004950904010693145,26,True
+http://en.wikipedia.org/wiki/Incremental_learning,Incremental learning,4167,30,30,20,10,0,0,0.3333333333333333,0.0004543551149053836,0.004950904010693145,27,True
+http://en.wikipedia.org/wiki/Natural_language_generation,Natural language generation,7060,30,30,20,10,0,0,0.3333333333333333,0.0004543551149053836,0.004950904010693145,28,True
+http://en.wikipedia.org/wiki/Object_detection,Object detection,14897,30,30,19,10,1,0,0.3333333333333333,0.0004543551149053836,0.004950904010693145,29,True
+http://en.wikipedia.org/wiki/Gradient_descent,Gradient descent,14133,30,30,21,9,0,0,0.3,0.002019829005258304,0.019341392898837094,30,True
+http://en.wikipedia.org/wiki/Meta-learning,Meta-learning,372,30,30,21,9,0,0,0.3,0.002019829005258304,0.019341392898837094,31,True
+http://en.wikipedia.org/wiki/Model-free_(reinforcement_learning),Model-free (reinforcement learning),629,30,30,21,9,0,0,0.3,0.002019829005258304,0.019341392898837094,32,True
+http://en.wikipedia.org/wiki/Sparse_dictionary_learning,Sparse dictionary learning,904,30,30,18,9,3,0,0.3,0.002019829005258304,0.019341392898837094,33,True
+http://en.wikipedia.org/wiki/Context_window,Context window,313,30,30,21,8,1,0,0.26666666666666666,0.00778361923792133,0.06832287997730944,34,True
+http://en.wikipedia.org/wiki/Google_Assistant,Google Assistant,623,30,30,22,8,0,0,0.26666666666666666,0.00778361923792133,0.06832287997730944,35,True
+http://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback,Reinforcement learning from human feedback,699,30,30,22,8,0,0,0.26666666666666666,0.00778361923792133,0.06832287997730944,36,True
+http://en.wikipedia.org/wiki/Explainable_artificial_intelligence,Explainable artificial intelligence,11844,30,30,23,7,0,0,0.23333333333333334,0.02582678866190993,0.21477013729377728,37,False
+http://en.wikipedia.org/wiki/Q-learning,Q-learning,4599,30,30,23,7,0,0,0.23333333333333334,0.02582678866190993,0.21477013729377728,38,False
+http://en.wikipedia.org/wiki/Bayesian_network,Bayesian network,13189,30,30,24,6,0,0,0.2,0.07319010839988,0.5506684346276686,39,False
+http://en.wikipedia.org/wiki/Multimodal_learning,Multimodal learning,5584,30,30,21,6,3,0,0.2,0.07319010839988,0.5506684346276686,40,False
+http://en.wikipedia.org/wiki/RCNN,RCNN,431,30,30,24,6,0,0,0.2,0.07319010839988,0.5506684346276686,41,False
+http://en.wikipedia.org/wiki/Text-to-image_model,Text-to-image model,951,30,30,24,6,0,0,0.2,0.07319010839988,0.5506684346276686,42,False
+http://en.wikipedia.org/wiki/3D_reconstruction,3D reconstruction,451,30,30,25,5,0,0,0.16666666666666666,0.17549487903389532,1.0,43,False
+http://en.wikipedia.org/wiki/Artificial_intelligence_in_video_games,Artificial intelligence in video games,655,30,30,25,5,0,0,0.16666666666666666,0.17549487903389532,1.0,44,False
+http://en.wikipedia.org/wiki/Deep_learning,Deep learning,142617,30,30,25,5,0,0,0.16666666666666666,0.17549487903389532,1.0,45,False
+http://en.wikipedia.org/wiki/Hidden_layer,Hidden layer,361,30,30,25,5,0,0,0.16666666666666666,0.17549487903389532,1.0,46,False
+http://en.wikipedia.org/wiki/Receptive_field,Receptive field,1989,30,30,25,5,0,0,0.16666666666666666,0.17549487903389532,1.0,47,False
+http://en.wikipedia.org/wiki/Transformer_(deep_learning),Transformer (deep learning),22316,30,30,25,5,0,0,0.16666666666666666,0.17549487903389532,1.0,48,False
+http://en.wikipedia.org/wiki/Diffusion_model,Diffusion model,3492,30,30,26,4,0,0,0.13333333333333333,0.3525608282081526,1.0,49,False
+http://en.wikipedia.org/wiki/Latent_space,Latent space,5809,30,30,26,4,0,0,0.13333333333333333,0.3525608282081526,1.0,50,False
+http://en.wikipedia.org/wiki/Linear_discriminant_analysis,Linear discriminant analysis,3601,30,30,26,4,0,0,0.13333333333333333,0.3525608282081526,1.0,51,False
+http://en.wikipedia.org/wiki/Neural_processing_unit,Neural processing unit,315,30,30,26,4,0,0,0.13333333333333333,0.3525608282081526,1.0,52,False
+http://en.wikipedia.org/wiki/Residual_neural_network,Residual neural network,5694,30,30,26,4,0,0,0.13333333333333333,0.3525608282081526,1.0,53,False
+http://en.wikipedia.org/wiki/Restricted_Boltzmann_machine,Restricted Boltzmann machine,1158,30,30,26,4,0,0,0.13333333333333333,0.3525608282081526,1.0,54,False
+http://en.wikipedia.org/wiki/Word_embedding,Word embedding,13507,30,30,26,4,0,0,0.13333333333333333,0.3525608282081526,1.0,55,False
+http://en.wikipedia.org/wiki/Adversarial_machine_learning,Adversarial machine learning,11831,30,30,27,3,0,0,0.1,0.5886487604404941,1.0,56,False
+http://en.wikipedia.org/wiki/Chatbot,Chatbot,11585,30,30,27,3,0,0,0.1,0.5886487604404941,1.0,57,False
+http://en.wikipedia.org/wiki/Distributional_semantics,Distributional semantics,659,30,30,27,3,0,0,0.1,0.5886487604404941,1.0,58,False
+http://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence,Ethics of artificial intelligence,897,30,30,26,3,1,0,0.1,0.5886487604404941,1.0,59,False
+http://en.wikipedia.org/wiki/Image_segmentation,Image segmentation,26219,30,30,27,3,0,0,0.1,0.5886487604404941,1.0,60,False
+http://en.wikipedia.org/wiki/Natural-language_user_interface,Natural-language user interface,383,30,30,27,3,0,0,0.1,0.5886487604404941,1.0,61,False
+http://en.wikipedia.org/wiki/Offline_learning,Offline learning,378,30,30,27,3,0,0,0.1,0.5886487604404941,1.0,62,False
+http://en.wikipedia.org/wiki/Reinforcement_learning,Reinforcement learning,46918,30,30,27,3,0,0,0.1,0.5886487604404941,1.0,63,False
+http://en.wikipedia.org/wiki/Scale-invariant_feature_transform,Scale-invariant feature transform,712,30,30,27,3,0,0,0.1,0.5886487604404941,1.0,64,False
+http://en.wikipedia.org/wiki/Virtual_assistant,Virtual assistant,2907,30,30,27,3,0,0,0.1,0.5886487604404941,1.0,65,False
+http://en.wikipedia.org/wiki/BERT_(language_model),BERT (language model),13810,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,66,False
+http://en.wikipedia.org/wiki/C4%2e5_algorithm,C4.5 algorithm,3137,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,67,False
+http://en.wikipedia.org/wiki/CIFAR-10,CIFAR-10,6173,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,68,False
+http://en.wikipedia.org/wiki/ChatGPT,ChatGPT,8561,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,69,False
+http://en.wikipedia.org/wiki/Convolutional_neural_network,Convolutional neural network,62571,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,70,False
+http://en.wikipedia.org/wiki/Generative_pre-trained_transformer,Generative pre-trained transformer,1112,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,71,False
+http://en.wikipedia.org/wiki/Hebbian_theory,Hebbian theory,719,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,72,False
+http://en.wikipedia.org/wiki/Hyperparameter_optimization,Hyperparameter optimization,4642,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,73,False
+http://en.wikipedia.org/wiki/Learning_rate,Learning rate,4582,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,74,False
+http://en.wikipedia.org/wiki/METEOR,METEOR,346,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,75,False
+http://en.wikipedia.org/wiki/Mel-frequency_cepstrum,Mel-frequency cepstrum,2800,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,76,False
+http://en.wikipedia.org/wiki/Multi-armed_bandit,Multi-armed bandit,2037,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,77,False
+http://en.wikipedia.org/wiki/N-gram,N-gram,6361,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,78,False
+http://en.wikipedia.org/wiki/Named-entity_recognition,Named-entity recognition,9884,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,79,False
+http://en.wikipedia.org/wiki/Natural_language_understanding,Natural language understanding,4315,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,80,False
+http://en.wikipedia.org/wiki/Recurrent_neural_network,Recurrent neural network,21544,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,81,False
+http://en.wikipedia.org/wiki/Saliency_map,Saliency map,704,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,82,False
+http://en.wikipedia.org/wiki/Speech_translation,Speech translation,636,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,83,False
+http://en.wikipedia.org/wiki/Spiking_neural_network,Spiking neural network,3224,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,84,False
+http://en.wikipedia.org/wiki/Stable_Diffusion,Stable Diffusion,474,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,85,False
+http://en.wikipedia.org/wiki/Stochastic_gradient_descent,Stochastic gradient descent,6066,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,86,False
+http://en.wikipedia.org/wiki/Universal_approximation_theorem,Universal approximation theorem,671,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,87,False
+http://en.wikipedia.org/wiki/Variational_Bayesian_methods,Variational Bayesian methods,3259,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,88,False
+http://en.wikipedia.org/wiki/Word2vec,Word2vec,3919,30,30,28,2,0,0,0.06666666666666667,0.8163049808073962,1.0,89,False
+http://en.wikipedia.org/wiki/Artificial_general_intelligence,Artificial general intelligence,925,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,90,False
+http://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare,Artificial intelligence in healthcare,540,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,91,False
+http://en.wikipedia.org/wiki/Autonomous_agent,Autonomous agent,1617,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,92,False
+http://en.wikipedia.org/wiki/Bag-of-words_model,Bag-of-words model,2298,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,93,False
+http://en.wikipedia.org/wiki/Boosting_(machine_learning),Boosting (machine learning),606,30,30,27,1,2,0,0.03333333333333333,0.9576088417247838,1.0,94,False
+http://en.wikipedia.org/wiki/Cognitive_computing,Cognitive computing,551,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,95,False
+http://en.wikipedia.org/wiki/Commonsense_reasoning,Commonsense reasoning,943,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,96,False
+http://en.wikipedia.org/wiki/Data_augmentation,Data augmentation,10512,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,97,False
+http://en.wikipedia.org/wiki/Embodied_agent,Embodied agent,588,30,30,28,1,1,0,0.03333333333333333,0.9576088417247838,1.0,98,False
+http://en.wikipedia.org/wiki/Ensemble_learning,Ensemble learning,9734,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,99,False
+http://en.wikipedia.org/wiki/Few-shot_learning,Few-shot learning,6720,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,100,False
+http://en.wikipedia.org/wiki/Flow-based_generative_model,Flow-based generative model,787,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,101,False
+http://en.wikipedia.org/wiki/Generative_adversarial_network,Generative adversarial network,11444,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,102,False
+http://en.wikipedia.org/wiki/Graph_embedding,Graph embedding,2681,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,103,False
+http://en.wikipedia.org/wiki/Hugging_Face,Hugging Face,325,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,104,False
+http://en.wikipedia.org/wiki/Inductive_bias,Inductive bias,1183,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,105,False
+http://en.wikipedia.org/wiki/Interpretability,Interpretability,1665,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,106,False
+http://en.wikipedia.org/wiki/Labeled_data,Labeled data,9481,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,107,False
+http://en.wikipedia.org/wiki/LoRA_(machine_learning),LoRA (machine learning),429,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,108,False
+http://en.wikipedia.org/wiki/Neural_network_(machine_learning),Neural network (machine learning),79350,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,109,False
+http://en.wikipedia.org/wiki/Neuromorphic_computing,Neuromorphic computing,4131,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,110,False
+http://en.wikipedia.org/wiki/One-shot_learning_(computer_vision),One-shot learning (computer vision),315,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,111,False
+http://en.wikipedia.org/wiki/Policy_gradient_method,Policy gradient method,1577,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,112,False
+http://en.wikipedia.org/wiki/Preference_learning,Preference learning,347,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,113,False
+http://en.wikipedia.org/wiki/Program_synthesis,Program synthesis,623,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,114,False
+http://en.wikipedia.org/wiki/Rectified_linear_unit,Rectified linear unit,2779,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,115,False
+http://en.wikipedia.org/wiki/Region_Based_Convolutional_Neural_Networks,Region Based Convolutional Neural Networks,1046,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,116,False
+http://en.wikipedia.org/wiki/Software_agent,Software agent,2696,30,30,28,1,1,0,0.03333333333333333,0.9576088417247838,1.0,117,False
+http://en.wikipedia.org/wiki/StarCraft_II%3a_Wings_of_Liberty,StarCraft II: Wings of Liberty,311,30,30,26,1,3,0,0.03333333333333333,0.9576088417247838,1.0,118,False
+http://en.wikipedia.org/wiki/Vision_transformer,Vision transformer,3078,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,119,False
+http://en.wikipedia.org/wiki/WaveNet,WaveNet,275,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,120,False
+http://en.wikipedia.org/wiki/Weka_(software),Weka (software),469,30,30,29,1,0,0,0.03333333333333333,0.9576088417247838,1.0,121,False
+http://en.wikipedia.org/wiki/AI_agent,AI agent,787,30,30,30,0,0,0,0.0,1.0,1.0,122,False
+http://en.wikipedia.org/wiki/Abstract_Meaning_Representation,Abstract Meaning Representation,278,30,30,30,0,0,0,0.0,1.0,1.0,123,False
+http://en.wikipedia.org/wiki/Acoustic_model,Acoustic model,1562,30,30,30,0,0,0,0.0,1.0,1.0,124,False
+http://en.wikipedia.org/wiki/Activation_function,Activation function,7108,30,30,30,0,0,0,0.0,1.0,1.0,125,False
+http://en.wikipedia.org/wiki/AlexNet,AlexNet,1977,30,30,30,0,0,0,0.0,1.0,1.0,126,False
+http://en.wikipedia.org/wiki/AlphaGo,AlphaGo,294,30,30,30,0,0,0,0.0,1.0,1.0,127,False
+http://en.wikipedia.org/wiki/Amazon_Alexa,Amazon Alexa,589,30,30,30,0,0,0,0.0,1.0,1.0,128,False
+http://en.wikipedia.org/wiki/Anomaly_detection,Anomaly detection,24553,30,30,30,0,0,0,0.0,1.0,1.0,129,False
+http://en.wikipedia.org/wiki/Answer_set_programming,Answer set programming,1652,30,30,30,0,0,0,0.0,1.0,1.0,130,False
+http://en.wikipedia.org/wiki/Approximate_inference,Approximate inference,912,30,30,30,0,0,0,0.0,1.0,1.0,131,False
+http://en.wikipedia.org/wiki/Apriori_algorithm,Apriori algorithm,1351,30,30,30,0,0,0,0.0,1.0,1.0,132,False
+http://en.wikipedia.org/wiki/Argument_mining,Argument mining,257,30,30,30,0,0,0,0.0,1.0,1.0,133,False
+http://en.wikipedia.org/wiki/Artificial_Intelligence_Act,Artificial Intelligence Act,466,30,30,30,0,0,0,0.0,1.0,1.0,134,False
+http://en.wikipedia.org/wiki/Artificial_bee_colony_algorithm,Artificial bee colony algorithm,710,30,30,30,0,0,0,0.0,1.0,1.0,135,False
+http://en.wikipedia.org/wiki/Attention_(machine_learning),Attention (machine learning),18258,30,30,30,0,0,0,0.0,1.0,1.0,136,False
+http://en.wikipedia.org/wiki/Autoencoder,Autoencoder,15829,30,30,30,0,0,0,0.0,1.0,1.0,137,False
+http://en.wikipedia.org/wiki/Automated_decision-making,Automated decision-making,464,30,30,30,0,0,0,0.0,1.0,1.0,138,False
+http://en.wikipedia.org/wiki/Automated_machine_learning,Automated machine learning,1478,30,30,30,0,0,0,0.0,1.0,1.0,139,False
+http://en.wikipedia.org/wiki/Automatic_differentiation,Automatic differentiation,664,30,30,30,0,0,0,0.0,1.0,1.0,140,False
+http://en.wikipedia.org/wiki/Batch_normalization,Batch normalization,1384,30,30,30,0,0,0,0.0,1.0,1.0,141,False
+http://en.wikipedia.org/wiki/Bayesian_optimization,Bayesian optimization,3186,30,30,30,0,0,0,0.0,1.0,1.0,142,False
+http://en.wikipedia.org/wiki/Beam_search,Beam search,850,30,30,30,0,0,0,0.0,1.0,1.0,143,False
+http://en.wikipedia.org/wiki/Binary_classification,Binary classification,7186,30,30,30,0,0,0,0.0,1.0,1.0,144,False
+http://en.wikipedia.org/wiki/Boltzmann_machine,Boltzmann machine,1610,30,30,30,0,0,0,0.0,1.0,1.0,145,False
+http://en.wikipedia.org/wiki/CMA-ES,CMA-ES,675,30,30,30,0,0,0,0.0,1.0,1.0,146,False
+http://en.wikipedia.org/wiki/CatBoost,CatBoost,670,30,30,30,0,0,0,0.0,1.0,1.0,147,False
+http://en.wikipedia.org/wiki/Catastrophic_interference,Catastrophic interference,2787,30,30,30,0,0,0,0.0,1.0,1.0,148,False
+http://en.wikipedia.org/wiki/Commonsense_knowledge_(artificial_intelligence),Commonsense knowledge (artificial intelligence),1048,30,30,30,0,0,0,0.0,1.0,1.0,149,False
+http://en.wikipedia.org/wiki/Conformal_prediction,Conformal prediction,571,30,30,30,0,0,0,0.0,1.0,1.0,150,False
+http://en.wikipedia.org/wiki/Confusion_matrix,Confusion matrix,2764,30,30,30,0,0,0,0.0,1.0,1.0,151,False
+http://en.wikipedia.org/wiki/Connectionist_temporal_classification,Connectionist temporal classification,649,30,30,30,0,0,0,0.0,1.0,1.0,152,False
+http://en.wikipedia.org/wiki/Consensus_clustering,Consensus clustering,281,30,30,30,0,0,0,0.0,1.0,1.0,153,False
+http://en.wikipedia.org/wiki/Conversational_user_interface,Conversational user interface,331,30,30,30,0,0,0,0.0,1.0,1.0,154,False
+http://en.wikipedia.org/wiki/Coreference,Coreference,1978,30,30,30,0,0,0,0.0,1.0,1.0,155,False
+http://en.wikipedia.org/wiki/Cortana_(virtual_assistant),Cortana (virtual assistant),290,30,30,30,0,0,0,0.0,1.0,1.0,156,False
+http://en.wikipedia.org/wiki/Cross-modal_retrieval,Cross-modal retrieval,404,30,30,30,0,0,0,0.0,1.0,1.0,157,False
+http://en.wikipedia.org/wiki/Data_annotation,Data annotation,488,30,30,30,0,0,0,0.0,1.0,1.0,158,False
+http://en.wikipedia.org/wiki/Decision_boundary,Decision boundary,1318,30,30,30,0,0,0,0.0,1.0,1.0,159,False
+http://en.wikipedia.org/wiki/Deep_reinforcement_learning,Deep reinforcement learning,6656,30,30,30,0,0,0,0.0,1.0,1.0,160,False
+http://en.wikipedia.org/wiki/Defuzzification,Defuzzification,922,30,30,30,0,0,0,0.0,1.0,1.0,161,False
+http://en.wikipedia.org/wiki/Differential_evolution,Differential evolution,5471,30,30,30,0,0,0,0.0,1.0,1.0,162,False
+http://en.wikipedia.org/wiki/Distributed_learning,Distributed learning,358,30,30,30,0,0,0,0.0,1.0,1.0,163,False
+http://en.wikipedia.org/wiki/Domain_adaptation,Domain adaptation,7878,30,30,30,0,0,0,0.0,1.0,1.0,164,False
+http://en.wikipedia.org/wiki/ELMo,ELMo,421,30,30,30,0,0,0,0.0,1.0,1.0,165,False
+http://en.wikipedia.org/wiki/Early_stopping,Early stopping,550,30,30,30,0,0,0,0.0,1.0,1.0,166,False
+http://en.wikipedia.org/wiki/EfficientNet,EfficientNet,809,30,30,30,0,0,0,0.0,1.0,1.0,167,False
+http://en.wikipedia.org/wiki/Emotion_classification,Emotion classification,1279,30,30,30,0,0,0,0.0,1.0,1.0,168,False
+http://en.wikipedia.org/wiki/Emotion_recognition,Emotion recognition,4808,30,30,30,0,0,0,0.0,1.0,1.0,169,False
+http://en.wikipedia.org/wiki/Empirical_risk_minimization,Empirical risk minimization,928,30,30,30,0,0,0,0.0,1.0,1.0,170,False
+http://en.wikipedia.org/wiki/Evidence_lower_bound,Evidence lower bound,298,30,30,30,0,0,0,0.0,1.0,1.0,171,False
+http://en.wikipedia.org/wiki/Experience_replay,Experience replay,167,30,30,30,0,0,0,0.0,1.0,1.0,172,False
+http://en.wikipedia.org/wiki/Extreme_learning_machine,Extreme learning machine,1623,30,30,30,0,0,0,0.0,1.0,1.0,173,False
+http://en.wikipedia.org/wiki/Fairness_(machine_learning),Fairness (machine learning),556,30,30,30,0,0,0,0.0,1.0,1.0,174,False
+http://en.wikipedia.org/wiki/Fashion-MNIST,Fashion-MNIST,817,30,30,30,0,0,0,0.0,1.0,1.0,175,False
+http://en.wikipedia.org/wiki/FastText,FastText,1084,30,30,30,0,0,0,0.0,1.0,1.0,176,False
+http://en.wikipedia.org/wiki/Feature_learning,Feature learning,13078,30,30,30,0,0,0,0.0,1.0,1.0,177,False
+http://en.wikipedia.org/wiki/Federated_learning,Federated learning,12096,30,30,30,0,0,0,0.0,1.0,1.0,178,False
+http://en.wikipedia.org/wiki/Fine-tuning_(deep_learning),Fine-tuning (deep learning),8518,30,30,30,0,0,0,0.0,1.0,1.0,179,False
+http://en.wikipedia.org/wiki/Firefly_algorithm,Firefly algorithm,911,30,30,30,0,0,0,0.0,1.0,1.0,180,False
+http://en.wikipedia.org/wiki/Foundation_model,Foundation model,1904,30,30,30,0,0,0,0.0,1.0,1.0,181,False
+http://en.wikipedia.org/wiki/Freebase_(database),Freebase (database),471,30,30,30,0,0,0,0.0,1.0,1.0,182,False
+http://en.wikipedia.org/wiki/Fuzzy_cognitive_map,Fuzzy cognitive map,773,30,30,30,0,0,0,0.0,1.0,1.0,183,False
+http://en.wikipedia.org/wiki/GPT-2,GPT-2,1022,30,30,30,0,0,0,0.0,1.0,1.0,184,False
+http://en.wikipedia.org/wiki/GPT-4,GPT-4,3259,30,30,30,0,0,0,0.0,1.0,1.0,185,False
+http://en.wikipedia.org/wiki/GPT-4o,GPT-4o,485,30,30,30,0,0,0,0.0,1.0,1.0,186,False
+http://en.wikipedia.org/wiki/Gated_recurrent_unit,Gated recurrent unit,2821,30,30,30,0,0,0,0.0,1.0,1.0,187,False
+http://en.wikipedia.org/wiki/Generalization_error,Generalization error,1720,30,30,30,0,0,0,0.0,1.0,1.0,188,False
+http://en.wikipedia.org/wiki/Generative_model,Generative model,11099,30,30,30,0,0,0,0.0,1.0,1.0,189,False
+http://en.wikipedia.org/wiki/GloVe,GloVe,1070,30,30,30,0,0,0,0.0,1.0,1.0,190,False
+http://en.wikipedia.org/wiki/Google_DeepMind,Google DeepMind,402,30,30,30,0,0,0,0.0,1.0,1.0,191,False
+http://en.wikipedia.org/wiki/Google_Translate,Google Translate,1018,30,30,30,0,0,0,0.0,1.0,1.0,192,False
+http://en.wikipedia.org/wiki/Gradient_boosting,Gradient boosting,5138,30,30,30,0,0,0,0.0,1.0,1.0,193,False
+http://en.wikipedia.org/wiki/Graph_neural_network,Graph neural network,12192,30,30,30,0,0,0,0.0,1.0,1.0,194,False
+http://en.wikipedia.org/wiki/Graphical_model,Graphical model,4863,30,30,30,0,0,0,0.0,1.0,1.0,195,False
+http://en.wikipedia.org/wiki/Grey_Wolf_Optimization,Grey Wolf Optimization,537,30,30,30,0,0,0,0.0,1.0,1.0,196,False
+http://en.wikipedia.org/wiki/Hinge_loss,Hinge loss,412,30,30,30,0,0,0,0.0,1.0,1.0,197,False
+http://en.wikipedia.org/wiki/Human-in-the-loop,Human-in-the-loop,1329,30,30,30,0,0,0,0.0,1.0,1.0,198,False
+http://en.wikipedia.org/wiki/Hyper-heuristic,Hyper-heuristic,549,30,30,30,0,0,0,0.0,1.0,1.0,199,False
+http://en.wikipedia.org/wiki/Hyperparameter_(machine_learning),Hyperparameter (machine learning),10185,30,30,30,0,0,0,0.0,1.0,1.0,200,False
+http://en.wikipedia.org/wiki/IMDb,IMDb,362,30,30,30,0,0,0,0.0,1.0,1.0,201,False
+http://en.wikipedia.org/wiki/Imitation_learning,Imitation learning,800,30,30,30,0,0,0,0.0,1.0,1.0,202,False
+http://en.wikipedia.org/wiki/Inference_attack,Inference attack,459,30,30,30,0,0,0,0.0,1.0,1.0,203,False
+http://en.wikipedia.org/wiki/Kaggle,Kaggle,2296,30,30,30,0,0,0,0.0,1.0,1.0,204,False
+http://en.wikipedia.org/wiki/Keras,Keras,461,30,30,30,0,0,0,0.0,1.0,1.0,205,False
+http://en.wikipedia.org/wiki/Keyword_spotting,Keyword spotting,809,30,30,30,0,0,0,0.0,1.0,1.0,206,False
+http://en.wikipedia.org/wiki/Knowledge_distillation,Knowledge distillation,4910,30,30,30,0,0,0,0.0,1.0,1.0,207,False
+http://en.wikipedia.org/wiki/Knowledge_graph,Knowledge graph,11905,30,30,30,0,0,0,0.0,1.0,1.0,208,False
+http://en.wikipedia.org/wiki/Language_model,Language model,12765,30,30,30,0,0,0,0.0,1.0,1.0,209,False
+http://en.wikipedia.org/wiki/Language_technology,Language technology,1297,30,30,30,0,0,0,0.0,1.0,1.0,210,False
+http://en.wikipedia.org/wiki/Large_language_model,Large language model,28792,30,30,30,0,0,0,0.0,1.0,1.0,211,False
+http://en.wikipedia.org/wiki/Latent_Dirichlet_allocation,Latent Dirichlet allocation,4322,30,30,30,0,0,0,0.0,1.0,1.0,212,False
+http://en.wikipedia.org/wiki/Layer_(deep_learning),Layer (deep learning),537,30,30,30,0,0,0,0.0,1.0,1.0,213,False
+http://en.wikipedia.org/wiki/LeNet,LeNet,641,30,30,30,0,0,0,0.0,1.0,1.0,214,False
+http://en.wikipedia.org/wiki/Lemmatization,Lemmatization,1000,30,30,30,0,0,0,0.0,1.0,1.0,215,False
+http://en.wikipedia.org/wiki/LightGBM,LightGBM,1085,30,30,30,0,0,0,0.0,1.0,1.0,216,False
+http://en.wikipedia.org/wiki/Link_prediction,Link prediction,4451,30,30,30,0,0,0,0.0,1.0,1.0,217,False
+http://en.wikipedia.org/wiki/Llama_(language_model),Llama (language model),1260,30,30,30,0,0,0,0.0,1.0,1.0,218,False
+http://en.wikipedia.org/wiki/Local_Interpretable_Model-agnostic_Explanations,Local Interpretable Model-agnostic Explanations,107,30,30,30,0,0,0,0.0,1.0,1.0,219,False
+http://en.wikipedia.org/wiki/Local_differential_privacy,Local differential privacy,465,30,30,30,0,0,0,0.0,1.0,1.0,220,False
+http://en.wikipedia.org/wiki/Local_outlier_factor,Local outlier factor,655,30,30,30,0,0,0,0.0,1.0,1.0,221,False
+http://en.wikipedia.org/wiki/Logistic_regression,Logistic regression,16469,30,30,30,0,0,0,0.0,1.0,1.0,222,False
+http://en.wikipedia.org/wiki/Long_short-term_memory,Long short-term memory,24312,30,30,30,0,0,0,0.0,1.0,1.0,223,False
+http://en.wikipedia.org/wiki/MNIST_database,MNIST database,5840,30,30,30,0,0,0,0.0,1.0,1.0,224,False
+http://en.wikipedia.org/wiki/Machine_translation,Machine translation,20740,30,30,30,0,0,0,0.0,1.0,1.0,225,False
+http://en.wikipedia.org/wiki/Meta-learning_(computer_science),Meta-learning (computer science),4498,30,30,30,0,0,0,0.0,1.0,1.0,226,False
+http://en.wikipedia.org/wiki/Mixture_of_experts,Mixture of experts,820,30,30,30,0,0,0,0.0,1.0,1.0,227,False
+http://en.wikipedia.org/wiki/MobileNet,MobileNet,988,30,30,30,0,0,0,0.0,1.0,1.0,228,False
+http://en.wikipedia.org/wiki/Mode_collapse,Mode collapse,397,30,30,30,0,0,0,0.0,1.0,1.0,229,False
+http://en.wikipedia.org/wiki/Model_compression,Model compression,1197,30,30,30,0,0,0,0.0,1.0,1.0,230,False
+http://en.wikipedia.org/wiki/Monte_Carlo_tree_search,Monte Carlo tree search,1657,30,30,30,0,0,0,0.0,1.0,1.0,231,False
+http://en.wikipedia.org/wiki/MovieLens,MovieLens,509,30,30,30,0,0,0,0.0,1.0,1.0,232,False
+http://en.wikipedia.org/wiki/MuJoCo,MuJoCo,520,30,30,30,0,0,0,0.0,1.0,1.0,233,False
+http://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning,Multi-agent reinforcement learning,1642,30,30,30,0,0,0,0.0,1.0,1.0,234,False
+http://en.wikipedia.org/wiki/Multi-task_learning,Multi-task learning,4108,30,30,30,0,0,0,0.0,1.0,1.0,235,False
+http://en.wikipedia.org/wiki/Multimodal_sentiment_analysis,Multimodal sentiment analysis,516,30,30,30,0,0,0,0.0,1.0,1.0,236,False
+http://en.wikipedia.org/wiki/Named_entity,Named entity,1860,30,30,30,0,0,0,0.0,1.0,1.0,237,False
+http://en.wikipedia.org/wiki/Natural_Language_Toolkit,Natural Language Toolkit,493,30,30,30,0,0,0,0.0,1.0,1.0,238,False
+http://en.wikipedia.org/wiki/Neural_architecture_search,Neural architecture search,1543,30,30,30,0,0,0,0.0,1.0,1.0,239,False
+http://en.wikipedia.org/wiki/Neural_machine_translation,Neural machine translation,4510,30,30,30,0,0,0,0.0,1.0,1.0,240,False
+http://en.wikipedia.org/wiki/Neural_tangent_kernel,Neural tangent kernel,263,30,30,30,0,0,0,0.0,1.0,1.0,241,False
+http://en.wikipedia.org/wiki/Neuro-symbolic_AI,Neuro-symbolic AI,420,30,30,30,0,0,0,0.0,1.0,1.0,242,False
+http://en.wikipedia.org/wiki/Non-negative_matrix_factorization,Non-negative matrix factorization,804,30,30,30,0,0,0,0.0,1.0,1.0,243,False
+http://en.wikipedia.org/wiki/Okapi_BM25,Okapi BM25,645,30,30,30,0,0,0,0.0,1.0,1.0,244,False
+http://en.wikipedia.org/wiki/OpenAI,OpenAI,2630,30,30,30,0,0,0,0.0,1.0,1.0,245,False
+http://en.wikipedia.org/wiki/OpenCV,OpenCV,728,30,30,30,0,0,0,0.0,1.0,1.0,246,False
+http://en.wikipedia.org/wiki/Open_Mind_Common_Sense,Open Mind Common Sense,330,30,30,30,0,0,0,0.0,1.0,1.0,247,False
+http://en.wikipedia.org/wiki/Optical_flow,Optical flow,1979,30,30,30,0,0,0,0.0,1.0,1.0,248,False
+http://en.wikipedia.org/wiki/Optical_neural_network,Optical neural network,374,30,30,30,0,0,0,0.0,1.0,1.0,249,False
+http://en.wikipedia.org/wiki/Overfitting,Overfitting,11915,30,30,30,0,0,0,0.0,1.0,1.0,250,False
+http://en.wikipedia.org/wiki/PASCAL_VOC,PASCAL VOC,1186,30,30,30,0,0,0,0.0,1.0,1.0,251,False
+http://en.wikipedia.org/wiki/Partially_observable_Markov_decision_process,Partially observable Markov decision process,1376,30,30,30,0,0,0,0.0,1.0,1.0,252,False
+http://en.wikipedia.org/wiki/Perplexity,Perplexity,428,30,30,30,0,0,0,0.0,1.0,1.0,253,False
+http://en.wikipedia.org/wiki/Physics-informed_neural_networks,Physics-informed neural networks,466,30,30,30,0,0,0,0.0,1.0,1.0,254,False
+http://en.wikipedia.org/wiki/Pooling_layer,Pooling layer,1703,30,30,30,0,0,0,0.0,1.0,1.0,255,False
+http://en.wikipedia.org/wiki/Probabilistic_programming,Probabilistic programming,543,30,30,30,0,0,0,0.0,1.0,1.0,256,False
+http://en.wikipedia.org/wiki/Probably_approximately_correct_learning,Probably approximately correct learning,504,30,30,30,0,0,0,0.0,1.0,1.0,257,False
+http://en.wikipedia.org/wiki/Proximal_policy_optimization,Proximal policy optimization,929,30,30,30,0,0,0,0.0,1.0,1.0,258,False
+http://en.wikipedia.org/wiki/PyTorch,PyTorch,1515,30,30,30,0,0,0,0.0,1.0,1.0,259,False
+http://en.wikipedia.org/wiki/Quantum_machine_learning,Quantum machine learning,1837,30,30,30,0,0,0,0.0,1.0,1.0,260,False
+http://en.wikipedia.org/wiki/Quantum_neural_network,Quantum neural network,422,30,30,30,0,0,0,0.0,1.0,1.0,261,False
+http://en.wikipedia.org/wiki/Question_answering,Question answering,14021,30,30,30,0,0,0,0.0,1.0,1.0,262,False
+http://en.wikipedia.org/wiki/Rademacher_complexity,Rademacher complexity,319,30,30,30,0,0,0,0.0,1.0,1.0,263,False
+http://en.wikipedia.org/wiki/Radial_basis_function_kernel,Radial basis function kernel,530,30,30,30,0,0,0,0.0,1.0,1.0,264,False
+http://en.wikipedia.org/wiki/Random_forest,Random forest,25461,30,30,30,0,0,0,0.0,1.0,1.0,265,False
+http://en.wikipedia.org/wiki/RapidMiner,RapidMiner,642,30,30,30,0,0,0,0.0,1.0,1.0,266,False
+http://en.wikipedia.org/wiki/Recursive_neural_network,Recursive neural network,282,30,30,30,0,0,0,0.0,1.0,1.0,267,False
+http://en.wikipedia.org/wiki/Relationship_extraction,Relationship extraction,2897,30,30,30,0,0,0,0.0,1.0,1.0,268,False
+http://en.wikipedia.org/wiki/Reservoir_computing,Reservoir computing,2431,30,30,30,0,0,0,0.0,1.0,1.0,269,False
+http://en.wikipedia.org/wiki/Retrieval-augmented_generation,Retrieval-augmented generation,1472,30,30,30,0,0,0,0.0,1.0,1.0,270,False
+http://en.wikipedia.org/wiki/Robot_learning,Robot learning,526,30,30,30,0,0,0,0.0,1.0,1.0,271,False
+http://en.wikipedia.org/wiki/Sample_complexity,Sample complexity,2527,30,30,30,0,0,0,0.0,1.0,1.0,272,False
+http://en.wikipedia.org/wiki/Scikit-learn,Scikit-learn,560,30,30,30,0,0,0,0.0,1.0,1.0,273,False
+http://en.wikipedia.org/wiki/Self-attention,Self-attention,259,30,30,30,0,0,0,0.0,1.0,1.0,274,False
+http://en.wikipedia.org/wiki/Self-play,Self-play,290,30,30,30,0,0,0,0.0,1.0,1.0,275,False
+http://en.wikipedia.org/wiki/SemEval,SemEval,1563,30,30,30,0,0,0,0.0,1.0,1.0,276,False
+http://en.wikipedia.org/wiki/Semantic_gap,Semantic gap,742,30,30,30,0,0,0,0.0,1.0,1.0,277,False
+http://en.wikipedia.org/wiki/Semantic_parsing,Semantic parsing,1133,30,30,30,0,0,0,0.0,1.0,1.0,278,False
+http://en.wikipedia.org/wiki/Sentiment_analysis,Sentiment analysis,30199,30,30,30,0,0,0,0.0,1.0,1.0,279,False
+http://en.wikipedia.org/wiki/Seq2seq,Seq2seq,3177,30,30,30,0,0,0,0.0,1.0,1.0,280,False
+http://en.wikipedia.org/wiki/Sequence_labeling,Sequence labeling,1219,30,30,30,0,0,0,0.0,1.0,1.0,281,False
+http://en.wikipedia.org/wiki/Sequential_decision_making,Sequential decision making,517,30,30,30,0,0,0,0.0,1.0,1.0,282,False
+http://en.wikipedia.org/wiki/Shapley_value,Shapley value,959,30,30,30,0,0,0,0.0,1.0,1.0,283,False
+http://en.wikipedia.org/wiki/Siamese_neural_network,Siamese neural network,567,30,30,30,0,0,0,0.0,1.0,1.0,284,False
+http://en.wikipedia.org/wiki/Singular_value_decomposition,Singular value decomposition,3415,30,30,30,0,0,0,0.0,1.0,1.0,285,False
+http://en.wikipedia.org/wiki/Siri,Siri,753,30,30,30,0,0,0,0.0,1.0,1.0,286,False
+http://en.wikipedia.org/wiki/Softmax_function,Softmax function,2735,30,30,30,0,0,0,0.0,1.0,1.0,287,False
+http://en.wikipedia.org/wiki/Spoken_dialog_system,Spoken dialog system,646,30,30,30,0,0,0,0.0,1.0,1.0,288,False
+http://en.wikipedia.org/wiki/SqueezeNet,SqueezeNet,356,30,30,30,0,0,0,0.0,1.0,1.0,289,False
+http://en.wikipedia.org/wiki/Statistical_relational_learning,Statistical relational learning,251,30,30,30,0,0,0,0.0,1.0,1.0,290,False
+http://en.wikipedia.org/wiki/Structured_prediction,Structured prediction,690,30,30,30,0,0,0,0.0,1.0,1.0,291,False
+http://en.wikipedia.org/wiki/Swarm_intelligence,Swarm intelligence,3986,30,30,30,0,0,0,0.0,1.0,1.0,292,False
+http://en.wikipedia.org/wiki/Symbolic_regression,Symbolic regression,1241,30,30,30,0,0,0,0.0,1.0,1.0,293,False
+http://en.wikipedia.org/wiki/Synthetic_data,Synthetic data,8151,30,30,30,0,0,0,0.0,1.0,1.0,294,False
+http://en.wikipedia.org/wiki/T-distributed_stochastic_neighbor_embedding,T-distributed stochastic neighbor embedding,616,30,30,30,0,0,0,0.0,1.0,1.0,295,False
+http://en.wikipedia.org/wiki/Temporal_convolutional_network,Temporal convolutional network,222,30,30,30,0,0,0,0.0,1.0,1.0,296,False
+http://en.wikipedia.org/wiki/TensorFlow,TensorFlow,2595,30,30,30,0,0,0,0.0,1.0,1.0,297,False
+http://en.wikipedia.org/wiki/Text_simplification,Text simplification,503,30,30,30,0,0,0,0.0,1.0,1.0,298,False
+http://en.wikipedia.org/wiki/Thompson_sampling,Thompson sampling,422,30,30,30,0,0,0,0.0,1.0,1.0,299,False
+http://en.wikipedia.org/wiki/Topic_model,Topic model,7516,30,30,30,0,0,0,0.0,1.0,1.0,300,False
+http://en.wikipedia.org/wiki/Transduction_(machine_learning),Transduction (machine learning),1090,30,30,30,0,0,0,0.0,1.0,1.0,301,False
+http://en.wikipedia.org/wiki/Transfer_learning,Transfer learning,17217,30,30,30,0,0,0,0.0,1.0,1.0,302,False
+http://en.wikipedia.org/wiki/Triplet_loss,Triplet loss,533,30,30,30,0,0,0,0.0,1.0,1.0,303,False
+http://en.wikipedia.org/wiki/Trustworthy_AI,Trustworthy AI,370,30,30,30,0,0,0,0.0,1.0,1.0,304,False
+http://en.wikipedia.org/wiki/U-Net,U-Net,3079,30,30,30,0,0,0,0.0,1.0,1.0,305,False
+http://en.wikipedia.org/wiki/Universal_Dependencies,Universal Dependencies,580,30,30,30,0,0,0,0.0,1.0,1.0,306,False
+http://en.wikipedia.org/wiki/VGGNet,VGGNet,1653,30,30,30,0,0,0,0.0,1.0,1.0,307,False
+http://en.wikipedia.org/wiki/Value_function,Value function,1633,30,30,30,0,0,0,0.0,1.0,1.0,308,False
+http://en.wikipedia.org/wiki/Variational_autoencoder,Variational autoencoder,3372,30,30,30,0,0,0,0.0,1.0,1.0,309,False
+http://en.wikipedia.org/wiki/Vision%e2%80%93language_model,Vision–language model,944,30,30,30,0,0,0,0.0,1.0,1.0,310,False
+http://en.wikipedia.org/wiki/Visual_question_answering,Visual question answering,1123,30,30,30,0,0,0,0.0,1.0,1.0,311,False
+http://en.wikipedia.org/wiki/Word_error_rate,Word error rate,2855,30,30,30,0,0,0,0.0,1.0,1.0,312,False
+http://en.wikipedia.org/wiki/XGBoost,XGBoost,5236,30,30,30,0,0,0,0.0,1.0,1.0,313,False
+http://en.wikipedia.org/wiki/XLNet,XLNet,421,30,30,30,0,0,0,0.0,1.0,1.0,314,False
+http://en.wikipedia.org/wiki/You_Only_Look_Once,You Only Look Once,1528,30,30,30,0,0,0,0.0,1.0,1.0,315,False
+http://en.wikipedia.org/wiki/Zero-shot_learning,Zero-shot learning,6068,30,30,30,0,0,0,0.0,1.0,1.0,316,False

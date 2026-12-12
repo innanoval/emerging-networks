@@ -1,0 +1,15 @@
+code/23_build_kg.py:53: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  nodes["rq2_focal"] = nodes.rq2_focal.fillna(False).astype(bool)
+edges_paper_concept: source (39191609, 3874171, 20124) graph (39191609, 3874171, 20124) OK
+edges_concept_pair_quarter: source (89590678, 288388922, 217720109.0) graph (89590678, 288388922, 217720109.0) OK
+edges_concept_subfield_quarter: source (6271612, 39191609, 28868307.0) graph (6271612, 39191609, 28868307.0) OK
+checks {'edges_paper_concept': True, 'edges_concept_pair_quarter': True, 'edges_concept_subfield_quarter': True, 'concepts_covered': True, 'episodes_link_to_nodes': True, 'episode_subfields_known': True, 'subfield_flags_match_episodes': True}
+denominator_quarter_docs.parquet                     60
+denominator_subfield_quarter_docs.parquet        12,381
+edges_concept_pair_quarter.parquet           89,590,678
+edges_concept_subfield_quarter.parquet        6,271,612
+edges_paper_concept.parquet                  39,191,609
+nodes_burst_episodes.parquet                     51,464
+nodes_concepts.parquet                           20,125
+nodes_subfields.parquet                             216
+coburst quarter-edges (600050, 2598530)

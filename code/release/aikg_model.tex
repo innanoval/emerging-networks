@@ -1,0 +1,68 @@
+% RDF data model of the Emerging AI Concepts Knowledge Graph (kg_release/aikg_model.png).
+% Compile: pdflatex aikg_model.tex, then convert to PNG (see code/30_release_kg.py, model_figure()).
+\documentclass[border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.95]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amssymb}
+\DeclareUnicodeCharacter{2291}{\ensuremath{\sqsubseteq}}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\definecolor{ink}{HTML}{0F1A1A}
+\definecolor{cblue}{HTML}{2A78D6}
+\definecolor{corange}{HTML}{D9541E}
+\definecolor{cgreen}{HTML}{12805A}
+\definecolor{cgrey}{HTML}{6B7774}
+\definecolor{cpurple}{HTML}{7A4FB8}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\scriptsize,
+  cls/.style={line width=0.7pt,minimum height=0.75cm,inner xsep=5pt,inner ysep=3pt,align=center,fill=white},
+  concept/.style={cls,draw=cblue,fill=cblue!10,rounded corners=7pt},
+  org/.style={cls,draw=corange,fill=corange!10},
+  episode/.style={cls,draw=cgreen,fill=cgreen!9,rounded corners=1.5pt},
+  paper/.style={cls,draw=cgrey,fill=cgrey!10},
+  obs/.style={cls,draw=cpurple,fill=cpurple!8,dashed},
+  time/.style={cls,draw=ink!60,fill=ink!4},
+  ext/.style={cls,draw=cgrey,dotted,line width=0.9pt,text=ink!80},
+  lab/.style={font=\tiny,text=ink,fill=white,inner sep=1.2pt,align=center},
+  arr/.style={line width=0.75pt,draw=ink!75,-{Latex[length=4pt,width=3.4pt]}},
+  attr/.style={font=\tiny,text=ink!70}]
+
+% classes
+\node[paper]   (P)  at (0,3)    {\textbf{aikg:Paper}\\[-1pt]{\tiny openalex.org/W\dots}\\[-2pt]{\tiny dateObserved}};
+\node[concept] (C)  at (5,3)    {\textbf{aikg:Concept}\\[-1pt]{\tiny label, paperCount, takeoffQuarter,}\\[-2pt]{\tiny isBursty, aiConcept, burst scores,}\\[-2pt]{\tiny diffusion measures}};
+\node[episode] (E)  at (10.2,3) {\textbf{aikg:BurstEpisode}\\[-1pt]{\tiny paperCount, Kleinberg weights,}\\[-2pt]{\tiny detectedBy, overlapsMacdRun}};
+\node[ext]     (WP) at (2.6,4.9) {Wikipedia page};
+\node[ext]     (WD) at (7.4,4.9) {Wikidata item {\tiny (wd:Q\dots)}};
+\node[obs]     (U)  at (2.3,1.0) {\textbf{aikg:ConceptSubfieldUse}\\[-1pt]{\tiny paperCount(Observed),}\\[-2pt]{\tiny subfieldBursting}};
+\node[obs]     (CO) at (5.9,1.0) {\textbf{aikg:Cooccurrence}\\[-1pt]{\tiny paperCount(Observed),}\\[-2pt]{\tiny coBurst}};
+\node[time]    (Q)  at (9.0,1.0) {\textbf{aikg:Quarter}\\[-1pt]{\tiny 2010Q1\dots2024Q4}\\[-2pt]{\tiny ⊑ time:ProperInterval}};
+\node[org]     (S)  at (5,-1.0) {\textbf{aikg:Subfield}\\[-1pt]{\tiny openalex.org/subfields/\dots}};
+\node[org]     (F)  at (5,-2.7) {\textbf{aikg:Field}\\[-1pt]{\tiny openalex.org/fields/\dots}};
+\node[obs]     (V)  at (1.4,-2.7) {\textbf{aikg:PaperVolume}\\[-1pt]{\tiny paperCount(Observed)}};
+\node[time]    (W)  at (10.2,-2.7) {\textbf{aikg:WholeCorpus}};
+
+% relations
+\draw[arr] (P) -- node[lab] {mentions} (C);
+\draw[arr,draw=cgrey] (C.north west) -- node[lab,pos=0.45] {foaf:isPrimaryTopicOf} (WP);
+\draw[arr,draw=cgrey] (C.north east) -- node[lab,pos=0.45] {skos:exactMatch} (WD);
+\draw[arr,draw=cgreen] (C) -- node[lab] {burstEpisode} (E);
+\draw[arr,draw=cgreen] (E.south west) -- node[lab,pos=0.45] {start/end/\\peakQuarter} (Q.north east);
+\draw[arr,draw=cgreen] (E.south) -- node[lab,pos=0.62] {scope} (W);
+\draw[arr,draw=cgreen] ($(E.south)+(0.6,0)$) |- node[lab,pos=0.75] {scope} (S.east);
+\draw[arr,draw=cpurple] ($(CO.north)+(-0.35,0)$) -- node[lab,pos=0.5] {concept1} ($(C.south)+(0.05,0)$);
+\draw[arr,draw=cpurple] ($(CO.north)+(0.35,0)$) -- node[lab,pos=0.5] {concept2} ($(C.south)+(0.75,0)$);
+\draw[arr,draw=cpurple] (CO) -- node[lab] {quarter} (Q);
+\draw[arr,draw=cpurple] (U.north east) -- node[lab,pos=0.45] {concept} ($(C.south)+(-0.8,0)$);
+\draw[arr,draw=cpurple] (U.south east) -- node[lab,pos=0.5] {subfield} (S.north west);
+\draw[arr,draw=cpurple] (V.east) -- node[lab,pos=0.45] {subfield} (S.south west);
+\draw[arr,draw=cgrey] (P.south) |- node[lab,pos=0.75] {primarySubfield} (S.west);
+\draw[arr,draw=corange] (S) -- node[lab] {field (⊑ skos:broader)} (F);
+
+% notes
+\node[attr,anchor=north west,align=left,text width=12.6cm] at (-1.1,-3.45) {%
+Purple dashed boxes are observation nodes (⊑ qb:Observation), one per combination and quarter; Paper, ConceptSubfieldUse and PaperVolume also link to aikg:Quarter.
+Concept, Subfield and Field ⊑ skos:Concept; Paper ⊑ schema:ScholarlyArticle; mentions ⊑ schema:mentions; BurstEpisode ⊑ prov:Entity.
+Prefix aikg: = https://w3id.org/emerging-ai-kg/ontology\#};
+\end{tikzpicture}
+\end{document}

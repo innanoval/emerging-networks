@@ -1,0 +1,82 @@
+id,name,df_2010_2024,onset,label_A,label_B,maps_to_A,maps_to_B
+720,Attention,28762,2023Q4,NOISE,NOISE,Attention (machine learning),Attention (machine learning)
+1451,CNN,26369,2021Q3,NOISE,NOISE,Convolutional neural network,Convolutional neural network
+685,Diffusion,14413,2023Q1,NOISE,GENERIC,Diffusion model,
+699,Reinforcement,9479,2021Q2,NOISE,NOISE,Reinforcement learning,Reinforcement learning
+2384,Short-term memory,9190,2021Q3,NOISE,NOISE,Long short-term memory,Long short-term memory
+700,Distillation,8203,2022Q2,NOISE,NOISE,Knowledge distillation,Knowledge distillation
+2578,Master of Laws,4191,2023Q1,NOISE,NOISE,Large language model,Large language model
+2497,Transformers,4011,2021Q2,NOISE,NOISE,Transformer (deep learning),Transformer (deep learning)
+3061,Deputy lieutenant,3360,2021Q2,NOISE,NOISE,,Deep learning
+377,GRU (Russian Federation),2850,2021Q3,NOISE,NOISE,Gated recurrent unit,Gated recurrent unit
+400,American Broadcasting Company,2793,2013Q1,NOISE,NOISE,,Artificial bee colony algorithm
+1045,Adversarial system,2612,2020Q4,NOISE,NOISE,Adversarial machine learning,Adversarial machine learning
+3098,Singapore dollar,2541,2020Q1,NOISE,NOISE,Stochastic gradient descent,Stochastic gradient descent
+1977,Poison,2479,2017Q4,NOISE,NOISE,,Adversarial machine learning
+704,Ablation,2456,2021Q1,GENERIC,NOISE,,Ablation (artificial intelligence)
+1912,Hallucination,2328,2023Q1,NOISE,NOISE,Hallucination (artificial intelligence),Hallucination (artificial intelligence)
+2147,N-Methyltryptamine,2210,2017Q2,NOISE,NOISE,,Neural machine translation
+1565,Vintners Quality Alliance,2017,2021Q4,NOISE,NOISE,Visual question answering,Visual question answering
+3205,Alignment (Israel),1934,2024Q1,NOISE,NOISE,AI alignment,AI alignment
+381,Area under the curve (pharmacokinetics),1869,2021Q1,NOISE,NOISE,Receiver operating characteristic,Receiver operating characteristic
+689,One-shot (comics),1851,2019Q4,NOISE,NOISE,One-shot learning (computer vision),One-shot learning
+1035,The Republicans (France),1837,2022Q4,NOISE,NOISE,,Logistic regression
+1246,PASCAL (database),1797,2019Q3,NOISE,NOISE,,PASCAL VOC
+2127,Shap,1739,2021Q4,NOISE,NOISE,Shapley value,Shapley value
+2220,Formula One,1439,2021Q2,NOISE,NOISE,,F-score
+1905,WMT (AM),1387,2016Q1,NOISE,NOISE,Workshop on Statistical Machine Translation,Machine translation
+1078,Topic (DJ),1353,2015Q4,NOISE,NOISE,Topic model,
+2968,United Democratic Alliance (Kenya),1313,2021Q1,NOISE,NOISE,,Domain adaptation
+3367,Barisan Nasional,1294,2011Q2,NOISE,NOISE,,Bayesian network
+1995,Federation (information technology),1274,2022Q1,NOISE,NOISE,Federated learning,Federated learning
+531,Daytime running lamp,1153,2020Q3,NOISE,NOISE,,Deep reinforcement learning
+2768,North Eastern Railway (United Kingdom),1136,2021Q2,NOISE,NOISE,Named-entity recognition,Named-entity recognition
+2385,Deep (mixed martial arts),1122,2018Q2,NOISE,NOISE,Deep learning,Deep learning
+67,Pembelajaran mesin,1103,2023Q1,NOISE,NOISE,Machine learning,Machine learning
+900,Perturbation (astronomy),1090,2021Q2,NOISE,NOISE,,Adversarial machine learning
+1535,Milwaukee County Transit System,1090,2018Q2,NOISE,NOISE,Monte Carlo tree search,Monte Carlo tree search
+1549,Firefly,1024,2014Q4,NOISE,NOISE,Firefly algorithm,Firefly algorithm
+981,Naïve Records,966,2022Q3,NOISE,NOISE,Naive Bayes classifier,Naive Bayes classifier
+326,Bay Area Rapid Transit,877,2021Q1,NOISE,NOISE,BART (language model),BART (language model)
+2464,Forward pass,819,2020Q1,AI,NOISE,,Feedforward neural network
+178,Liberal Democratic Party (Japan),797,2020Q2,NOISE,NOISE,,Local differential privacy
+2944,Normalnull,726,2020Q3,NOISE,NOISE,,Neural network (machine learning)
+908,Shapley Supercluster,722,2020Q3,NOISE,NOISE,,Shapley value
+1311,Christian Democrats (Sweden),713,2021Q1,NOISE,NOISE,,Knowledge distillation
+2937,Replay (sports),687,2023Q4,NOISE,NOISE,Experience replay,
+2541,Musical ensemble,632,2024Q3,NOISE,NOISE,,Ensemble learning
+1069,QML,615,2022Q1,NOISE,NOISE,Quantum machine learning,Quantum machine learning
+619,Ne damo Crnu Goru,611,2022Q4,NOISE,NOISE,,Discounted cumulative gain
+388,Movement for Multi-Party Democracy,585,2018Q1,NOISE,NOISE,,Kernel embedding of distributions
+607,Lasso,581,2013Q4,NOISE,NOISE,Lasso (statistics),Lasso (statistics)
+1432,Absa Group,534,2020Q2,NOISE,NOISE,,Sentiment analysis
+2296,Swarm (simulation),518,2016Q1,AI,NOISE,,Swarm intelligence
+3223,Segmentation (biology),500,2024Q2,NOISE,NOISE,Image segmentation,Image segmentation
+694,Canadian Institute for Advanced Research,482,2018Q1,NOISE,NOISE,CIFAR-10,CIFAR-10
+2783,Israel Defense Forces,471,2017Q2,NOISE,NOISE,,Tf–idf
+1418,Adaptive Multi-Rate audio codec,462,2021Q3,NOISE,NOISE,Abstract Meaning Representation,
+347,Transfer of learning,456,2022Q1,NOISE,DOMAIN,Transfer learning,
+251,Hyperparameter (Bayesian statistics),447,2022Q3,AI,NOISE,,Hyperparameter (machine learning)
+2507,ML (programming language),442,2024Q1,NOISE,NOISE,Machine learning,Machine learning
+34,United Self-Defense Forces of Colombia,429,2021Q3,NOISE,NOISE,,Receiver operating characteristic
+3713,LIME (telecommunications company),422,2020Q3,NOISE,NOISE,Local Interpretable Model-agnostic Explanations,Local interpretable model-agnostic explanations
+2234,Championship Auto Racing Teams,419,2015Q4,NOISE,NOISE,Decision tree learning,Decision tree learning
+2955,Q value (nuclear science),413,2022Q2,NOISE,DOMAIN,Q-learning,
+3731,SOM (architectural firm),401,2010Q1,NOISE,NOISE,Self-organizing map,Self-organizing map
+189,Sentiment,387,2017Q1,NOISE,GENERIC,Sentiment analysis,
+1339,TCN,386,2021Q3,NOISE,NOISE,Temporal convolutional network,Temporal convolutional network
+2239,Q-function,386,2018Q1,AI,NOISE,,Q-learning
+828,Naam Tamilar Katchi,380,2020Q1,NOISE,NOISE,,Neural tangent kernel
+1058,Dropout (streaming service),377,2022Q2,NOISE,NOISE,Dropout (neural networks),Dropout (neural networks)
+1140,KGC,362,2022Q1,NOISE,NOISE,Knowledge graph,Knowledge graph
+149,Capsule (fruit),356,2018Q4,NOISE,NOISE,Capsule neural network,Capsule neural network
+3024,KWS (band),354,2021Q3,NOISE,NOISE,Keyword spotting,Keyword spotting
+2693,Ensemble (political coalition),344,2024Q2,NOISE,NOISE,Ensemble learning,Ensemble learning
+723,Political action committee,339,2020Q1,NOISE,NOISE,Probably approximately correct learning,Probably approximately correct learning
+139,Society of the Divine Word,339,2018Q1,NOISE,NOISE,Singular value decomposition,Singular value decomposition
+1426,Dialog Axiata,334,2015Q3,NOISE,NOISE,,Dialogue system
+865,SpaceXAI,334,2021Q2,NOISE,NOISE,,Explainable artificial intelligence
+2144,Cross-linking immunoprecipitation,333,2022Q2,NOISE,NOISE,Contrastive Language-Image Pre-training,Contrastive Language-Image Pre-training
+1156,Stacking (video game),324,2024Q2,NOISE,NOISE,Ensemble learning,Ensemble learning
+3009,Anomaly (natural sciences),323,2023Q4,NOISE,NOISE,Anomaly detection,
+360,Retriever,315,2021Q1,NOISE,NOISE,,Retrieval-augmented generation
